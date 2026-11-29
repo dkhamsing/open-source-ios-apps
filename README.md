@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1769-green.svg) ![](https://img.shields.io/badge/Updated-November%2028,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1771-green.svg) ![](https://img.shields.io/badge/Updated-November%2029,%202026-lightgrey.svg)
 
 Jump to
 
@@ -233,7 +233,7 @@ Jump to
   - `swift` `swiftui` `ios26` `grdb` `sqlite` `cloudkit` `coreml` `mapkit` `widgetkit` `activitykit` `watchos` 
 - [Fud AI](https://github.com/apoorvdarshan/fud-ai): Calorie, macro and workout tracker that logs meals from photos, barcodes, text or a spoken conversation, using your own Gemini, OpenAI, Claude or other AI key, with an AI coach, Apple Health sync and no account
   - <a href=https://fud-ai.app>`https://fud-ai.app`</a>
-  - [` App Store`](https://apps.apple.com/app/id6758935726) <a href='https://raw.githubusercontent.com/apoorvdarshan/fud-ai/main/store/screenshots/ios/01-day-at-a-glance.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/apoorvdarshan/fud-ai/main/store/screenshots/ios/02-snap-your-meal.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/apoorvdarshan/fud-ai/main/store/screenshots/ios/07-ask-about-your-goals.png'>`Screenshot 3`</a> 
+  - [` App Store`](https://apps.apple.com/app/id6758935726)
   -  `2026` `swift` `swiftui` `ipad` `healthkit` `widgetkit` `watchos` `ai` 
   -  ☆`504` 
 - [Gym Routine Tracker](https://github.com/open-trackers/Gym-Routine-Tracker-Watch-App): Minimalist workout tracker
@@ -755,6 +755,9 @@ Jump to
   -  <a href='https://github.com/noodlewerk/NWPusher/raw/master/Docs/osx2.png'>`Screenshot 1`</a>  <a href='https://github.com/noodlewerk/NWPusher/raw/master/Docs/ios.png'>`Screenshot 2`</a> 
   -  `2021` `objc` `apns` 
   -  ☆`6298` 
+- [OC Pass](https://github.com/poly39-xoio/oc-pass-ios): Self-hosted OpenClaw assistant: pair once, then chat, send files and use voice input while the gateway stays on localhost
+  - <a href=https://apps.apple.com/app/id6825438357>`https://apps.apple.com/app/id6825438357`</a>
+  - [` App Store`](https://apps.apple.com/app/id6825438357) <a href='https://is1-ssl.mzstatic.com/image/thumb/5xSYFLWfjJgbgD16RY9s5w/900x1600bb.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/EFtXNEkI9h1MXUzeYvRxzQ/900x1600bb.png'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/O3dVyh_Lpp2DMA1kLzT9Bw/900x1600bb.png'>`Screenshot 3`</a> 
 - [OCaml: Learn & Code](https://github.com/NathanFallet/OCaml): OCaml editor with a growing learn section
   - [` App Store`](https://apps.apple.com/app/ocaml-learn-code/id1547506826) <a href='https://is4-ssl.mzstatic.com/image/thumb/PurpleSource124/v4/18/27/a5/1827a5ca-d493-968e-520c-a1da52c14053/aac6dd60-c3ba-48e7-b763-d065b3d6cccb_MAX-EN-1@3x.png/600x0w.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/7d/fc/cc/7dfccced-4658-54c8-c20b-d447e6caec06/13ec0f62-b0cf-427e-8c25-9c282432ddf7_MAX-EN-2@3x.png/600x0w.png'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/PurpleSource114/v4/b2/d7/02/b2d7025c-a38b-47bd-96b9-3dbc6eae2979/2201b288-e06a-469f-bdcc-5d511e254716_MAX-EN-3@3x.png/600x0w.png'>`Screenshot 3`</a> 
   -  `2025` `swift` `ipad` 
@@ -1706,7 +1709,7 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   -  ☆`1` 
 - [Fud AI](https://github.com/apoorvdarshan/fud-ai): Calorie, macro and workout tracker that logs meals from photos, barcodes, text or a spoken conversation, using your own Gemini, OpenAI, Claude or other AI key, with an AI coach, Apple Health sync and no account
   - <a href=https://fud-ai.app>`https://fud-ai.app`</a>
-  - [` App Store`](https://apps.apple.com/app/id6758935726) <a href='https://raw.githubusercontent.com/apoorvdarshan/fud-ai/main/store/screenshots/ios/01-day-at-a-glance.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/apoorvdarshan/fud-ai/main/store/screenshots/ios/02-snap-your-meal.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/apoorvdarshan/fud-ai/main/store/screenshots/ios/07-ask-about-your-goals.png'>`Screenshot 3`</a> 
+  - [` App Store`](https://apps.apple.com/app/id6758935726)
   -  `2026` `swift` `swiftui` `ipad` `healthkit` `widgetkit` `watchos` `ai` 
   -  ☆`504` 
 - [Go Cycling Tracker](https://github.com/AnthonyH93/GoCycling)
@@ -2377,6 +2380,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   -  <a href='https://github.com/kxvn-lx/Kontax-Cam/raw/master/images/image1.jpg'>`Screenshot 1`</a> 
   -  `2021` `swift` `metal` 
   -  ☆`161` 
+- [LocalSR](https://github.com/HerRei/local-upscale): Upscale photos 4x with AI models that run on the phone, compare before and after and process several photos at once, offline
+  - <a href=https://localsr.com/phone/>`https://localsr.com/phone/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6837801876) <a href='https://localsr.com/assets/phone/01_zoom.webp'>`Screenshot 1`</a>  <a href='https://localsr.com/assets/phone/02_compare.webp'>`Screenshot 2`</a>  <a href='https://localsr.com/assets/phone/03_batch.webp'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `coreml` 
 - [MetaX](https://github.com/Ckitakishi/MetaX): Check, edit and delete metadata of photos
   - [` App Store`](https://apps.apple.com/app/metax/id1376589355) <a href='https://raw.githubusercontent.com/Ckitakishi/MetaX/master/Screenshots/iPhone_en.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Ckitakishi/MetaX/master/Screenshots/iPad_en.png'>`Screenshot 2`</a> 
   -  `2026` `swift` 
