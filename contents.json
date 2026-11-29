@@ -36804,6 +36804,29 @@
       ],
       "date_added": "Nov 28 2026",
       "suggested_by": "@w3ltyyy"
+    },
+    {
+      "title": "LocalSR",
+      "category-ids": [
+        "photo"
+      ],
+      "description": "Upscale photos 4x with AI models that run on the phone, compare before and after and process several photos at once, offline",
+      "source": "https://github.com/HerRei/local-upscale",
+      "itunes": "https://apps.apple.com/app/id6837801876",
+      "homepage": "https://localsr.com/phone/",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "coreml"
+      ],
+      "screenshots": [
+        "https://localsr.com/assets/phone/01_zoom.webp",
+        "https://localsr.com/assets/phone/02_compare.webp",
+        "https://localsr.com/assets/phone/03_batch.webp"
+      ],
+      "date_added": "Nov 29 2026",
+      "suggested_by": "@HerRei"
     }
   ]
 }
