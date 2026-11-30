@@ -35122,7 +35122,7 @@
         "cloudkit"
       ],
       "description": "Private relationship journal with a closeness-weighted constellation, standing notes and a chronological memory log for each person",
-      "source": "https://github.com/Significant-Hobbies/kith",
+      "source": "https://github.com/sarthakagrawal927/kith",
       "license": "mit",
       "screenshots": [
         "https://raw.githubusercontent.com/Significant-Hobbies/kith/main/ios/artifacts/simulator/constellation.png"
