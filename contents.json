@@ -37040,6 +37040,26 @@
       "suggested_by": "@alichherawalla",
       "stars": 3681,
       "updated": "2026-11-28 05:56:08 UTC"
+    },
+    {
+      "title": "Plozz Player",
+      "category-ids": [
+        "apple-tv",
+        "video"
+      ],
+      "description": "Play movies and shows from Jellyfin, Plex, Emby, Silo or network shares on iPhone, iPad and Apple TV",
+      "source": "https://github.com/brandomoore/Plozz",
+      "itunes": "https://apps.apple.com/app/plozz-player/id6782668147",
+      "homepage": "https://plozz.app",
+      "license": "gpl-3.0",
+      "tags": [
+        "swift"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/brandomoore/Plozz/main/docs/assets/app-store/apple-tv-c41faea853.jpg"
+      ],
+      "date_added": "Nov 29 2026",
+      "suggested_by": "@brandomoore"
     }
   ]
 }
