@@ -36606,6 +36606,27 @@
       "updated": "2026-11-18 06:06:32 UTC"
     },
     {
+      "title": "Half-Life for iOS",
+      "category-ids": [
+        "game"
+      ],
+      "tags": [
+        "c",
+        "cpp",
+        "objc"
+      ],
+      "description": "Unofficial iPhone port of Xash3D FWGS, playing Half-Life, Opposing Force, Blue Shift and Counter-Strike 1.6, with touch controls. Needs your own Steam copy of the games",
+      "source": "https://github.com/sithewok13-dev/xash3d-fwgs",
+      "homepage": "https://sithewok13-dev.github.io/half-life/",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/zombie-headcrabs.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/black-mesa-lobby.jpg"
+      ],
+      "date_added": "Nov 30 2026",
+      "suggested_by": "@sithewok13-dev"
+    },
+    {
       "title": "Wudland",
       "category-ids": [
         "game"
