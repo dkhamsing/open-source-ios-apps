@@ -36845,6 +36845,30 @@
       ],
       "date_added": "Nov 29 2026",
       "suggested_by": "@HerRei"
+    },
+    {
+      "title": "Off Grid AI Mobile",
+      "category-ids": [
+        "productivity",
+        "react-native"
+      ],
+      "description": "Chat with local LLMs, ask about photos, transcribe speech with Whisper and generate images with Stable Diffusion on the phone, offline, no account",
+      "source": "https://github.com/off-grid-ai/OGAM",
+      "itunes": "https://apps.apple.com/us/app/off-grid-local-ai/id6759299882",
+      "license": "mit",
+      "tags": [
+        "react-native",
+        "typescript",
+        "llm",
+        "ai"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/text-gen.gif",
+        "https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/image-gen.gif",
+        "https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/vision.gif"
+      ],
+      "date_added": "Nov 29 2026",
+      "suggested_by": "@alichherawalla"
     }
   ]
 }
