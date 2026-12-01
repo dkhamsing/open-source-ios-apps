@@ -37167,6 +37167,39 @@
       ],
       "date_added": "Dec 1 2026",
       "suggested_by": "@CH563"
+    },
+    {
+      "title": "OpenHikes",
+      "category-ids": [
+        "location",
+        "apple-watch",
+        "swiftui"
+      ],
+      "description": "Private, local-first hiking app with free offline maps of any country, GPS recording matched to OpenStreetMap trails, trail drawing, GPX import/export and iCloud sync",
+      "source": "https://github.com/ZsomborRajki/OpenHikes",
+      "itunes": "https://apps.apple.com/app/openhikes/id6787467479",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "swiftdata",
+        "mapkit",
+        "cloudkit",
+        "weatherkit",
+        "widgetkit",
+        "activitykit",
+        "watchos",
+        "openstreetmap api",
+        "gpx"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp",
+        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-recording-a-hike.webp",
+        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/08-draw-your-own-trail.webp",
+        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp"
+      ],
+      "date_added": "Dec 1 2026",
+      "suggested_by": "@ZsomborRajki"
     }
   ]
 }
