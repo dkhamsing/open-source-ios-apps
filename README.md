@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1773-green.svg) ![](https://img.shields.io/badge/Updated-November%2030,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1778-green.svg) ![](https://img.shields.io/badge/Updated-December%20%201,%202026-lightgrey.svg)
 
 Jump to
 
@@ -659,6 +659,9 @@ Jump to
 [back to top](#readme) 
  
 
+- [Antenna](https://github.com/munggo/antenna): Client for Claude Code and pi running in a Mac's tmux session, showing each tmux window as a chat with approval and question cards or as the real terminal, connected directly to a bridge on the Mac with no relay server
+  -  <a href='https://raw.githubusercontent.com/munggo/antenna/main/docs/images/app-chat-en.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/munggo/antenna/main/docs/images/app-terminal-en.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `ai` `claude-code` 
 - [Bark](https://github.com/Finb/Bark): Send custom push notifications by calling an HTTP API
   - <a href=https://bark.day.app/>`https://bark.day.app/`</a>
   - [` App Store`](https://apps.apple.com/app/bark-custom-notifications/id1403753865) <a href='https://github.com/user-attachments/assets/0425d8ed-0c2a-49ea-92f8-b5062c91e411'>`Screenshot 1`</a> 
@@ -787,6 +790,9 @@ Jump to
   -  <a href='https://pisth.github.io/apt/screenshots.png'>`Screenshot 1`</a> 
   -  `2020` `swift` `javascript` `html` 
   -  ☆`438` 
+- [StackConnect](https://github.com/r1b2ns/stack-connect): Manage App Store Connect and Firebase from iPhone and iPad: versions and metadata, App Review submissions, TestFlight, customer reviews, certificates, team roles, Remote Config and Cloud Messaging, with keys kept in the Keychain and no server in between
+  - [` App Store`](https://apps.apple.com/app/id6761390987) <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_6.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `swiftdata` `rust` `ipad` 
 - [SymbolGrid for SF Symbols](https://github.com/dl-alexandre/SymbolGrid)
   - [` App Store`](https://apps.apple.com/app/symbolgrid/id1640916135)
   -  `2025` `swift` `macos` `visionos` 
@@ -1511,6 +1517,10 @@ File Management — [back to top](#readme)
 - [Gravity Blocks](https://github.com/jogendra/gravityBlocks): Basic physics concept of gravity and elasticity
   -  `2020` `swift` 
   -  ☆`11` 
+- [Half-Life for iOS](https://github.com/sithewok13-dev/xash3d-fwgs): Unofficial iPhone port of Xash3D FWGS, playing Half-Life, Opposing Force, Blue Shift and Counter-Strike 1.6, with touch controls. Needs your own Steam copy of the games
+  - <a href=https://sithewok13-dev.github.io/half-life/>`https://sithewok13-dev.github.io/half-life/`</a>
+  -  <a href='https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/zombie-headcrabs.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sithewok13-dev/xash3d-fwgs/master/docs/ios/screenshots/black-mesa-lobby.jpg'>`Screenshot 2`</a> 
+  - `c` `cpp` `objc` 
 - [Impostor](https://github.com/fulldecent/impostor): Word game for groups
   - [` App Store`](https://apps.apple.com/app/whos-the-impostor/id784258202) <a href='https://github.com/user-attachments/assets/98a0f456-ca55-4667-9cb4-86f88feaf81a'>`Screenshot 1`</a> 
   -  `2026` `swift` 
@@ -2177,6 +2187,9 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/lysnbox/id6772035198) <a href='https://raw.githubusercontent.com/joseph6377/J7seven/master/AppStoreScreenshots/6.7_1_Library.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/joseph6377/J7seven/master/AppStoreScreenshots/6.7_3_Voices.png'>`Screenshot 2`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`3` 
+- [Metro Mate](https://github.com/alexfriedl/metro-mate-ios): Metronome for drummers with sample-accurate click, accents, subdivisions and groove learning, no ads, no tracking
+  - [` App Store`](https://apps.apple.com/app/id6747667519) <a href='https://raw.githubusercontent.com/alexfriedl/metro-mate-ios/main/docs/store/screenshots/01-feel-every-beat.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` `ipad` 
 - [Minidisc](https://github.com/Loriage/Minidisc): An opinionated music player for Navidrome, Subsonic and OpenSubsonic servers with native Lidarr integration.
   - <a href=https://minidisc.dev>`https://minidisc.dev`</a>
   -  `2026` `swift` 
@@ -2800,6 +2813,9 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6756559175) <a href='https://raw.githubusercontent.com/Gunnarguy/OpenIntelligence/main/.github/assets/screenshots/openintelligence-cited-answer.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Gunnarguy/OpenIntelligence/main/.github/assets/screenshots/openintelligence-library.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Gunnarguy/OpenIntelligence/main/.github/assets/screenshots/openintelligence-answer-inspection.png'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` `apple-intelligence` `foundation-models` `rag` 
   -  ☆`30` 
+- [Oralo](https://github.com/CH563/oralo): AI teleprompter that follows your voice on-device, waits when you pause, and helps you find your place after going off script
+  - [` App Store`](https://apps.apple.com/us/app/oralo-ai-teleprompter/id6835449605) <a href='https://raw.githubusercontent.com/CH563/oralo/main/docs/assets/screenshots-en.webp'>`Screenshot 1`</a> 
+  - `swift` `swiftui` `ai` 
 - [PomPadDo](https://github.com/amikhaylin/pompaddo): A personal task manager / planner
   - [` App Store`](https://apps.apple.com/app/id6742197499) <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/mac-today.png'>`Screenshot 1`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/mac-project.png'>`Screenshot 2`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/mac-timer.png'>`Screenshot 3`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/iphone-today.png'>`Screenshot 4`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/iphone-section.png'>`Screenshot 5`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/iphone-project.png'>`Screenshot 6`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/watch-today.png'>`Screenshot 7`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/watch-section.png'>`Screenshot 8`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/watch-menu.png'>`Screenshot 9`</a> 
   -  `2026` `swift` `swiftui` `swiftdata` 
@@ -4523,6 +4539,9 @@ https://github.com/ReactiveX/RxSwift — [back to top](#readme)
   -  <a href='https://github.com/user-attachments/assets/1d9f9414-40a7-473c-8ce9-f4f881197b23'>`Screenshot 1`</a> 
   -  `2024` `swift` `swiftui` `openai` 
   -  ☆`327` 
+- [Oralo](https://github.com/CH563/oralo): AI teleprompter that follows your voice on-device, waits when you pause, and helps you find your place after going off script
+  - [` App Store`](https://apps.apple.com/us/app/oralo-ai-teleprompter/id6835449605) <a href='https://raw.githubusercontent.com/CH563/oralo/main/docs/assets/screenshots-en.webp'>`Screenshot 1`</a> 
+  - `swift` `swiftui` `ai` 
 - [OSRSUI](https://github.com/Dimillian/OSRSUI): Old School Runescape database browser
   -  `2020` `swift` `swiftui` `combine` 
   -  ☆`38` 
