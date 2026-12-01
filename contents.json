@@ -37125,6 +37125,27 @@
       ],
       "date_added": "Nov 30 2026",
       "suggested_by": "@alexfriedl"
+    },
+    {
+      "title": "Antenna",
+      "category-ids": [
+        "developer"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ai",
+        "claude-code"
+      ],
+      "description": "Client for Claude Code and pi running in a Mac's tmux session, showing each tmux window as a chat with approval and question cards or as the real terminal, connected directly to a bridge on the Mac with no relay server",
+      "source": "https://github.com/munggo/antenna",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/munggo/antenna/main/docs/images/app-chat-en.png",
+        "https://raw.githubusercontent.com/munggo/antenna/main/docs/images/app-terminal-en.png"
+      ],
+      "date_added": "Dec 1 2026",
+      "suggested_by": "@munggo"
     }
   ]
 }
