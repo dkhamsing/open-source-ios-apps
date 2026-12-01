@@ -37146,6 +37146,28 @@
       ],
       "date_added": "Dec 1 2026",
       "suggested_by": "@munggo"
+    },
+    {
+      "title": "Bracemark",
+      "category-ids": [
+        "productivity",
+        "react-native"
+      ],
+      "tags": [
+        "react-native",
+        "expo",
+        "typescript"
+      ],
+      "description": "End-to-end encrypted bookmark manager that saves links into lists and tags, encrypted on the device with a key your password unlocks before they sync, with a share extension for saving from any app",
+      "source": "https://github.com/stxapps/bracemark-monorepo",
+      "itunes": "https://apps.apple.com/app/id6814343506",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/stxapps/bracemark-monorepo/main/apps/bracemark-web/public/ss-narrow-1.png",
+        "https://raw.githubusercontent.com/stxapps/bracemark-monorepo/main/apps/bracemark-web/public/ss-narrow-2.png"
+      ],
+      "date_added": "Dec 1 2026",
+      "suggested_by": "@0xc22b"
     }
   ]
 }
