@@ -37146,6 +37146,27 @@
       ],
       "date_added": "Dec 1 2026",
       "suggested_by": "@munggo"
+    },
+    {
+      "title": "Oralo",
+      "category-ids": [
+        "productivity",
+        "swiftui"
+      ],
+      "description": "AI teleprompter that follows your voice on-device, waits when you pause, and helps you find your place after going off script",
+      "source": "https://github.com/CH563/oralo",
+      "itunes": "https://apps.apple.com/us/app/oralo-ai-teleprompter/id6835449605",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ai"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/CH563/oralo/main/docs/assets/screenshots-en.webp"
+      ],
+      "date_added": "Dec 1 2026",
+      "suggested_by": "@CH563"
     }
   ]
 }
