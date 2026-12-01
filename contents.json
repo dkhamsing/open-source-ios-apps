@@ -37200,6 +37200,29 @@
       ],
       "date_added": "Dec 1 2026",
       "suggested_by": "@ZsomborRajki"
+    },
+    {
+      "title": "Tuvora",
+      "category-ids": [
+        "video",
+        "apple-tv"
+      ],
+      "description": "Player for your own M3U, Xtream Codes and Stalker IPTV playlists and Jellyfin/Emby servers, with an EPG guide, catch-up and cross-device sync; also on Android, Android TV and desktop",
+      "source": "https://github.com/paradox-kush/TuvoraMobile",
+      "homepage": "https://tuvora.co",
+      "license": "gpl-3.0",
+      "tags": [
+        "kotlin",
+        "kotlin multiplatform",
+        "compose multiplatform",
+        "swiftui",
+        "tvos",
+        "mpv",
+        "avplayer",
+        "iptv"
+      ],
+      "date_added": "Dec 2 2026",
+      "suggested_by": "@paradox1612"
     }
   ]
 }
