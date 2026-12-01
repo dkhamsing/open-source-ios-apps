@@ -37146,6 +37146,27 @@
       ],
       "date_added": "Dec 1 2026",
       "suggested_by": "@munggo"
+    },
+    {
+      "title": "BARKBELL",
+      "category-ids": [
+        "fitness",
+        "apple-watch"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Free, on-device workout log for iPhone and Apple Watch with voiced comic-book coaches and rest timers",
+      "source": "https://github.com/ashstarry/BARKBELL",
+      "itunes": "https://apps.apple.com/app/id6840544844",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://barkbell.fun/img/scr-en-logger-late.webp",
+        "https://barkbell.fun/img/scr-en-watch.webp"
+      ],
+      "date_added": "Dec 1 2026",
+      "suggested_by": "@ashstarry"
     }
   ]
 }
