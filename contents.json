@@ -32873,7 +32873,7 @@
       ],
       "tags": [
         "react-native",
-        "expo"
+        "expo", "archive"
       ],
       "screenshots": [
         "https://github.com/saulsharma/netflix-ui/raw/main/assets/gifs/demo.gif"
@@ -34468,7 +34468,7 @@
       "itunes": "https://apps.apple.com/app/hutch-for-sourcehut/id6760742299",
       "tags": [
         "swift",
-        "swiftui"
+        "swiftui", "archive"
       ],
       "license": "gpl-3.0",
       "date_added": "Apr 19 2026",
@@ -34486,7 +34486,7 @@
       "itunes": "https://apps.apple.com/app/domaindig/id6760368004",
       "tags": [
         "swift",
-        "swiftui"
+        "swiftui", "archive"
       ],
       "license": "gpl-3.0",
       "date_added": "Apr 20 2026",
@@ -35605,7 +35605,7 @@
       "suggested_by": "@mgiuditta"
     },
     {
-      "title": "Prism",
+      "title": "Karla Health",
       "description": "Reads Apple Health and works out daily sleep, recovery, strain, stress and energy scores on the device, with a journal, planners, widgets and full data export; no account needed",
       "category-ids": [
         "health"
@@ -35619,7 +35619,7 @@
       "screenshots": [
         "https://raw.githubusercontent.com/soma-intelligence/prism/main/docs/images/screens/today.png"
       ],
-      "source": "https://github.com/soma-intelligence/prism",
+      "source": "https://github.com/soma-intelligence/karla-health",
       "license": "agpl-3.0",
       "date_added": "Oct 19 2026",
       "suggested_by": "@QuentinCar0n",
@@ -37146,6 +37146,83 @@
       ],
       "date_added": "Dec 1 2026",
       "suggested_by": "@munggo"
+    },
+    {
+      "title": "Oralo",
+      "category-ids": [
+        "productivity",
+        "swiftui"
+      ],
+      "description": "AI teleprompter that follows your voice on-device, waits when you pause, and helps you find your place after going off script",
+      "source": "https://github.com/CH563/oralo",
+      "itunes": "https://apps.apple.com/us/app/oralo-ai-teleprompter/id6835449605",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ai"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/CH563/oralo/main/docs/assets/screenshots-en.webp"
+      ],
+      "date_added": "Dec 1 2026",
+      "suggested_by": "@CH563"
+    },
+    {
+      "title": "OpenHikes",
+      "category-ids": [
+        "location",
+        "apple-watch",
+        "swiftui"
+      ],
+      "description": "Private, local-first hiking app with free offline maps of any country, GPS recording matched to OpenStreetMap trails, trail drawing, GPX import/export and iCloud sync",
+      "source": "https://github.com/ZsomborRajki/OpenHikes",
+      "itunes": "https://apps.apple.com/app/openhikes/id6787467479",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "swiftdata",
+        "mapkit",
+        "cloudkit",
+        "weatherkit",
+        "widgetkit",
+        "activitykit",
+        "watchos",
+        "openstreetmap api",
+        "gpx"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp",
+        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-recording-a-hike.webp",
+        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/08-draw-your-own-trail.webp",
+        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp"
+      ],
+      "date_added": "Dec 1 2026",
+      "suggested_by": "@ZsomborRajki"
+    },
+    {
+      "title": "Tuvora",
+      "category-ids": [
+        "video",
+        "apple-tv"
+      ],
+      "description": "Player for your own M3U, Xtream Codes and Stalker IPTV playlists and Jellyfin/Emby servers, with an EPG guide, catch-up and cross-device sync; also on Android, Android TV and desktop",
+      "source": "https://github.com/paradox-kush/TuvoraMobile",
+      "homepage": "https://tuvora.co",
+      "license": "gpl-3.0",
+      "tags": [
+        "kotlin",
+        "kotlin multiplatform",
+        "compose multiplatform",
+        "swiftui",
+        "tvos",
+        "mpv",
+        "avplayer",
+        "iptv"
+      ],
+      "date_added": "Dec 2 2026",
+      "suggested_by": "@paradox1612"
     },
     {
       "title": "Bracemark",
