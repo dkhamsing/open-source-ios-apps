@@ -35605,7 +35605,7 @@
       "suggested_by": "@mgiuditta"
     },
     {
-      "title": "Prism",
+      "title": "Karla Health",
       "description": "Reads Apple Health and works out daily sleep, recovery, strain, stress and energy scores on the device, with a journal, planners, widgets and full data export; no account needed",
       "category-ids": [
         "health"
@@ -35619,7 +35619,7 @@
       "screenshots": [
         "https://raw.githubusercontent.com/soma-intelligence/prism/main/docs/images/screens/today.png"
       ],
-      "source": "https://github.com/soma-intelligence/prism",
+      "source": "https://github.com/soma-intelligence/karla-health",
       "license": "agpl-3.0",
       "date_added": "Oct 19 2026",
       "suggested_by": "@QuentinCar0n",
