@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **365** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **364** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -163,6 +163,9 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/id6824602807) <a href='https://raw.githubusercontent.com/knorthfield/nano-buddha/main/AppStore/screenshots/iphone/1-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/knorthfield/nano-buddha/main/AppStore/screenshots/iphone/2-sit.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/knorthfield/nano-buddha/main/AppStore/screenshots/watch/2-sit.png'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`1` 
+- [OpenHikes](https://github.com/ZsomborRajki/OpenHikes): Private, local-first hiking app with free offline maps of any country, GPS recording matched to OpenStreetMap trails, trail drawing, GPX import/export and iCloud sync
+  - [` App Store`](https://apps.apple.com/app/openhikes/id6787467479) <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-recording-a-hike.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/08-draw-your-own-trail.webp'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp'>`Screenshot 4`</a> 
+  - `swift` `swiftui` `swiftdata` `mapkit` `cloudkit` `weatherkit` `widgetkit` `activitykit` `watchos` `openstreetmap api` `gpx` 
 - [Paint Anytime](https://github.com/denis-kolchev/Paint-Anytime): Draw, sketch and create tiny pieces of art directly on Apple Watch
   - [` App Store`](https://apps.apple.com/app/paint-anytime/id6816100087) <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-6CDF876B-5B5B-406D-AE09-4C4DF3FBD48A.PNG'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-4E3E4793-5295-448D-84D5-496EA4E122A2.PNG'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-4D2D5F4B-0080-4027-90C2-0D0496BF7369.PNG'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-3130074F-56B5-43F4-B57A-162A5D5F04E0.PNG'>`Screenshot 4`</a> 
   -  `2026` `swift` `swiftui` `watchos` 
@@ -373,10 +376,6 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/codync/id6760984418) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/92/a2/4092a244-6d5f-52f2-f161-98f5a0c41fdd/01-hero.png/392x696bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/42/b6/5e42b681-fc15-2d72-a2df-2f16a9dac4fd/02-device-top.png/392x696bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/d6/55/3cd655cd-aad7-e5b9-4c0b-fe8907c70b5b/03-device-bottom.png/392x696bb.jpg'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`2539` 
-- [Domain Dig](https://github.com/krz-labs/domain-dig): Perform quick DNS lookups, SSL/TLS checks, and more on any domain
-  - [` App Store`](https://apps.apple.com/app/domaindig/id6760368004)
-  -  `2026` `swift` `swiftui` 
-  -  ☆`9` 
 - [Enchanted](https://github.com/gluonfield/enchanted): Developer tool for LLMs
   - [` App Store`](https://apps.apple.com/app/enchanted-llm/id6474268307) <a href='https://github.com/user-attachments/assets/7dade8ec-e94d-4936-9237-f2f2bc1533f2'>`Screenshot 1`</a> 
   -  `2026` `swift` 
@@ -398,10 +397,6 @@ Jump to
   - [` App Store`](https://apps.apple.com/us/app/id1523772947) <a href='https://raw.githubusercontent.com/davejacobsen/HapticHaven/master/Screenshots/Screenshots.png'>`Screenshot 1`</a> 
   -  `2024` `swift` 
   -  ☆`43` 
-- [Hutch](https://github.com/krz-labs/hutch): Browse SourceHut repositories, issues, mailing lists, and patches
-  - [` App Store`](https://apps.apple.com/app/hutch-for-sourcehut/id6760742299)
-  -  `2026` `swift` `swiftui` 
-  -  ☆`5` 
 - [iSH](https://github.com/ish-app/ish): Linux shell
   - <a href=https://ish.app>`https://ish.app`</a>
   - [` App Store`](https://apps.apple.com/app/ish-shell/id1436902243) <a href='https://raw.githubusercontent.com/PseudonymPatel/images/master/E0617EC4-E004-4DD0-B642-52BA4A189468.jpeg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/PseudonymPatel/images/master/13DA476F-FF82-45F9-8820-710D34711ADC.jpeg'>`Screenshot 2`</a> 
@@ -1139,6 +1134,9 @@ https://www.apple.com/researchkit/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id717539389) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple118/v4/6a/b0/f6/6ab0f684-a286-16d9-199d-89b4307590ac/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/64/49/47/64494743-7090-202f-344d-4d1750755ac4/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/1d/31/e6/1d31e607-ebbc-8dda-7b48-d4361667e152/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/85/f6/a1/85f6a122-2962-a4be-126e-f2c97804caaf/pr_source.png/460x0w.jpg'>`Screenshot 4`</a> 
   -  `2026` `objc` 
   -  ☆`20` 
+- [OpenHikes](https://github.com/ZsomborRajki/OpenHikes): Private, local-first hiking app with free offline maps of any country, GPS recording matched to OpenStreetMap trails, trail drawing, GPX import/export and iCloud sync
+  - [` App Store`](https://apps.apple.com/app/openhikes/id6787467479) <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-recording-a-hike.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/08-draw-your-own-trail.webp'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp'>`Screenshot 4`</a> 
+  - `swift` `swiftui` `swiftdata` `mapkit` `cloudkit` `weatherkit` `widgetkit` `activitykit` `watchos` `openstreetmap api` `gpx` 
 - [Organic Maps](https://github.com/organicmaps/organicmaps): Privacy-focused, ads-free, donation-based offline maps & GPS app with navigation for hiking, cycling, biking, and driving
   - <a href=https://organicmaps.app/>`https://organicmaps.app/`</a>
   - [` App Store`](https://apps.apple.com/app/organic-maps/id1567437057) <a href='https://github.com/user-attachments/assets/e276770c-1a13-4185-8bd2-a0946f4926ac'>`Screenshot 1`</a> 
@@ -2348,6 +2346,9 @@ https://github.com/ReactiveX/RxSwift — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/khabit/id1533656718) <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_3.png'>`Screenshot 3`</a> 
   -  `2023` `swift` `swiftui` 
   -  ☆`67` 
+- [OpenHikes](https://github.com/ZsomborRajki/OpenHikes): Private, local-first hiking app with free offline maps of any country, GPS recording matched to OpenStreetMap trails, trail drawing, GPX import/export and iCloud sync
+  - [` App Store`](https://apps.apple.com/app/openhikes/id6787467479) <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-recording-a-hike.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/08-draw-your-own-trail.webp'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp'>`Screenshot 4`</a> 
+  - `swift` `swiftui` `swiftdata` `mapkit` `cloudkit` `weatherkit` `widgetkit` `activitykit` `watchos` `openstreetmap api` `gpx` 
 - [Oralo](https://github.com/CH563/oralo): AI teleprompter that follows your voice on-device, waits when you pause, and helps you find your place after going off script
   - [` App Store`](https://apps.apple.com/us/app/oralo-ai-teleprompter/id6835449605) <a href='https://raw.githubusercontent.com/CH563/oralo/main/docs/assets/screenshots-en.webp'>`Screenshot 1`</a> 
   - `swift` `swiftui` `ai` 
