@@ -22275,7 +22275,7 @@
         "swift",
         "firebase",
         "alamofire",
-        "swiftyjson"
+        "swiftyjson", "archive"
       ],
       "date_added": "May 17 2020",
       "suggested_by": "@dkhamsing",
