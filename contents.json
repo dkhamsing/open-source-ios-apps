@@ -37294,6 +37294,28 @@
       ],
       "date_added": "Dec 1 2026",
       "suggested_by": "@leogaudin"
+    },
+    {
+      "title": "Ovenlight",
+      "category-ids": [
+        "developer"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Brings the web apps you run on your own computer, like the ones your coding agent builds, to your phone and the phones of the people you share them with, without putting them on the public internet",
+      "source": "https://github.com/snowy-ghost/ovenlight",
+      "itunes": "https://apps.apple.com/app/id6817561066",
+      "homepage": "https://ovenlight.app",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/launcher-960.jpg",
+        "https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/house-guide-960.jpg",
+        "https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/join-960.jpg"
+      ],
+      "date_added": "Dec 3 2026",
+      "suggested_by": "@dimitricole"
     }
   ]
 }
