@@ -37269,6 +37269,31 @@
       ],
       "date_added": "Dec 3 2026",
       "suggested_by": "@yu-ken0207"
+    },
+    {
+      "title": "OpenCaptions",
+      "category-ids": [
+        "video"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "rust",
+        "coreml",
+        "ipad",
+        "macos"
+      ],
+      "description": "Animated, word-by-word captions for your videos, transcribed on the device with Whisper or Parakeet, with nothing uploaded",
+      "source": "https://github.com/leogaudin/opencaptions",
+      "itunes": "https://apps.apple.com/app/id6820548922",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/55/c7/4555c77c-3726-a6c6-198e-07e7a52c5629/01.png/460x996bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/ae/b6/f7aeb64c-cbdc-02b4-a599-02dae854567d/02.png/460x996bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/5c/3c/865c3c45-d908-b8a4-7594-b308dda5ab5b/03.png/460x996bb.png"
+      ],
+      "date_added": "Dec 1 2026",
+      "suggested_by": "@leogaudin"
     }
   ]
 }
