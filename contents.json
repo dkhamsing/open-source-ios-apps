@@ -35119,7 +35119,7 @@
       "tags": [
         "swift",
         "swiftui",
-        "cloudkit"
+        "cloudkit", "archive"
       ],
       "description": "Private relationship journal with a closeness-weighted constellation, standing notes and a chronological memory log for each person",
       "source": "https://github.com/sarthakagrawal927/kith",
