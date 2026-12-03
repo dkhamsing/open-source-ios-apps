@@ -37269,6 +37269,27 @@
       ],
       "date_added": "Dec 3 2026",
       "suggested_by": "@yu-ken0207"
+    },
+    {
+      "title": "Cloudroll",
+      "category-ids": [
+        "photo"
+      ],
+      "description": "Native client for Memories, the Nextcloud photo app: your iPhone's photos and your Nextcloud library in one timeline, upload, a native viewer with Live Photos, editing, Face ID lock and several accounts",
+      "source": "https://github.com/keasbeexd/cloudroll",
+      "itunes": "https://apps.apple.com/app/id6834525872",
+      "homepage": "https://keasbeexd.github.io/cloudroll/",
+      "license": "mpl-2.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "wkwebview",
+        "photokit",
+        "storekit2",
+        "nextcloud"
+      ],
+      "date_added": "Dec 3 2026",
+      "suggested_by": "@keasbeexd"
     }
   ]
 }
