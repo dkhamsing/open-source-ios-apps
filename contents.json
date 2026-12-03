@@ -22275,7 +22275,7 @@
         "swift",
         "firebase",
         "alamofire",
-        "swiftyjson"
+        "swiftyjson", "archive"
       ],
       "date_added": "May 17 2020",
       "suggested_by": "@dkhamsing",
@@ -23573,7 +23573,7 @@
       "tags": [
         "swift",
         "rxswift",
-        "kingfisher"
+        "kingfisher", "archive"
       ],
       "stars": 96,
       "date_added": "Jun 17 2020",
@@ -26027,7 +26027,7 @@
       "source": "https://github.com/fimuxd/BringMyOwnBeer-Combine",
       "tags": [
         "swift",
-        "combine"
+        "combine", "archive"
       ],
       "stars": 66,
       "date_added": "Oct 25 2020",
