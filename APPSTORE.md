@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **364** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **365** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -1533,6 +1533,9 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6754910103) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/9a/31/729a31f0-ad06-f50a-438a-0219998c38ad/4__U00283_U0029.png/600x1300bb-60.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`138` 
+- [Bracemark](https://github.com/stxapps/bracemark-monorepo): End-to-end encrypted bookmark manager that saves links into lists and tags, encrypted on the device with a key your password unlocks before they sync, with a share extension for saving from any app
+  - [` App Store`](https://apps.apple.com/app/id6814343506) <a href='https://raw.githubusercontent.com/stxapps/bracemark-monorepo/4a6df13c6e4363ef9073dc81e813f4aa2a6ad8a9/apps/bracemark-web/public/ss-narrow-1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/stxapps/bracemark-monorepo/4a6df13c6e4363ef9073dc81e813f4aa2a6ad8a9/apps/bracemark-web/public/ss-narrow-2.png'>`Screenshot 2`</a> 
+  - `react-native` `expo` `typescript` 
 - [Conduck](https://github.com/GigaDuckAI/conduck): Native voice and text client for your self-hosted or BYO-key AI, on iPhone, iPad, Mac, Apple Watch and CarPlay
   - [` App Store`](https://apps.apple.com/app/id6773045286) <a href='https://github.com/user-attachments/assets/083609a7-f841-4d2c-96dc-78c0d6c9de5a'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` `apple-watch` `macos` `swiftui` 
@@ -2198,6 +2201,9 @@ https://reactnative.dev/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/artsy-art-world-in-your-pocket/id703796080) <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/2e40b21e-59fa-4026-ad3c-07e2a08bf4f5'>`Screenshot 1`</a> 
   -  `2026` `iphone` `ipad` `reactnative` `typescript` 
   -  ☆`3793` 
+- [Bracemark](https://github.com/stxapps/bracemark-monorepo): End-to-end encrypted bookmark manager that saves links into lists and tags, encrypted on the device with a key your password unlocks before they sync, with a share extension for saving from any app
+  - [` App Store`](https://apps.apple.com/app/id6814343506) <a href='https://raw.githubusercontent.com/stxapps/bracemark-monorepo/4a6df13c6e4363ef9073dc81e813f4aa2a6ad8a9/apps/bracemark-web/public/ss-narrow-1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/stxapps/bracemark-monorepo/4a6df13c6e4363ef9073dc81e813f4aa2a6ad8a9/apps/bracemark-web/public/ss-narrow-2.png'>`Screenshot 2`</a> 
+  - `react-native` `expo` `typescript` 
 - [Chatwoot](https://github.com/chatwoot/chatwoot-mobile-app): Live chat for businesses
   - [` App Store`](https://apps.apple.com/app/id1495796682) <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/ca04127b-5c28-419f-95cf-3b1d4816ad07'>`Screenshot 1`</a> 
   -  `2026` `react-native` 

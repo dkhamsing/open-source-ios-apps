@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1780-green.svg) ![](https://img.shields.io/badge/Updated-December%20%202,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1782-green.svg) ![](https://img.shields.io/badge/Updated-December%20%203,%202026-lightgrey.svg)
 
 Jump to
 
@@ -2769,6 +2769,9 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6754910103) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/72/9a/31/729a31f0-ad06-f50a-438a-0219998c38ad/4__U00283_U0029.png/600x1300bb-60.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`138` 
+- [Bracemark](https://github.com/stxapps/bracemark-monorepo): End-to-end encrypted bookmark manager that saves links into lists and tags, encrypted on the device with a key your password unlocks before they sync, with a share extension for saving from any app
+  - [` App Store`](https://apps.apple.com/app/id6814343506) <a href='https://raw.githubusercontent.com/stxapps/bracemark-monorepo/4a6df13c6e4363ef9073dc81e813f4aa2a6ad8a9/apps/bracemark-web/public/ss-narrow-1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/stxapps/bracemark-monorepo/4a6df13c6e4363ef9073dc81e813f4aa2a6ad8a9/apps/bracemark-web/public/ss-narrow-2.png'>`Screenshot 2`</a> 
+  - `react-native` `expo` `typescript` 
 - [Clip](https://github.com/rileytestut/Clip): Clipboard manager that can monitor your clipboard indefinitely in the background
   -  <a href='https://user-images.githubusercontent.com/705880/63391950-34286600-c37a-11e9-965f-832efe3da507.png'>`Screenshot 1`</a> 
   -  `2025` `swift` 
@@ -2800,6 +2803,9 @@ https://newsapi.org/ — [back to top](#readme)
 - [LibreOffice Remote for Impress](https://git.libreoffice.org/impress_remote/): Interact with [LibreOffice](https://www.libreoffice.org/) slideshows remotely
   - [` App Store`](https://apps.apple.com/app/id806879890) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple4/v4/db/30/13/db301357-71d6-46b1-1eb1-153076a3dcde/mzl.lgwcughc.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple6/v4/d9/80/ba/d980ba2c-ee74-912d-ed69-31e6ee8e4a13/mzl.aheiwncb.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple/v4/be/3c/db/be3cdbb6-2a30-2d5f-898f-4d7f71112c9b/mzl.ctjthyav.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple4/v4/d5/a5/d8/d5a5d8fd-7d20-129d-c1a2-6aa46943bd6c/mzl.xqnovjbn.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple/v4/3b/f0/0b/3bf00b84-d0f5-f502-d00a-f624d4f58f89/mzl.sdjokgxw.png/460x0w.jpg'>`Screenshot 5`</a> 
   - `objc` 
+- [Local AI](https://github.com/yu-ken0207/local-chat): Chat with the AI models on your own computer through Ollama or LM Studio; the AI adds calendar events and reminders after you confirm, and several AIs can discuss in one chat
+  -  <a href='https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/chat-en.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/models-en.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/agents-en.jpg'>`Screenshot 3`</a> 
+  - `react-native` `expo` `typescript` `ai` `llm` 
 - [Minder](https://github.com/Mattbusel/minder): Focus timer with a pair of animated eyes that watch you work (body doubling), with goals, streaks, a Live Activity and widgets
   - [` App Store`](https://apps.apple.com/app/id6813451929) <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/01_iPhone.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/02_iPhone.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/03_iPhone.png'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` 
@@ -4072,6 +4078,9 @@ https://reactnative.dev/ — [back to top](#readme)
   -  <a href='https://www.simple.org/images/screen-bp.png'>`Screenshot 1`</a> 
   -  `2025` `react-native` 
   -  ☆`10` 
+- [Bracemark](https://github.com/stxapps/bracemark-monorepo): End-to-end encrypted bookmark manager that saves links into lists and tags, encrypted on the device with a key your password unlocks before they sync, with a share extension for saving from any app
+  - [` App Store`](https://apps.apple.com/app/id6814343506) <a href='https://raw.githubusercontent.com/stxapps/bracemark-monorepo/4a6df13c6e4363ef9073dc81e813f4aa2a6ad8a9/apps/bracemark-web/public/ss-narrow-1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/stxapps/bracemark-monorepo/4a6df13c6e4363ef9073dc81e813f4aa2a6ad8a9/apps/bracemark-web/public/ss-narrow-2.png'>`Screenshot 2`</a> 
+  - `react-native` `expo` `typescript` 
 - [Bristol Pound](https://gitlab.com/TownPound/Cyclos/ScottLogic.mobile.react-native/BristolPound): Simple and convenient way to pay in Bristol Pounds while supporting local businesses
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/50697585-d534-4512-ac3a-6a451221a749'>`Screenshot 1`</a> 
   - `react-native` 
@@ -4140,6 +4149,9 @@ https://reactnative.dev/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/keybase-crypto-for-everyone/id1044461770)
   -  `2026` `react-native` 
   -  ☆`9272` 
+- [Local AI](https://github.com/yu-ken0207/local-chat): Chat with the AI models on your own computer through Ollama or LM Studio; the AI adds calendar events and reminders after you confirm, and several AIs can discuss in one chat
+  -  <a href='https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/chat-en.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/models-en.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/agents-en.jpg'>`Screenshot 3`</a> 
+  - `react-native` `expo` `typescript` `ai` `llm` 
 - [Matchimals.fun](https://github.com/chrisheninger/matchimals.fun): Animal matching puzzle card game
   - [` App Store`](https://apps.apple.com/app/id1348821168) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/51/43/ef/5143ef6b-cb73-4c3f-32ad-619f15073704/pr_source.png/460x0w.png'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/be/49/b0/be49b0f5-9c45-34d1-a672-7d489b6a11a7/pr_source.png/460x0w.png'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/4a/02/ad/4a02ad71-965b-f094-1381-22054028ada4/pr_source.png/460x0w.png'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/50/57/c7/5057c7f3-0bfe-41f2-0760-fe1b261e27c3/pr_source.png/460x0w.png'>`Screenshot 4`</a> 
   -  `2026` `react-native` `ipad` 
