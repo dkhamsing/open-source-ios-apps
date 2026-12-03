@@ -37245,6 +37245,30 @@
       ],
       "date_added": "Dec 1 2026",
       "suggested_by": "@0xc22b"
+    },
+    {
+      "title": "Local AI",
+      "category-ids": [
+        "productivity",
+        "react-native"
+      ],
+      "tags": [
+        "react-native",
+        "expo",
+        "typescript",
+        "ai",
+        "llm"
+      ],
+      "description": "Chat with the AI models on your own computer through Ollama or LM Studio; the AI adds calendar events and reminders after you confirm, and several AIs can discuss in one chat",
+      "source": "https://github.com/yu-ken0207/local-chat",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/chat-en.jpg",
+        "https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/models-en.jpg",
+        "https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/agents-en.jpg"
+      ],
+      "date_added": "Dec 3 2026",
+      "suggested_by": "@yu-ken0207"
     }
   ]
 }
