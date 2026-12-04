@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1782-green.svg) ![](https://img.shields.io/badge/Updated-December%20%203,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1785-green.svg) ![](https://img.shields.io/badge/Updated-December%20%204,%202026-lightgrey.svg)
 
 Jump to
 
@@ -758,6 +758,10 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/id737216887) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple118/v4/74/06/aa/7406aaa2-1913-c66a-3896-b1bcc6f48f23/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/15/71/51/1571512a-a119-11e5-e5c5-7ddc15528ec9/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/1b/5f/7e/1b5f7e20-5478-6d36-a8e9-6353a37d94e9/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/a0/0b/99/a00b99a7-cb8c-2e54-802b-e828743e22bb/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/85/3b/b4/853bb4b2-3317-17b1-5ed5-7a12a5be6ca6/pr_source.png/460x0w.jpg'>`Screenshot 5`</a> 
   -  `2026` `objc` 
   -  ☆`113` 
+- [Multigravity](https://github.com/GHSaiMo/antigravity-mobile): Mobile companion for Google Antigravity coding agents with Dynamic Island command approvals, APNs notifications, Swarm hive topology, 5h/weekly quota widgets, and zero-knowledge E2EE relay via a local Go gateway
+  - <a href=https://multigravity.app>`https://multigravity.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6835508934) <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/hero.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/screen_03_island_approval.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/screen_05_quota_accounts.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `ai` 
 - [NWPusher](https://github.com/noodlewerk/NWPusher): Play with the Apple Push Notification service
   -  <a href='https://github.com/noodlewerk/NWPusher/raw/master/Docs/osx2.png'>`Screenshot 1`</a>  <a href='https://github.com/noodlewerk/NWPusher/raw/master/Docs/ios.png'>`Screenshot 2`</a> 
   -  `2021` `objc` `apns` 
@@ -774,6 +778,10 @@ Jump to
   - <a href=https://orchestrator.inc>`https://orchestrator.inc`</a>
   - [` App Store`](https://apps.apple.com/app/id6792552173) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/0f/f2/190ff2b0-df38-44c3-80a6-dccac515e4d2/01-hero.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/48/9b/30489bec-43ca-31d6-3ec5-2bb810d0176c/02-two-devices.png/320x480bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/a6/89/9ba689c1-0273-4868-c29b-6d7bca13354e/03-device-top.png/320x480bb.jpg'>`Screenshot 3`</a> 
   - `react-native` `expo` `typescript` 
+- [Ovenlight](https://github.com/snowy-ghost/ovenlight): Brings the web apps you run on your own computer, like the ones your coding agent builds, to your phone and the phones of the people you share them with, without putting them on the public internet
+  - <a href=https://ovenlight.app>`https://ovenlight.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6817561066) <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/launcher-960.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/house-guide-960.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/join-960.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` 
 - [Palm](https://github.com/zaiqltd/palm): Use your whole Mac from your iPhone: live screen, files, terminal and the coding agents on it, over your own Tailscale network
   - <a href=https://zaiq.ai/palm>`https://zaiq.ai/palm`</a>
   -  <a href='https://raw.githubusercontent.com/zaiqltd/palm/main/media/screens/mac-screen.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/zaiqltd/palm/main/media/screens/agent-approval.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/zaiqltd/palm/main/media/screens/every-agent.png'>`Screenshot 3`</a> 
@@ -1193,10 +1201,6 @@ Today Extensions or Widgets — [back to top](#readme)
   -  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/c5/97/bc/c597bc2d-339c-8463-e7e7-f47fe7f6f770/mzl.uhkigexq.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/08/a6/aa/08a6aa5a-6a45-fcb0-5e75-c78fc2a10d67/mzl.ckjxbwfu.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple128/v4/8e/72/69/8e72696d-fae0-0f81-4868-aa281ba30866/mzl.ucpnawyo.png/460x0w.jpg'>`Screenshot 3`</a> 
   -  `2020` `swift` 
   -  ☆`528` 
-- [GitHub contributions widget](https://github.com/fimuxd/GITGET)
-  -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/c12cfbbb-b3d0-464b-8ca2-745b8ab33e6b'>`Screenshot 1`</a> 
-  -  `2026` `swift` `firebase` `alamofire` `swiftyjson` 
-  -  ☆`159` 
 - [News API apps](https://github.com/dkhamsing/news): News app in the style of the NYT, CNN, BBC, Reddit, Twitter, Facebook - includes tvOS app, Today widget
   -  <a href='https://github.com/dkhamsing/news/raw/main/Images/tvos.png'>`Screenshot 1`</a>  <a href='https://github.com/dkhamsing/news/raw/main/Images/facebook.png'>`Screenshot 2`</a>  <a href='https://github.com/dkhamsing/news/raw/main/Images/washingtonpost.png'>`Screenshot 3`</a> 
   -  `2025` `swift` `tvos` `extension` 
@@ -2248,14 +2252,6 @@ Image, video, audio, reading — [back to top](#readme)
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/5ebd1009-9b8c-4ad8-9aff-c47a77a923e4'>`Screenshot 1`</a> 
   -  `2023` `swift` 
   -  ☆`82` 
-- [BringMyOwnBeer](https://github.com/fimuxd/BringMyOwnBeer-): Beer browser
-  -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/1b79c2dd-495e-4ce7-bf28-2e149085c91f'>`Screenshot 1`</a> 
-  -  `2021` `swift` `rxswift` `kingfisher` 
-  -  ☆`96` 
-- [BringMyOwnBeer](https://github.com/fimuxd/BringMyOwnBeer-Combine): Beer browser (Combine)
-  -  <a href='https://github.com/fimuxd/BringMyOwnBeer-Combine/raw/develop/ScreenShots/Random.png'>`Screenshot 1`</a> 
-  -  `2020` `swift` `combine` 
-  -  ☆`66` 
 - [CouchTracker](https://github.com/pietrocaselani/CouchTracker): Keep track of your favorite TV shows & movies using Trakt
   -  `2021` `swift` `trakt` `moya` `kingfisher` `mvvm` 
   -  ☆`54` 
@@ -2497,6 +2493,9 @@ Mostly using https://giphy.com/ — [back to top](#readme)
 - [Opaline](https://github.com/verback2308/Opaline): Lightweight, privacy-focused YouTube client
   -  `2026` `swift` `uikit` `youtube` 
   -  ☆`413` 
+- [OpenCaptions](https://github.com/leogaudin/opencaptions): Animated, word-by-word captions for your videos, transcribed on the device with Whisper or Parakeet, with nothing uploaded
+  - [` App Store`](https://apps.apple.com/app/id6820548922) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/55/c7/4555c77c-3726-a6c6-198e-07e7a52c5629/01.png/460x996bb.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/ae/b6/f7aeb64c-cbdc-02b4-a599-02dae854567d/02.png/460x996bb.png'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/5c/3c/865c3c45-d908-b8a4-7594-b308dda5ab5b/03.png/460x996bb.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `rust` `coreml` `ipad` `macos` 
 - [Plozz Player](https://github.com/brandomoore/Plozz): Play movies and shows from Jellyfin, Plex, Emby, Silo or network shares on iPhone, iPad and Apple TV
   - <a href=https://plozz.app>`https://plozz.app`</a>
   - [` App Store`](https://apps.apple.com/app/plozz-player/id6782668147) <a href='https://raw.githubusercontent.com/brandomoore/Plozz/main/docs/assets/app-store/apple-tv-c41faea853.jpg'>`Screenshot 1`</a> 
@@ -4523,6 +4522,10 @@ https://github.com/ReactiveX/RxSwift — [back to top](#readme)
   -  <a href='https://raw.githubusercontent.com/Dimillian/MovieSwiftUI/master/images/MovieSwiftUI_promo_new.png'>`Screenshot 1`</a> 
   -  `2024` `swift` `swiftui` `themoviedb` `combine` `ipad` `macos` 
   -  ☆`6522` 
+- [Multigravity](https://github.com/GHSaiMo/antigravity-mobile): Mobile companion for Google Antigravity coding agents with Dynamic Island command approvals, APNs notifications, Swarm hive topology, 5h/weekly quota widgets, and zero-knowledge E2EE relay via a local Go gateway
+  - <a href=https://multigravity.app>`https://multigravity.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6835508934) <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/hero.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/screen_03_island_approval.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/screen_05_quota_accounts.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `ai` 
 - [MVI-SwiftUI](https://github.com/VAnsimov/MVI-SwiftUI)
   -  `2024` `swift` `swiftui` `mvi` `model-view-intent` 
   -  ☆`81` 
