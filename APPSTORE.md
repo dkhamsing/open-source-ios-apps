@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **365** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **368** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -410,6 +410,10 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/id737216887) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple118/v4/74/06/aa/7406aaa2-1913-c66a-3896-b1bcc6f48f23/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/15/71/51/1571512a-a119-11e5-e5c5-7ddc15528ec9/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/1b/5f/7e/1b5f7e20-5478-6d36-a8e9-6353a37d94e9/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/a0/0b/99/a00b99a7-cb8c-2e54-802b-e828743e22bb/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/85/3b/b4/853bb4b2-3317-17b1-5ed5-7a12a5be6ca6/pr_source.png/460x0w.jpg'>`Screenshot 5`</a> 
   -  `2026` `objc` 
   -  ☆`113` 
+- [Multigravity](https://github.com/GHSaiMo/antigravity-mobile): Mobile companion for Google Antigravity coding agents with Dynamic Island command approvals, APNs notifications, Swarm hive topology, 5h/weekly quota widgets, and zero-knowledge E2EE relay via a local Go gateway
+  - <a href=https://multigravity.app>`https://multigravity.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6835508934) <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/hero.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/screen_03_island_approval.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/screen_05_quota_accounts.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `ai` 
 - [OC Pass](https://github.com/poly39-xoio/oc-pass-ios): Self-hosted OpenClaw assistant: pair once, then chat, send files and use voice input while the gateway stays on localhost
   - <a href=https://apps.apple.com/app/id6825438357>`https://apps.apple.com/app/id6825438357`</a>
   - [` App Store`](https://apps.apple.com/app/id6825438357) <a href='https://is1-ssl.mzstatic.com/image/thumb/5xSYFLWfjJgbgD16RY9s5w/900x1600bb.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/EFtXNEkI9h1MXUzeYvRxzQ/900x1600bb.png'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/O3dVyh_Lpp2DMA1kLzT9Bw/900x1600bb.png'>`Screenshot 3`</a> 
@@ -422,6 +426,10 @@ Jump to
   - <a href=https://orchestrator.inc>`https://orchestrator.inc`</a>
   - [` App Store`](https://apps.apple.com/app/id6792552173) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/0f/f2/190ff2b0-df38-44c3-80a6-dccac515e4d2/01-hero.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/48/9b/30489bec-43ca-31d6-3ec5-2bb810d0176c/02-two-devices.png/320x480bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/a6/89/9ba689c1-0273-4868-c29b-6d7bca13354e/03-device-top.png/320x480bb.jpg'>`Screenshot 3`</a> 
   - `react-native` `expo` `typescript` 
+- [Ovenlight](https://github.com/snowy-ghost/ovenlight): Brings the web apps you run on your own computer, like the ones your coding agent builds, to your phone and the phones of the people you share them with, without putting them on the public internet
+  - <a href=https://ovenlight.app>`https://ovenlight.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6817561066) <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/launcher-960.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/house-guide-960.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/join-960.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` 
 - [StackConnect](https://github.com/r1b2ns/stack-connect): Manage App Store Connect and Firebase from iPhone and iPad: versions and metadata, App Review submissions, TestFlight, customer reviews, certificates, team roles, Remote Config and Cloud Messaging, with keys kept in the Keychain and no server in between
   - [` App Store`](https://apps.apple.com/app/id6761390987) <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_6.png'>`Screenshot 3`</a> 
   - `swift` `swiftui` `swiftdata` `rust` `ipad` 
@@ -1373,6 +1381,9 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/moblin/id6466745933) <a href='https://raw.githubusercontent.com/eerimoq/moblin/main/docs/iphone15-pro-max-screenshot.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/eerimoq/moblin/main/docs/watch-series-9-screenshot.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/eerimoq/moblin/main/docs/watch-series-9-screenshot-chat.png'>`Screenshot 3`</a> 
   -  `2026` `swift` 
   -  ☆`792` 
+- [OpenCaptions](https://github.com/leogaudin/opencaptions): Animated, word-by-word captions for your videos, transcribed on the device with Whisper or Parakeet, with nothing uploaded
+  - [` App Store`](https://apps.apple.com/app/id6820548922) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/55/c7/4555c77c-3726-a6c6-198e-07e7a52c5629/01.png/460x996bb.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/ae/b6/f7aeb64c-cbdc-02b4-a599-02dae854567d/02.png/460x996bb.png'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/5c/3c/865c3c45-d908-b8a4-7594-b308dda5ab5b/03.png/460x996bb.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `rust` `coreml` `ipad` `macos` 
 - [Plozz Player](https://github.com/brandomoore/Plozz): Play movies and shows from Jellyfin, Plex, Emby, Silo or network shares on iPhone, iPad and Apple TV
   - <a href=https://plozz.app>`https://plozz.app`</a>
   - [` App Store`](https://apps.apple.com/app/plozz-player/id6782668147) <a href='https://raw.githubusercontent.com/brandomoore/Plozz/main/docs/assets/app-store/apple-tv-c41faea853.jpg'>`Screenshot 1`</a> 
@@ -2352,6 +2363,10 @@ https://github.com/ReactiveX/RxSwift — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/khabit/id1533656718) <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_3.png'>`Screenshot 3`</a> 
   -  `2023` `swift` `swiftui` 
   -  ☆`67` 
+- [Multigravity](https://github.com/GHSaiMo/antigravity-mobile): Mobile companion for Google Antigravity coding agents with Dynamic Island command approvals, APNs notifications, Swarm hive topology, 5h/weekly quota widgets, and zero-knowledge E2EE relay via a local Go gateway
+  - <a href=https://multigravity.app>`https://multigravity.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6835508934) <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/hero.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/screen_03_island_approval.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/screen_05_quota_accounts.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `ai` 
 - [OpenHikes](https://github.com/ZsomborRajki/OpenHikes): Private, local-first hiking app with free offline maps of any country, GPS recording matched to OpenStreetMap trails, trail drawing, GPX import/export and iCloud sync
   - [` App Store`](https://apps.apple.com/app/openhikes/id6787467479) <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-recording-a-hike.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/08-draw-your-own-trail.webp'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp'>`Screenshot 4`</a> 
   - `swift` `swiftui` `swiftdata` `mapkit` `cloudkit` `weatherkit` `widgetkit` `activitykit` `watchos` `openstreetmap api` `gpx` 

@@ -35119,7 +35119,7 @@
       "tags": [
         "swift",
         "swiftui",
-        "cloudkit"
+        "cloudkit", "archive"
       ],
       "description": "Private relationship journal with a closeness-weighted constellation, standing notes and a chronological memory log for each person",
       "source": "https://github.com/sarthakagrawal927/kith",
@@ -37337,6 +37337,31 @@
       ],
       "date_added": "Dec 4 2026",
       "suggested_by": "@khlebobul"
+    },
+    {
+      "title": "Multigravity",
+      "category-ids": [
+        "developer",
+        "swiftui"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad",
+        "ai"
+      ],
+      "description": "Mobile companion for Google Antigravity coding agents with Dynamic Island command approvals, APNs notifications, Swarm hive topology, 5h/weekly quota widgets, and zero-knowledge E2EE relay via a local Go gateway",
+      "source": "https://github.com/GHSaiMo/antigravity-mobile",
+      "itunes": "https://apps.apple.com/app/id6835508934",
+      "homepage": "https://multigravity.app",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/hero.jpg",
+        "https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/screen_03_island_approval.jpg",
+        "https://raw.githubusercontent.com/GHSaiMo/antigravity-mobile/main/images/en/screen_05_quota_accounts.jpg"
+      ],
+      "date_added": "Dec 4 2026",
+      "suggested_by": "@GHSaiMo"
     }
   ]
 }
