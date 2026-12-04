@@ -37318,6 +37318,27 @@
       "suggested_by": "@dimitricole"
     },
     {
+      "title": "minimo (video)",
+      "category-ids": [
+        "video",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "description": "Compress videos on your device with batch processing, adjustable quality settings, size estimates and before-and-after comparison",
+      "source": "https://github.com/minimo-pro/minimo_video",
+      "homepage": "https://minimo-video.vercel.app",
+      "itunes": "https://apps.apple.com/app/id6787456951",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/minimo-pro/minimo_video/main/screenshots/github.png"
+      ],
+      "date_added": "Dec 4 2026",
+      "suggested_by": "@khlebobul"
+    },
+    {
       "title": "Multigravity",
       "category-ids": [
         "developer",
