@@ -37362,6 +37362,30 @@
       ],
       "date_added": "Dec 4 2026",
       "suggested_by": "@GHSaiMo"
+    },
+    {
+      "title": "Hermex",
+      "category-ids": [
+        "developer",
+        "swiftui"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad",
+        "ai"
+      ],
+      "description": "Connect to a self-hosted Hermes agent to run sessions, review changes and manage tasks from a phone or tablet",
+      "source": "https://github.com/uzairansaruzi/hermex",
+      "homepage": "https://hermexapp.com",
+      "itunes": "https://apps.apple.com/app/hermex/id6767006319",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/uzairansaruzi/hermex/master/docs/assets/readme/screenshot-chat.png",
+        "https://raw.githubusercontent.com/uzairansaruzi/hermex/master/docs/assets/readme/screenshot-git.png"
+      ],
+      "date_added": "Dec 4 2026",
+      "suggested_by": "@brunnojob"
     }
   ]
 }
