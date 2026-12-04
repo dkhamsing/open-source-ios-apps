@@ -22275,7 +22275,7 @@
         "swift",
         "firebase",
         "alamofire",
-        "swiftyjson"
+        "swiftyjson", "archive"
       ],
       "date_added": "May 17 2020",
       "suggested_by": "@dkhamsing",
@@ -23573,7 +23573,7 @@
       "tags": [
         "swift",
         "rxswift",
-        "kingfisher"
+        "kingfisher", "archive"
       ],
       "stars": 96,
       "date_added": "Jun 17 2020",
@@ -26027,7 +26027,7 @@
       "source": "https://github.com/fimuxd/BringMyOwnBeer-Combine",
       "tags": [
         "swift",
-        "combine"
+        "combine", "archive"
       ],
       "stars": 66,
       "date_added": "Oct 25 2020",
@@ -37245,6 +37245,77 @@
       ],
       "date_added": "Dec 1 2026",
       "suggested_by": "@0xc22b"
+    },
+    {
+      "title": "Local AI",
+      "category-ids": [
+        "productivity",
+        "react-native"
+      ],
+      "tags": [
+        "react-native",
+        "expo",
+        "typescript",
+        "ai",
+        "llm"
+      ],
+      "description": "Chat with the AI models on your own computer through Ollama or LM Studio; the AI adds calendar events and reminders after you confirm, and several AIs can discuss in one chat",
+      "source": "https://github.com/yu-ken0207/local-chat",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/chat-en.jpg",
+        "https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/models-en.jpg",
+        "https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/agents-en.jpg"
+      ],
+      "date_added": "Dec 3 2026",
+      "suggested_by": "@yu-ken0207"
+    },
+    {
+      "title": "OpenCaptions",
+      "category-ids": [
+        "video"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "rust",
+        "coreml",
+        "ipad",
+        "macos"
+      ],
+      "description": "Animated, word-by-word captions for your videos, transcribed on the device with Whisper or Parakeet, with nothing uploaded",
+      "source": "https://github.com/leogaudin/opencaptions",
+      "itunes": "https://apps.apple.com/app/id6820548922",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/45/55/c7/4555c77c-3726-a6c6-198e-07e7a52c5629/01.png/460x996bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f7/ae/b6/f7aeb64c-cbdc-02b4-a599-02dae854567d/02.png/460x996bb.png",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/86/5c/3c/865c3c45-d908-b8a4-7594-b308dda5ab5b/03.png/460x996bb.png"
+      ],
+      "date_added": "Dec 1 2026",
+      "suggested_by": "@leogaudin"
+    },
+    {
+      "title": "Ovenlight",
+      "category-ids": [
+        "developer"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Brings the web apps you run on your own computer, like the ones your coding agent builds, to your phone and the phones of the people you share them with, without putting them on the public internet",
+      "source": "https://github.com/snowy-ghost/ovenlight",
+      "itunes": "https://apps.apple.com/app/id6817561066",
+      "homepage": "https://ovenlight.app",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/launcher-960.jpg",
+        "https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/house-guide-960.jpg",
+        "https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/join-960.jpg"
+      ],
+      "date_added": "Dec 3 2026",
+      "suggested_by": "@dimitricole"
     },
     {
       "title": "minimo (video)",
