@@ -37362,6 +37362,25 @@
       ],
       "date_added": "Dec 4 2026",
       "suggested_by": "@GHSaiMo"
+    },
+    {
+      "title": "Inferno for iPhone",
+      "category-ids": [
+        "emulator"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Emulate an iPhone 11 running iOS 14 on an iPhone, with guest touch, terminal and file transfer",
+      "source": "https://github.com/MakrSas/Inferno-iOS",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/MakrSas/Inferno-iOS/main/docs/screenshots/home.jpg",
+        "https://raw.githubusercontent.com/MakrSas/Inferno-iOS/main/docs/screenshots/shell.jpg"
+      ],
+      "date_added": "Dec 4 2026",
+      "suggested_by": "@brunnojob"
     }
   ]
 }
