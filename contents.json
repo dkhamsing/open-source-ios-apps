@@ -37339,6 +37339,27 @@
       "suggested_by": "@khlebobul"
     },
     {
+      "title": "minimo (photo)",
+      "category-ids": [
+        "photo",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "description": "Compress photos on your device with batch processing, adjustable quality settings, EXIF preservation and before-and-after comparison",
+      "source": "https://github.com/minimo-pro/minimo_photo",
+      "homepage": "https://minimo-photo.vercel.app",
+      "itunes": "https://apps.apple.com/app/id6822256099",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/minimo-pro/minimo_photo/main/docs/images/store-preview.png"
+      ],
+      "date_added": "Dec 4 2026",
+      "suggested_by": "@khlebobul"
+    },
+    {
       "title": "Multigravity",
       "category-ids": [
         "developer",
