@@ -35098,7 +35098,7 @@
       "tags": [
         "swift",
         "swiftui",
-        "cloudkit"
+        "cloudkit", "archive"
       ],
       "description": "Workout player for structured strength, cardio and mobility programmes with set recording, rest timing and target comparisons",
       "source": "https://github.com/Significant-Hobbies/setline",
