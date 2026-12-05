@@ -387,6 +387,7 @@ This is an archive of the [main list](https://github.com/dkhamsing/open-source-i
 - [keyacid](https://github.com/keyacid/keyacid-iOS)
 - [KeyCo](https://github.com/KeyCoApp/KeyCo)
 - [Kiosk](https://github.com/artsy/eidolon)
+- [Kith](https://github.com/sarthakagrawal927/kith)
 - [Knil](https://github.com/ethanhuang13/knil)
 - [Knock](https://github.com/MatheusCavalca/Knock)
 - [Knuff](https://github.com/KnuffApp/Knuff-iOS)

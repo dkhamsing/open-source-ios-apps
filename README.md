@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1785-green.svg) ![](https://img.shields.io/badge/Updated-December%20%204,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1789-green.svg) ![](https://img.shields.io/badge/Updated-December%20%205,%202026-lightgrey.svg)
 
 Jump to
 
@@ -731,6 +731,10 @@ Jump to
 - [Harbour](https://github.com/rrroyal/Harbour): Docker/Portainer app
   -  `2026` `swift` `docker` `swiftui` `ipad` 
   -  ☆`769` 
+- [Hermex](https://github.com/uzairansaruzi/hermex): Connect to a self-hosted Hermes agent to run sessions, review changes and manage tasks from a phone or tablet
+  - <a href=https://hermexapp.com>`https://hermexapp.com`</a>
+  - [` App Store`](https://apps.apple.com/app/hermex/id6767006319) <a href='https://raw.githubusercontent.com/uzairansaruzi/hermex/master/docs/assets/readme/screenshot-chat.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/uzairansaruzi/hermex/master/docs/assets/readme/screenshot-git.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `ipad` `ai` 
 - [HTTP/S Response Code Lookup](https://github.com/Person2099/HTTPS-Responses): Quick and easy way to lookup HTTP response codes
   - <a href=https://httpsresponselookup.onuniverse.com>`https://httpsresponselookup.onuniverse.com`</a>
   -  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/a6/75/0d/a6750dee-7361-ca1f-34bc-804b2b0d79e4/56caf957-c128-4b7a-8458-106a0de6fdaa_Simulator_Screen_Shot_-_iPhone_12_Pro_Max_-_2021-09-06_at_19.29.40.png/460x0w.webp'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/e7/9e/c6/e79ec63c-db19-2029-165d-ce6fc55500d1/c30f507f-54df-4fe8-bc7f-44c86a61a72c_Simulator_Screen_Shot_-_iPhone_12_Pro_Max_-_2021-09-06_at_19.39.33.png/460x0w.webp'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/81/01/ea/8101ea88-c459-e2b2-e18f-03eb42ccd5ff/5324ca34-a122-46fa-a618-1bb03d6afe7d_Simulator_Screen_Shot_-_iPhone_12_Pro_Max_-_2021-09-06_at_19.39.48.png/460x0w.webp'>`Screenshot 3`</a> 
@@ -2425,6 +2429,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/metax/id1376589355) <a href='https://raw.githubusercontent.com/Ckitakishi/MetaX/master/Screenshots/iPhone_en.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Ckitakishi/MetaX/master/Screenshots/iPad_en.png'>`Screenshot 2`</a> 
   -  `2026` `swift` 
   -  ☆`227` 
+- [minimo (photo)](https://github.com/minimo-pro/minimo_photo): Compress photos on your device with batch processing, adjustable quality settings, EXIF preservation and before-and-after comparison
+  - <a href=https://minimo-photo.vercel.app>`https://minimo-photo.vercel.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6822256099) <a href='https://raw.githubusercontent.com/minimo-pro/minimo_photo/main/docs/images/store-preview.png'>`Screenshot 1`</a> 
+  - `flutter` `dart` 
 - [Origin Lens](https://github.com/aloth/origin-lens): Verify image provenance with C2PA Content Credentials and EXIF metadata
   - [` App Store`](https://apps.apple.com/app/origin-lens/id6756628121) <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analyze-image-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analysis-results-exif.png'>`Screenshot 2`</a> 
   -  `2026` `flutter` `dart` `rust` `ipad` 
@@ -2486,6 +2494,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
 - [Loadify](https://github.com/VishwaiOSDev/Loadify-iOS): Instant YouTube video downloader
   -  `2026` `swift` `swift5` `download` `youtube` `downloader` 
   -  ☆`152` 
+- [minimo (video)](https://github.com/minimo-pro/minimo_video): Compress videos on your device with batch processing, adjustable quality settings, size estimates and before-and-after comparison
+  - <a href=https://minimo-video.vercel.app>`https://minimo-video.vercel.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6787456951) <a href='https://raw.githubusercontent.com/minimo-pro/minimo_video/main/screenshots/github.png'>`Screenshot 1`</a> 
+  - `flutter` `dart` 
 - [Moblin](https://github.com/eerimoq/moblin): IRL streaming
   - [` App Store`](https://apps.apple.com/app/moblin/id6466745933) <a href='https://raw.githubusercontent.com/eerimoq/moblin/main/docs/iphone15-pro-max-screenshot.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/eerimoq/moblin/main/docs/watch-series-9-screenshot.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/eerimoq/moblin/main/docs/watch-series-9-screenshot-chat.png'>`Screenshot 3`</a> 
   -  `2026` `swift` 
@@ -2843,6 +2855,10 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6817631006) <a href='https://raw.githubusercontent.com/kabrapratik28/ThumbFree/main/docs/brand/common/readme/iphone-1-listening.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/kabrapratik28/ThumbFree/main/docs/brand/common/readme/iphone-2-typed.png'>`Screenshot 2`</a> 
   -  `2026` `swift` `swiftui` `coreml` 
   -  ☆`27` 
+- [Trina AX](https://github.com/trina-app/trina-ax): Support team's own Trina AX server, with shared files, chat rooms and an AI that sees only the folders the signed-in person may open
+  - <a href=https://ax.trina.app>`https://ax.trina.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6829192435) <a href='https://raw.githubusercontent.com/trina-app/trina-ax/main/docs/images/readme/v4/team-drive.webp'>`Screenshot 1`</a> 
+  - `typescript` `react-native` `expo` 
 - [Yihu](https://github.com/alexlee2046/yihu-ios): An iPhone voice companion for your own web workspace, with on-device recognition and reviewed draft insertion, without automatic sending.
   - <a href=https://getyihu.com/>`https://getyihu.com/`</a>
   - [` App Store`](https://apps.apple.com/us/app/yihu/id6819057500) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/a6/d7/7ca6d774-feda-c798-4c55-d95ad98e9786/iphone-connect.png/320x480bb.jpg'>`Screenshot 1`</a> 
@@ -3217,9 +3233,6 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/critical-maps/id918669647) <a href='https://github.com/user-attachments/assets/714ed171-9871-4ca3-8db9-45740fc55972'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` `combine` `tca` `snapshottesting` 
   -  ☆`322` 
-- [Kith](https://github.com/sarthakagrawal927/kith): Private relationship journal with a closeness-weighted constellation, standing notes and a chronological memory log for each person
-  -  <a href='https://raw.githubusercontent.com/Significant-Hobbies/kith/main/ios/artifacts/simulator/constellation.png'>`Screenshot 1`</a> 
-  -  `2026` `swift` `swiftui` `cloudkit` 
 - [Mlem](https://github.com/mlemgroup/mlem): A Lemmy client
   - [` App Store`](https://apps.apple.com/app/id6450543782) <a href='https://mlem.group/screenshots/showcase/feeds.jpeg'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` 
@@ -3872,6 +3885,14 @@ https://flutter.dev — [back to top](#readme)
 - [Minimalistic Push](https://github.com/jonaspoxleitner/minimalistic_push): Track your push-ups and see an overview of your sessions
   -  `2022` `flutter` `dart` 
   -  ☆`13` 
+- [minimo (photo)](https://github.com/minimo-pro/minimo_photo): Compress photos on your device with batch processing, adjustable quality settings, EXIF preservation and before-and-after comparison
+  - <a href=https://minimo-photo.vercel.app>`https://minimo-photo.vercel.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6822256099) <a href='https://raw.githubusercontent.com/minimo-pro/minimo_photo/main/docs/images/store-preview.png'>`Screenshot 1`</a> 
+  - `flutter` `dart` 
+- [minimo (video)](https://github.com/minimo-pro/minimo_video): Compress videos on your device with batch processing, adjustable quality settings, size estimates and before-and-after comparison
+  - <a href=https://minimo-video.vercel.app>`https://minimo-video.vercel.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6787456951) <a href='https://raw.githubusercontent.com/minimo-pro/minimo_video/main/screenshots/github.png'>`Screenshot 1`</a> 
+  - `flutter` `dart` 
 - [newsline](https://github.com/ayush221b/newsline)
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/3122442c-d888-4062-9d51-5be9f074fa75'>`Screenshot 1`</a> 
   -  `2020` `flutter` `dart` 
@@ -4439,6 +4460,10 @@ https://github.com/ReactiveX/RxSwift — [back to top](#readme)
 - [Harbour](https://github.com/rrroyal/Harbour): Docker/Portainer app
   -  `2026` `swift` `docker` `swiftui` `ipad` 
   -  ☆`769` 
+- [Hermex](https://github.com/uzairansaruzi/hermex): Connect to a self-hosted Hermes agent to run sessions, review changes and manage tasks from a phone or tablet
+  - <a href=https://hermexapp.com>`https://hermexapp.com`</a>
+  - [` App Store`](https://apps.apple.com/app/hermex/id6767006319) <a href='https://raw.githubusercontent.com/uzairansaruzi/hermex/master/docs/assets/readme/screenshot-chat.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/uzairansaruzi/hermex/master/docs/assets/readme/screenshot-git.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `ipad` `ai` 
 - [Hour Blocks](https://github.com/jtsaeed/Hour-Blocks): Day Planner
   - [` App Store`](https://apps.apple.com/app/hour-blocks-day-planner/id1456275153)
   -  `2021` `swift` `swiftui` `ipad` `macos` 
