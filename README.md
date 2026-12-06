@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1789-green.svg) ![](https://img.shields.io/badge/Updated-December%20%205,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1790-green.svg) ![](https://img.shields.io/badge/Updated-December%20%206,%202026-lightgrey.svg)
 
 Jump to
 
@@ -2085,6 +2085,10 @@ https://www.apple.com/researchkit/ — [back to top](#readme)
 Image, video, audio, reading — [back to top](#readme) 
  
 
+- [AMR Client](https://github.com/1orgar/amr-client-ios): Remote control for the AMR bit-perfect macOS Apple Music server with pure OLED UI, DAC & DSP signal-path telemetry, Live Activities, inline digital booklets and 60 fps StandBy RTA
+  - <a href=https://amraudio.app>`https://amraudio.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6841681458) <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-iphone-now-playing.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-iphone-signal-path.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-ipad-home.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `music` 
 - [Articles](https://github.com/Sophiestication/Articles)
   -  <a href='https://user-images.githubusercontent.com/4723115/225442464-d2c22add-0525-436e-9d01-9d24d1d5d8d3.png'>`Screenshot 1`</a> 
   -  `2023` `objc` 
@@ -2152,6 +2156,10 @@ Image, video, audio, reading — [back to top](#readme)
 [back to top](#readme) 
  
 
+- [AMR Client](https://github.com/1orgar/amr-client-ios): Remote control for the AMR bit-perfect macOS Apple Music server with pure OLED UI, DAC & DSP signal-path telemetry, Live Activities, inline digital booklets and 60 fps StandBy RTA
+  - <a href=https://amraudio.app>`https://amraudio.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6841681458) <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-iphone-now-playing.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-iphone-signal-path.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-ipad-home.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `music` 
 - [Analog Synth X](https://github.com/audiokit/AudioKit): Simple analog synthesizer music keyboard example
   -  <a href='https://cdn-images-1.medium.com/v2/resize:fit:800/1*hj0rxmPvapxpY1URdvw97A.png'>`Screenshot 1`</a> 
   -  `2026` `swift` 

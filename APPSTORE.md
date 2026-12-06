@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **372** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **373** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -1198,6 +1198,10 @@ https://www.apple.com/researchkit/ — [back to top](#readme)
 Image, video, audio, reading — [back to top](#readme) 
  
 
+- [AMR Client](https://github.com/1orgar/amr-client-ios): Remote control for the AMR bit-perfect macOS Apple Music server with pure OLED UI, DAC & DSP signal-path telemetry, Live Activities, inline digital booklets and 60 fps StandBy RTA
+  - <a href=https://amraudio.app>`https://amraudio.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6841681458) <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-iphone-now-playing.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-iphone-signal-path.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-ipad-home.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `music` 
 - [MuPDF](https://github.com/ArtifexSoftware/mupdf): A PDF, XPS/OpenXPS, CBZ & EPUB document viewer
   - <a href=https://mupdf.com/>`https://mupdf.com/`</a>
   - [` App Store`](https://apps.apple.com/app/id482941798) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/c3/ac/f7/c3acf7d1-9fb6-a5bc-6e09-8ccc70bf3e97/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/77/69/aa/7769aa4a-5e2f-f145-f89e-541c94ac74a7/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple123/v4/62/0b/52/620b5289-7cdb-fa7a-4883-0d3565d87690/pr_source.png/460x0w.jpg'>`Screenshot 3`</a> 
@@ -1238,6 +1242,10 @@ Image, video, audio, reading — [back to top](#readme)
 [back to top](#readme) 
  
 
+- [AMR Client](https://github.com/1orgar/amr-client-ios): Remote control for the AMR bit-perfect macOS Apple Music server with pure OLED UI, DAC & DSP signal-path telemetry, Live Activities, inline digital booklets and 60 fps StandBy RTA
+  - <a href=https://amraudio.app>`https://amraudio.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6841681458) <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-iphone-now-playing.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-iphone-signal-path.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/1orgar/amr-client-ios/main/docs/images/screen-ipad-home.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `music` 
 - [AudioKitSynthOne](https://github.com/AudioKit/AudioKitSynthOne): Free synthesizer https://audiokitpro.com/synth/
   - <a href=https://audiokitpro.com/synth/>`https://audiokitpro.com/synth/`</a>
   - [` App Store`](https://apps.apple.com/app/audiokit-synth-one-synthesizer/id1371050497) <a href='https://github.com/user-attachments/assets/ec2cfd29-0302-44f4-be0a-0d13f12e91ad'>`Screenshot 1`</a> 
