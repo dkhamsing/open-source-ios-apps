@@ -1,6 +1,6 @@
 # Open-Source iOS Apps Latest
 
-## Lastest additions to the [main list](https://github.com/dkhamsing/open-source-ios-apps)
+## Latest additions to the [main list](https://github.com/dkhamsing/open-source-ios-apps)
 
 1. [AMR Client](https://github.com/1orgar/amr-client-ios)
 2. [Hermex](https://github.com/uzairansaruzi/hermex)

@@ -327,6 +327,6 @@ write_list(j, APPSTORE, subtitle_app_store, true)
 subtitle_archive = "This is an archive of the [main list](https://github.com/dkhamsing/open-source-ios-apps) for projects that are no longer maintained / old.\n\n"
 write_archive(j, subtitle_archive)
 
-subtitle_latest = "## Lastest additions to the [main list](https://github.com/dkhamsing/open-source-ios-apps)\n"
+subtitle_latest = "## Latest additions to the [main list](https://github.com/dkhamsing/open-source-ios-apps)\n"
 subtitle_updated = "## Most recently updated\n"
 write_latest(j, LATEST_NUM, subtitle_latest, subtitle_updated)
