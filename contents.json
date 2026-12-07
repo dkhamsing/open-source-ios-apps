@@ -37451,6 +37451,27 @@
       "suggested_by": "@khlebobul"
     },
     {
+      "title": "Board Buddy",
+      "category-ids": [
+        "game",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "description": "Track scores and look up rules for board and card games, with dedicated scoring tools and a universal counter",
+      "source": "https://github.com/khlebobul/board_buddy",
+      "homepage": "https://boardbuddyapp.vercel.app",
+      "itunes": "https://apps.apple.com/app/id6743980638",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/khlebobul/board_buddy/main/docs/store-preview.png"
+      ],
+      "date_added": "Dec 7 2026",
+      "suggested_by": "@khlebobul"
+    },
+    {
       "title": "AMR Client",
       "category-ids": [
         "audio",
