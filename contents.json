@@ -37430,6 +37430,27 @@
       "suggested_by": "@brunnojob"
     },
     {
+      "title": "Pegma",
+      "category-ids": [
+        "game",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "description": "Classic peg solitaire puzzle with an interactive tutorial, available move hints, undo and redo",
+      "source": "https://github.com/khlebobul/pegma",
+      "homepage": "https://pegma.vercel.app",
+      "itunes": "https://apps.apple.com/app/id6754343848",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/khlebobul/pegma/main/screenshots/github.jpg"
+      ],
+      "date_added": "Dec 7 2026",
+      "suggested_by": "@khlebobul"
+    },
+    {
       "title": "AMR Client",
       "category-ids": [
         "audio",
