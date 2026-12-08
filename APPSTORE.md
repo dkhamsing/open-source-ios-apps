@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **374** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **377** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -828,6 +828,10 @@ File Management — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/ar-multipendulum/id1583322801) <a href='https://is3-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/0c/37/91/0c3791f3-97cc-6229-0535-d2482c1bbb45/0e4dc155-6721-4be7-91f7-4a6426dfcfe4_Move_Pendulums__U0028iPhone_U002c_full-screen_U0029.png/600x0w.webp'>`Screenshot 1`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/ad/86/cd/ad86cd62-077d-3675-8b31-bddded73ea69/253528ba-4df8-445b-95a7-e182aecffb08_Interact_With_Simulation__U0028iPhone_U002c_full-screen_U0029.png/600x0w.webp'>`Screenshot 2`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/ff/88/5d/ff885da7-b568-8c29-cbd9-9f7213c1624f/75815eef-0ecb-4f9d-8379-2e58d7718a44_LiDAR_Comparison__U0028iPhone_U0029.png/600x0w.webp'>`Screenshot 3`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/ba/cf/0b/bacf0bb4-47c0-2f82-41f3-5ac658398a8d/8536dad0-5183-45ac-b308-466194fde85a_AR_Headset_Experience__U0028full-screen_U0029.png/600x0w.webp'>`Screenshot 4`</a> 
   -  `2021` `swift` `swiftui` `metal` `arkit` `vision` 
   -  ☆`43` 
+- [Board Buddy](https://github.com/khlebobul/board_buddy): Track scores and look up rules for board and card games, with dedicated scoring tools and a universal counter
+  - <a href=https://boardbuddyapp.vercel.app>`https://boardbuddyapp.vercel.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6743980638) <a href='https://raw.githubusercontent.com/khlebobul/board_buddy/main/docs/store-preview.png'>`Screenshot 1`</a> 
+  - `flutter` `dart` 
 - [Brass Pawn](https://github.com/minchopm/chess-trainer): Offline chess tactics, positional judgement, and endgame trainer powered by Stockfish 18 and Reckless.
   - <a href=https://brasspawn.com>`https://brasspawn.com`</a>
   - [` App Store`](https://apps.apple.com/us/app/brass-pawn-chess-trainer/id6803566012)
@@ -1339,6 +1343,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/blear-create-blurry-wallpapers/id994182280) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/92/6f/a4/926fa4b0-7002-a610-2d29-aa5d0598ffaf/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/4c/af/9b/4caf9b23-c3a5-8177-c7cd-f02e4e3d7ba2/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/52/fb/46/52fb4604-c9fb-1799-ba61-3c1523986e03/pr_source.png/460x0w.jpg'>`Screenshot 3`</a> 
   -  `2026` `objc` 
   -  ☆`574` 
+- [Cloudroll](https://github.com/keasbeexd/cloudroll): Native client for Memories, the Nextcloud photo app: your iPhone's photos and your Nextcloud library in one timeline, upload, a native viewer with Live Photos, editing, Face ID lock and several accounts
+  - <a href=https://keasbeexd.github.io/cloudroll/>`https://keasbeexd.github.io/cloudroll/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6834525872)
+  - `swift` `swiftui` `wkwebview` `photokit` `storekit2` `nextcloud` 
 - [Compresso](https://github.com/iziuqo/compresso): Make photos smaller for messages, email and upload forms, entirely on the device, with no uploads, account or ads
   - <a href=https://compresso.izaias.xyz>`https://compresso.izaias.xyz`</a>
   - [` App Store`](https://apps.apple.com/app/id6829326032)
@@ -1666,6 +1674,9 @@ https://newsapi.org/ — [back to top](#readme)
 [back to top](#readme) 
  
 
+- [2FAS Auth](https://github.com/twofas/2fas-ios): Generate time- and counter-based two-factor authentication codes for online accounts
+  - [` App Store`](https://apps.apple.com/app/id1217793794) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/6b/29/da6b2934-79dd-0621-000b-5332db939def/01_1_main_screen.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/21/81/67218184-14d5-87d4-abe8-f9b8583c6c77/02_2_main_screen.png/320x480bb.jpg'>`Screenshot 2`</a> 
+  - `swift` 
 - [BitTool Signer](https://github.com/bitbill/bittool-signer-ios): Offline transaction signer using QR codes for Bitcoin PSBT and EVM signing
   - <a href=https://bittool.com/signer/>`https://bittool.com/signer/`</a>
   - [` App Store`](https://apps.apple.com/app/id6823781498) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/0e/81/bb0e8195-9740-469a-3b95-4a60bd7ecd1c/01-air-gapped.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/3f/ce/0c3fcef6-6058-0602-9b63-a4cba52d6383/02-review.png/320x480bb.jpg'>`Screenshot 2`</a> 
@@ -2128,6 +2139,10 @@ https://flutter.dev — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/se/app/airdash-file-sharing/id1596599922) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple112/v4/bd/d1/65/bdd16515-3594-0d63-7486-3e3a5635aaf8/bb596084-a356-4916-bdd0-aede1ef119ea_Simulator_Screen_Shot_-_iPhone_13_-_2022-06-20_at_18.48.30.png/460x0w.webp'>`Screenshot 1`</a> 
   -  `2026` `flutter` `webrtc` 
   -  ☆`671` 
+- [Board Buddy](https://github.com/khlebobul/board_buddy): Track scores and look up rules for board and card games, with dedicated scoring tools and a universal counter
+  - <a href=https://boardbuddyapp.vercel.app>`https://boardbuddyapp.vercel.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6743980638) <a href='https://raw.githubusercontent.com/khlebobul/board_buddy/main/docs/store-preview.png'>`Screenshot 1`</a> 
+  - `flutter` `dart` 
 - [DartPDF](https://github.com/ben-milanko/dart-pdf/tree/main/app): PDF editor for annotating documents and filling forms
   - <a href=https://dart-pdf.com/>`https://dart-pdf.com/`</a>
   - [` App Store`](https://apps.apple.com/app/id6780083686) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/5c/fb/ef5cfb41-b366-a352-0e64-43a466f850b3/02-editor.png/600x1300bb-60.jpg'>`Screenshot 1`</a> 

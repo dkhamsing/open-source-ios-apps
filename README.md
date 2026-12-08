@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1791-green.svg) ![](https://img.shields.io/badge/Updated-December%20%207,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1794-green.svg) ![](https://img.shields.io/badge/Updated-December%20%208,%202026-lightgrey.svg)
 
 Jump to
 
@@ -1451,6 +1451,10 @@ File Management — [back to top](#readme)
   -  <a href='https://github.com/pedrommcarrasco/ARbusters/blob/master/screenshots.png?raw=true'>`Screenshot 1`</a> 
   -  `2020` `swift` 
   -  ☆`108` 
+- [Board Buddy](https://github.com/khlebobul/board_buddy): Track scores and look up rules for board and card games, with dedicated scoring tools and a universal counter
+  - <a href=https://boardbuddyapp.vercel.app>`https://boardbuddyapp.vercel.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6743980638) <a href='https://raw.githubusercontent.com/khlebobul/board_buddy/main/docs/store-preview.png'>`Screenshot 1`</a> 
+  - `flutter` `dart` 
 - [Brass Pawn](https://github.com/minchopm/chess-trainer): Offline chess tactics, positional judgement, and endgame trainer powered by Stockfish 18 and Reckless.
   - <a href=https://brasspawn.com>`https://brasspawn.com`</a>
   - [` App Store`](https://apps.apple.com/us/app/brass-pawn-chess-trainer/id6803566012)
@@ -2408,6 +2412,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
 - [Blurry](https://github.com/meteochu/Blurry)
   -  `2021` `swift` 
   -  ☆`24` 
+- [Cloudroll](https://github.com/keasbeexd/cloudroll): Native client for Memories, the Nextcloud photo app: your iPhone's photos and your Nextcloud library in one timeline, upload, a native viewer with Live Photos, editing, Face ID lock and several accounts
+  - <a href=https://keasbeexd.github.io/cloudroll/>`https://keasbeexd.github.io/cloudroll/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6834525872)
+  - `swift` `swiftui` `wkwebview` `photokit` `storekit2` `nextcloud` 
 - [Compresso](https://github.com/iziuqo/compresso): Make photos smaller for messages, email and upload forms, entirely on the device, with no uploads, account or ads
   - <a href=https://compresso.izaias.xyz>`https://compresso.izaias.xyz`</a>
   - [` App Store`](https://apps.apple.com/app/id6829326032)
@@ -3054,6 +3062,9 @@ https://newsapi.org/ — [back to top](#readme)
 [back to top](#readme) 
  
 
+- [2FAS Auth](https://github.com/twofas/2fas-ios): Generate time- and counter-based two-factor authentication codes for online accounts
+  - [` App Store`](https://apps.apple.com/app/id1217793794) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/6b/29/da6b2934-79dd-0621-000b-5332db939def/01_1_main_screen.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/21/81/67218184-14d5-87d4-abe8-f9b8583c6c77/02_2_main_screen.png/320x480bb.jpg'>`Screenshot 2`</a> 
+  - `swift` 
 - [BitTool Signer](https://github.com/bitbill/bittool-signer-ios): Offline transaction signer using QR codes for Bitcoin PSBT and EVM signing
   - <a href=https://bittool.com/signer/>`https://bittool.com/signer/`</a>
   - [` App Store`](https://apps.apple.com/app/id6823781498) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/bb/0e/81/bb0e8195-9740-469a-3b95-4a60bd7ecd1c/01-air-gapped.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/0c/3f/ce/0c3fcef6-6058-0602-9b63-a4cba52d6383/02-review.png/320x480bb.jpg'>`Screenshot 2`</a> 
@@ -3802,6 +3813,10 @@ https://flutter.dev — [back to top](#readme)
 - [BMI Calculator](https://github.com/londonappbrewery/bmi-calculator-flutter)
   -  `2023` `flutter` `dart` 
   -  ☆`203` 
+- [Board Buddy](https://github.com/khlebobul/board_buddy): Track scores and look up rules for board and card games, with dedicated scoring tools and a universal counter
+  - <a href=https://boardbuddyapp.vercel.app>`https://boardbuddyapp.vercel.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6743980638) <a href='https://raw.githubusercontent.com/khlebobul/board_buddy/main/docs/store-preview.png'>`Screenshot 1`</a> 
+  - `flutter` `dart` 
 - [Cinematic movies](https://github.com/aaronoe/FlutterCinematic)
   -  `2020` `flutter` `dart` `themoviedb` 
   -  ☆`898` 
