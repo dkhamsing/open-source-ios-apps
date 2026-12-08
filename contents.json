@@ -37516,6 +37516,25 @@
       ],
       "date_added": "Dec 3 2026",
       "suggested_by": "@keasbeexd"
+    },
+    {
+      "title": "2FAS Auth",
+      "category-ids": [
+        "security"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Generate time- and counter-based two-factor authentication codes for online accounts",
+      "source": "https://github.com/twofas/2fas-ios",
+      "itunes": "https://apps.apple.com/app/id1217793794",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/6b/29/da6b2934-79dd-0621-000b-5332db939def/01_1_main_screen.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/67/21/81/67218184-14d5-87d4-abe8-f9b8583c6c77/02_2_main_screen.png/320x480bb.jpg"
+      ],
+      "date_added": "Dec 8 2026",
+      "suggested_by": "@brunnojob"
     }
   ]
 }
