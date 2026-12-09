@@ -37535,6 +37535,27 @@
       ],
       "date_added": "Dec 8 2026",
       "suggested_by": "@brunnojob"
+    },
+    {
+      "title": "Dark Forces for iOS",
+      "category-ids": [
+        "game"
+      ],
+      "tags": [
+        "c",
+        "cpp",
+        "objc"
+      ],
+      "description": "Unofficial iPhone and iPad port of The Force Engine, playing Star Wars: Dark Forces (the Remaster with its HD graphics, or the original), with touch controls. Needs your own copy of the game",
+      "source": "https://github.com/sithewok13-dev/TheForceEngine",
+      "homepage": "https://sithewok13-dev.github.io/dark-forces/",
+      "license": "gpl-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/dark-trooper.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/talay-stormtroopers.jpg"
+      ],
+      "date_added": "Dec 9 2026",
+      "suggested_by": "@sithewok13-dev"
     }
   ]
 }
