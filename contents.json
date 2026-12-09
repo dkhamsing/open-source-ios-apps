@@ -37561,6 +37561,26 @@
       ],
       "date_added": "Dec 8 2026",
       "suggested_by": "@louiskl"
+    },
+    {
+      "title": "Create",
+      "category-ids": [
+        "apple-vision"
+      ],
+      "description": "3D painting for Apple Vision Pro, a Swift and Metal rewrite of Tilt Brush",
+      "source": "https://github.com/adamroszyk/create-visionos",
+      "itunes": "https://apps.apple.com/app/id6825845768",
+      "license": "apache-2.0",
+      "tags": [
+        "swift",
+        "metal",
+        "visionos"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/adamroszyk/create-visionos/main/docs/media/create-demo.gif"
+      ],
+      "date_added": "Dec 9 2026",
+      "suggested_by": "@adamroszyk"
     }
   ]
 }
