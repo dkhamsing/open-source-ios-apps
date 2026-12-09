@@ -37561,6 +37561,30 @@
       ],
       "date_added": "Dec 8 2026",
       "suggested_by": "@louiskl"
+    },
+    {
+      "title": "Dictate",
+      "category-ids": [
+        "productivity",
+        "extension"
+      ],
+      "description": "Dictation app and keyboard that transcribes speech and cleans it up into a tidy message on the phone, with no server or account",
+      "source": "https://github.com/satviksinha/dictate",
+      "itunes": "https://apps.apple.com/app/id6843225770",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "mlx",
+        "llm",
+        "foundation-models"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/56/fe/0956fec0-4d33-e0fc-8198-f5823bd8f985/01-on-device.png/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/71/d7/6d71d7cc-e34f-0abf-2431-224bfe519528/02-any-app.png/600x1300bb.jpg"
+      ],
+      "date_added": "Dec 10 2026",
+      "suggested_by": "@satviksinha"
     }
   ]
 }
