@@ -377,6 +377,27 @@
   ],
   "projects": [
     {
+      "title": "BitMatch",
+      "category-ids": [
+        "file",
+        "photo"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "description": "Camera-card offloading with multi-destination backups and checksum verification. iPhone and iPad early alpha; use noncritical footage and retain originals.",
+      "source": "https://github.com/BitmatchApp/Bitmatch",
+      "homepage": "https://testflight.apple.com/join/eYvCADyn",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-20/screenshots/iphone-setup.png"
+      ],
+      "date_added": "Dec 9 2026",
+      "suggested_by": "@mikecerisano"
+    },
+    {
       "title": "BG Trainer",
       "category-ids": [
         "education"
