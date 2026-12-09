@@ -37535,6 +37535,32 @@
       ],
       "date_added": "Dec 8 2026",
       "suggested_by": "@brunnojob"
+    },
+    {
+      "title": "Upcycle",
+      "category-ids": [
+        "fitness",
+        "apple-watch"
+      ],
+      "description": "Turns a non-smart Bluetooth exercise bike into a smart trainer: live watts, cadence and Apple Watch heart rate, workouts, Apple Health, and an FTMS bridge so Zwift, MyWhoosh or Rouvy can use the bike",
+      "source": "https://github.com/louiskl/upcycle-source",
+      "itunes": "https://apps.apple.com/app/id6839647573",
+      "homepage": "https://getupcycle.de/",
+      "license": "gpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "corebluetooth",
+        "healthkit",
+        "watchconnectivity",
+        "activitykit"
+      ],
+      "screenshots": [
+        "https://getupcycle.de/img/en-ride.jpg",
+        "https://getupcycle.de/img/en-watch.jpg"
+      ],
+      "date_added": "Dec 8 2026",
+      "suggested_by": "@louiskl"
     }
   ]
 }
