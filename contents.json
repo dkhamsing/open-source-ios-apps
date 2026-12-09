@@ -37561,6 +37561,27 @@
       ],
       "date_added": "Dec 8 2026",
       "suggested_by": "@louiskl"
+    },
+    {
+      "title": "PodLocal",
+      "category-ids": [
+        "audio",
+        "media"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "podcast"
+      ],
+      "description": "Local-first AI podcast client with bilingual transcripts, structured notes, cross-episode Q&A, and Obsidian/Notion export",
+      "source": "https://github.com/JinghaoZhao/podlocal",
+      "homepage": "https://zhaojinghao.com/podlocal/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/JinghaoZhao/podlocal/main/assets/ios-library.png"
+      ],
+      "date_added": "Dec 9 2026",
+      "suggested_by": "@JinghaoZhao"
     }
   ]
 }
