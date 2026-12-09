@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1794-green.svg) ![](https://img.shields.io/badge/Updated-December%20%208,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1795-green.svg) ![](https://img.shields.io/badge/Updated-December%20%209,%202026-lightgrey.svg)
 
 Jump to
 
@@ -305,6 +305,10 @@ Jump to
   -  <a href='https://raw.githubusercontent.com/kuglee/TermiWatch/master/Screenshots/44mm.png'>`Screenshot 1`</a> 
   -  `2022` `swift` 
   -  ☆`2279` 
+- [Upcycle](https://github.com/louiskl/upcycle-source): Turns a non-smart Bluetooth exercise bike into a smart trainer: live watts, cadence and Apple Watch heart rate, workouts, Apple Health, and an FTMS bridge so Zwift, MyWhoosh or Rouvy can use the bike
+  - <a href=https://getupcycle.de/>`https://getupcycle.de/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6839647573) <a href='https://getupcycle.de/img/en-ride.jpg'>`Screenshot 1`</a>  <a href='https://getupcycle.de/img/en-watch.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `corebluetooth` `healthkit` `watchconnectivity` `activitykit` 
 - [US NewsFeed](https://github.com/JohnYezub/NewsFeed_SwiftUI_MVVM)
   -  <a href='https://github.com/JohnYezub/NewsFeed_SwiftUI_MVVM/raw/main/news2.gif'>`Screenshot 1`</a> 
   -  `2026` `swift` 
@@ -1968,6 +1972,10 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6810049311) <a href='https://raw.githubusercontent.com/ihvou/subskills/main/store-assets/ios-listing/01-discover.png'>`Screenshot 1`</a> 
   -  `2026` `react-native` `expo` `typescript` 
   -  ☆`2` 
+- [Upcycle](https://github.com/louiskl/upcycle-source): Turns a non-smart Bluetooth exercise bike into a smart trainer: live watts, cadence and Apple Watch heart rate, workouts, Apple Health, and an FTMS bridge so Zwift, MyWhoosh or Rouvy can use the bike
+  - <a href=https://getupcycle.de/>`https://getupcycle.de/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6839647573) <a href='https://getupcycle.de/img/en-ride.jpg'>`Screenshot 1`</a>  <a href='https://getupcycle.de/img/en-watch.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `corebluetooth` `healthkit` `watchconnectivity` `activitykit` 
 ### ResearchKit 
  
 https://www.apple.com/researchkit/ — [back to top](#readme) 
@@ -2879,11 +2887,6 @@ https://newsapi.org/ — [back to top](#readme)
   - <a href=https://ax.trina.app>`https://ax.trina.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6829192435) <a href='https://raw.githubusercontent.com/trina-app/trina-ax/main/docs/images/readme/v4/team-drive.webp'>`Screenshot 1`</a> 
   - `typescript` `react-native` `expo` 
-- [Yihu](https://github.com/alexlee2046/yihu-ios): An iPhone voice companion for your own web workspace, with on-device recognition and reviewed draft insertion, without automatic sending.
-  - <a href=https://getyihu.com/>`https://getyihu.com/`</a>
-  - [` App Store`](https://apps.apple.com/us/app/yihu/id6819057500) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/a6/d7/7ca6d774-feda-c798-4c55-d95ad98e9786/iphone-connect.png/320x480bb.jpg'>`Screenshot 1`</a> 
-  -  `2026` `swift` 
-  -  ☆`1` 
 ## Sample 
  
 [back to top](#readme) 

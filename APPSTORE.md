@@ -179,6 +179,10 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/id6795404742) <a href='https://raw.githubusercontent.com/jakublipinski/Silent-Bell/main/docs/screenshots/stopped.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/jakublipinski/Silent-Bell/main/docs/screenshots/active.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/jakublipinski/Silent-Bell/main/docs/screenshots/tap-type.png'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`4` 
+- [Upcycle](https://github.com/louiskl/upcycle-source): Turns a non-smart Bluetooth exercise bike into a smart trainer: live watts, cadence and Apple Watch heart rate, workouts, Apple Health, and an FTMS bridge so Zwift, MyWhoosh or Rouvy can use the bike
+  - <a href=https://getupcycle.de/>`https://getupcycle.de/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6839647573) <a href='https://getupcycle.de/img/en-ride.jpg'>`Screenshot 1`</a>  <a href='https://getupcycle.de/img/en-watch.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `corebluetooth` `healthkit` `watchconnectivity` `activitykit` 
 - [Waytrace](https://github.com/lxyeternal/PathTracker): Records your routes and stops all day in the background, lights up the cities and countries you have been to from your photo library, and keeps everything in your own iCloud
   - [` App Store`](https://apps.apple.com/app/id6827694426) <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/1.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/lxyeternal/PathTracker/main/AppStore/screenshots/en/3.jpg'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` `swiftdata` `cloudkit` `mapkit` `watchos` `ios26` 
@@ -1108,6 +1112,10 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6810049311) <a href='https://raw.githubusercontent.com/ihvou/subskills/main/store-assets/ios-listing/01-discover.png'>`Screenshot 1`</a> 
   -  `2026` `react-native` `expo` `typescript` 
   -  ☆`2` 
+- [Upcycle](https://github.com/louiskl/upcycle-source): Turns a non-smart Bluetooth exercise bike into a smart trainer: live watts, cadence and Apple Watch heart rate, workouts, Apple Health, and an FTMS bridge so Zwift, MyWhoosh or Rouvy can use the bike
+  - <a href=https://getupcycle.de/>`https://getupcycle.de/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6839647573) <a href='https://getupcycle.de/img/en-ride.jpg'>`Screenshot 1`</a>  <a href='https://getupcycle.de/img/en-watch.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `corebluetooth` `healthkit` `watchconnectivity` `activitykit` 
 ### ResearchKit 
  
 https://www.apple.com/researchkit/ — [back to top](#readme) 
@@ -1639,11 +1647,6 @@ https://newsapi.org/ — [back to top](#readme)
   - <a href=https://ax.trina.app>`https://ax.trina.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6829192435) <a href='https://raw.githubusercontent.com/trina-app/trina-ax/main/docs/images/readme/v4/team-drive.webp'>`Screenshot 1`</a> 
   - `typescript` `react-native` `expo` 
-- [Yihu](https://github.com/alexlee2046/yihu-ios): An iPhone voice companion for your own web workspace, with on-device recognition and reviewed draft insertion, without automatic sending.
-  - <a href=https://getyihu.com/>`https://getyihu.com/`</a>
-  - [` App Store`](https://apps.apple.com/us/app/yihu/id6819057500) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/a6/d7/7ca6d774-feda-c798-4c55-d95ad98e9786/iphone-connect.png/320x480bb.jpg'>`Screenshot 1`</a> 
-  -  `2026` `swift` 
-  -  ☆`1` 
 ## Sample 
  
 [back to top](#readme) 

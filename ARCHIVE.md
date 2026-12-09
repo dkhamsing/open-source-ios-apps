@@ -868,6 +868,7 @@ This is an archive of the [main list](https://github.com/dkhamsing/open-source-i
 - [XPilot](https://7b5labs.com/xpilot.git/)
 - [YaleMobile](https://github.com/kiokoo/YaleMobile)
 - [Yep](https://github.com/CatchChat/Yep)
+- [Yihu](https://github.com/alexlee2046/yihu-ios)
 - [Yorkie](https://github.com/opensourceios/YorkieApp)
 - [youtube-iOS](https://github.com/aslanyanhaik/youtube-iOS)
 - [ZeitSuche](https://github.com/niftycode/ZeitSuche_iOS)
