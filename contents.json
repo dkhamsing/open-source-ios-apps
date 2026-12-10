@@ -37623,5 +37623,23 @@
       "date_added": "Dec 9 2026",
       "suggested_by": "@JinghaoZhao"
     }
+,
+    {
+      "title": "ZFeed (知新)",
+      "category-ids": [
+        "rss",
+        "react-native"
+      ],
+      "lang": "zho",
+      "description": "Multi-provider RSS reader: local RSS with no login, plus Feedly and Inoreader; native rich-text rendering, e-ink mode, two-column reading, OPML and PDF/Markdown export",
+      "source": "https://github.com/mcxen/ZFeed",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mcxen/ZFeed/main/docs/screenshot/store/01-recommend.jpg",
+        "https://raw.githubusercontent.com/mcxen/ZFeed/main/docs/screenshot/store/02-subscriptions.jpg"
+      ],
+      "date_added": "Dec 10 2026",
+      "suggested_by": "@mcxen"
+    }
   ]
 }
