@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1795-green.svg) ![](https://img.shields.io/badge/Updated-December%20%209,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1798-green.svg) ![](https://img.shields.io/badge/Updated-December%2010,%202026-lightgrey.svg)
 
 Jump to
 
@@ -969,10 +969,6 @@ Jump to
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/fb34cb66-1364-4887-87b9-b23283bd132f'>`Screenshot 1`</a> 
   -  `2025` `swift` 
   -  ☆`12` 
-- [Fingerspelling](https://github.com/OpenASL/Fingerspelling-iOS): Practice American Sign Language (ASL) fingerspelling
-  -  <a href='https://raw.githubusercontent.com/sloria/Fingerspelling-iOS/master/media/screenshot.png'>`Screenshot 1`</a> 
-  -  `2026` `swift` `swiftui` `combine` 
-  -  ☆`29` 
 - [Flat](https://github.com/netless-io/flat-ios): Agora Flat classroom
   -  <a href='https://raw.githubusercontent.com/netless-io/flat-ios/main/art/flat-showcase.png'>`Screenshot 1`</a> 
   -  `2025` `swift` 
@@ -1062,6 +1058,9 @@ Jump to
 - [GBA4iOS](https://bitbucket.org/rileytestut/gba4ios/): Gameboy, Gameboy Color & Gameboy Advance emulator
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/cb26c188-371e-42b4-ba96-7cb7d79b5c6d'>`Screenshot 1`</a> 
   - `objc` 
+- [Inferno](https://github.com/MakrSas/Inferno-iOS): Emulate an iPhone 11 running iOS 14 with guest touch, terminal and file transfer
+  -  <a href='https://raw.githubusercontent.com/MakrSas/Inferno-iOS/main/docs/screenshots/home.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/MakrSas/Inferno-iOS/main/docs/screenshots/shell.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
 - [iSH](https://github.com/ish-app/ish): Linux shell
   - <a href=https://ish.app>`https://ish.app`</a>
   - [` App Store`](https://apps.apple.com/app/ish-shell/id1436902243) <a href='https://raw.githubusercontent.com/PseudonymPatel/images/master/E0617EC4-E004-4DD0-B642-52BA4A189468.jpeg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/PseudonymPatel/images/master/13DA476F-FF82-45F9-8820-710D34711ADC.jpeg'>`Screenshot 2`</a> 
@@ -1269,6 +1268,10 @@ File Management — [back to top](#readme)
 - [Amahi](https://github.com/amahi/ios): View all the docs, photos, videos and other data you have stored in your Amahi server, securely, from anywhere
   -  `2020` `swift` `ipad` 
   -  ☆`50` 
+- [BitMatch](https://github.com/BitmatchApp/Bitmatch): Camera-card offloading with multi-destination backups and checksum verification. iPhone and iPad early alpha; use noncritical footage and retain originals.
+  - <a href=https://testflight.apple.com/join/eYvCADyn>`https://testflight.apple.com/join/eYvCADyn`</a>
+  -  <a href='https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-20/screenshots/iphone-setup.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` `ipad` 
 - [CrocApp](https://github.com/bakirgdev/CrocApp): Send files, folders and text to another device with a short code phrase, end-to-end encrypted and compatible with the croc command line
   - <a href=https://crocapp.dev>`https://crocapp.dev`</a>
   - [` App Store`](https://apps.apple.com/app/crocapp/id6805675003) <a href='https://crocapp.dev/assets/img/screenshots/iphone/send-code-light.webp'>`Screenshot 1`</a> 
@@ -2143,6 +2146,10 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/pocket-casts-podcast-player/id414834813)
   -  `2026` `swift` `podcast` 
   -  ☆`1843` 
+- [PodLocal](https://github.com/JinghaoZhao/podlocal): Local-first AI podcast client with bilingual transcripts, structured notes, cross-episode Q&A, and Obsidian/Notion export
+  - <a href=https://zhaojinghao.com/podlocal/>`https://zhaojinghao.com/podlocal/`</a>
+  -  <a href='https://raw.githubusercontent.com/JinghaoZhao/podlocal/main/assets/ios-library.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` `podcast` 
 - [Readest](https://github.com/readest/readest): Feature-rich ebook reader 
   - [` App Store`](https://apps.apple.com/app/readest-ebook-reader/id6738622779) <a href='https://github.com/user-attachments/assets/c6de1b0e-8a49-4ad8-a72e-b04e7e7b9917'>`Screenshot 1`</a> 
   -  `2026` `react-native` 
@@ -2227,6 +2234,10 @@ Image, video, audio, reading — [back to top](#readme)
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/7d6171ac-a14c-497b-9208-a3dc2cd778ab'>`Screenshot 1`</a> 
   -  `2020` `swift` `alamofire` 
   -  ☆`8` 
+- [PodLocal](https://github.com/JinghaoZhao/podlocal): Local-first AI podcast client with bilingual transcripts, structured notes, cross-episode Q&A, and Obsidian/Notion export
+  - <a href=https://zhaojinghao.com/podlocal/>`https://zhaojinghao.com/podlocal/`</a>
+  -  <a href='https://raw.githubusercontent.com/JinghaoZhao/podlocal/main/assets/ios-library.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` `podcast` 
 - [Podverse](https://github.com/podverse/podverse-rn): Feature-rich, cross-platform podcast app with a focus on clip sharing and discovery
   - <a href=https://podverse.fm>`https://podverse.fm`</a>
   - [` App Store`](https://apps.apple.com/app/podverse/id1390888454) <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/b7d0b732-f756-4d80-b1a5-8578ea71b817'>`Screenshot 1`</a> 
@@ -2413,6 +2424,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
 - [Align Studio](https://github.com/emlavankhoahienma-hue/ai-smart-framing-camera): Intelligent camera app that guides real-time photo composition, suggests optimal zoom levels, and captures high-resolution RAW shots with film presets
   -  `2026` `swift` `swiftui` `coreml` `metal` `camera` 
   -  ☆`5` 
+- [BitMatch](https://github.com/BitmatchApp/Bitmatch): Camera-card offloading with multi-destination backups and checksum verification. iPhone and iPad early alpha; use noncritical footage and retain originals.
+  - <a href=https://testflight.apple.com/join/eYvCADyn>`https://testflight.apple.com/join/eYvCADyn`</a>
+  -  <a href='https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-20/screenshots/iphone-setup.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` `ipad` 
 - [Blear](https://github.com/sindresorhus/blear): Transform your photos into stunning blurry wallpapers for your device
   - [` App Store`](https://apps.apple.com/app/blear-create-blurry-wallpapers/id994182280) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/92/6f/a4/926fa4b0-7002-a610-2d29-aa5d0598ffaf/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/4c/af/9b/4caf9b23-c3a5-8177-c7cd-f02e4e3d7ba2/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/52/fb/46/52fb4604-c9fb-1799-ba61-3c1523986e03/pr_source.png/460x0w.jpg'>`Screenshot 3`</a> 
   -  `2026` `objc` 
@@ -2827,7 +2842,7 @@ https://newsapi.org/ — [back to top](#readme)
 - [DartPDF](https://github.com/ben-milanko/dart-pdf/tree/main/app): PDF editor for annotating documents and filling forms
   - <a href=https://dart-pdf.com/>`https://dart-pdf.com/`</a>
   - [` App Store`](https://apps.apple.com/app/id6780083686) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/5c/fb/ef5cfb41-b366-a352-0e64-43a466f850b3/02-editor.png/600x1300bb-60.jpg'>`Screenshot 1`</a> 
-- [Foqos](https://github.com/awaseem/foqos): Block distractions, lock apps behind the tap of a NFC tag
+- [Foqos](https://github.com/foqos-community/foqos): Block distractions, lock apps behind the tap of a NFC tag
   - [` App Store`](https://apps.apple.com/app/foqos/id6736793117) <a href='https://www.foqos.app/assets/screenshot.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` 
   -  ☆`956` 
@@ -4455,10 +4470,6 @@ https://github.com/ReactiveX/RxSwift — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id1591155142) <a href='https://github.com/jasudev/FabulaItemsProvider/raw/main/Markdown/FabulaPlus_iOS.gif'>`Screenshot 1`</a> 
   -  `2025` `swift` `swiftui` `macos` `ipad` 
   -  ☆`725` 
-- [Fingerspelling](https://github.com/OpenASL/Fingerspelling-iOS): Practice American Sign Language (ASL) fingerspelling
-  -  <a href='https://raw.githubusercontent.com/sloria/Fingerspelling-iOS/master/media/screenshot.png'>`Screenshot 1`</a> 
-  -  `2026` `swift` `swiftui` `combine` 
-  -  ☆`29` 
 - [Food Truck](https://github.com/apple/sample-food-truck): Create a single codebase and app target for Mac, iPad, and iPhone. Sample code by Apple
   -  `2023` `swift` `macos` `swiftui` 
   -  ☆`1852` 

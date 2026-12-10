@@ -262,6 +262,7 @@ This is an archive of the [main list](https://github.com/dkhamsing/open-source-i
 - [File Browser](https://github.com/steventroughtonsmith/files-ios)
 - [FinalFighter](https://github.com/sebcode/FinalFighter-iphone)
 - [Find My Bus NJ](https://github.com/findmybusnj/findmybusnj-swift)
+- [Fingerspelling](https://github.com/OpenASL/Fingerspelling-iOS)
 - [Finland - Koronavilkku](https://github.com/THLfi/koronavilkku-ios)
 - [Firefox Focus](https://github.com/mozilla-mobile/focus-ios)
 - [FireTodo](https://github.com/sgr-ksmt/FireTodo)
