@@ -37640,6 +37640,28 @@
       ],
       "date_added": "Dec 10 2026",
       "suggested_by": "@mcxen"
+    },
+    {
+      "title": "VoiceToText",
+      "category-ids": [
+        "audio",
+        "productivity"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Records or imports audio and transcribes it on the phone with a local Parakeet model, and starts, stops and listens in on recordings on a paired Mac running VoiceToText",
+      "source": "https://github.com/gug007/voice-to-text/tree/main/Mobile",
+      "itunes": "https://apps.apple.com/app/id6835456541",
+      "homepage": "https://voicetotext.cc/iphone",
+      "license": "mit",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/99/66/4e9966c9-5ad0-764f-0df7-01c760069ffc/01-list.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/f4/a5/44f4a54c-65f7-ddbf-96a8-f0a082dadbb4/02-transcript.png/320x480bb.jpg"
+      ],
+      "date_added": "Dec 11 2026",
+      "suggested_by": "@gug007"
     }
   ]
 }
