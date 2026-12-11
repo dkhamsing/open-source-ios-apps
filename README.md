@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1798-green.svg) ![](https://img.shields.io/badge/Updated-December%2010,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1799-green.svg) ![](https://img.shields.io/badge/Updated-December%2011,%202026-lightgrey.svg)
 
 Jump to
 
@@ -912,7 +912,7 @@ Jump to
   -  ☆`1776` 
 - [Termphin](https://github.com/Termphin/Termphin): SSH client with sessions that survive a locked phone, lost signal or network switch, plus SFTP, port forwarding and snippets
   - <a href=https://termphin.dev>`https://termphin.dev`</a>
-  - [` App Store`](https://apps.apple.com/app/id6813191168) <a href='https://raw.githubusercontent.com/Termphin/Termphin/main/docs/images/readme-pixel.webp'>`Screenshot 1`</a> 
+  - [` App Store`](https://apps.apple.com/app/id6813191168) <a href='https://raw.githubusercontent.com/Termphin/Termphin/main/docs/images/readme-devices.webp'>`Screenshot 1`</a> 
   -  `2026` `flutter` `dart` `ssh` `sftp` 
   -  ☆`19` 
 ## Duo 
@@ -2712,6 +2712,8 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/twine-rss-reader/id6465694958) <a href='https://github.com/msasikanth/twine/blob/main/readme_images/banner.png?raw=true'>`Screenshot 1`</a> 
   -  `2026` `kotlin` `kotlin-multiplatform` 
   -  ☆`2456` 
+- [ZFeed (知新)](https://github.com/mcxen/ZFeed): Multi-provider RSS reader: local RSS with no login, plus Feedly and Inoreader; native rich-text rendering, e-ink mode, two-column reading, OPML and PDF/Markdown export
+  -  <a href='https://raw.githubusercontent.com/mcxen/ZFeed/main/docs/screenshot/store/01-recommend.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/mcxen/ZFeed/main/docs/screenshot/store/02-subscriptions.jpg'>`Screenshot 2`</a> 
 ## Official 
  
 [back to top](#readme) 
@@ -4289,6 +4291,8 @@ https://reactnative.dev/ — [back to top](#readme)
   -  <a href='https://raw.githubusercontent.com/wwdc-family/app/master/design/Screenshot1.png'>`Screenshot 1`</a> 
   -  `2023` `react-native` 
   -  ☆`195` 
+- [ZFeed (知新)](https://github.com/mcxen/ZFeed): Multi-provider RSS reader: local RSS with no login, plus Feedly and Inoreader; native rich-text rendering, e-ink mode, two-column reading, OPML and PDF/Markdown export
+  -  <a href='https://raw.githubusercontent.com/mcxen/ZFeed/main/docs/screenshot/store/01-recommend.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/mcxen/ZFeed/main/docs/screenshot/store/02-subscriptions.jpg'>`Screenshot 2`</a> 
 - [Öppna Skolplattformen](https://github.com/kolplattformen/skolplattformen): For parents to check child information using the city of Stockholm's school platform
   -  <a href='https://github.com/kolplattformen/skolplattformen/raw/main/apps/website/assets/img/screenshots/screenshot_login.png'>`Screenshot 1`</a> 
   -  `2026` `react-native` 

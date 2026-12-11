@@ -499,7 +499,7 @@ Jump to
   -  ☆`689` 
 - [Termphin](https://github.com/Termphin/Termphin): SSH client with sessions that survive a locked phone, lost signal or network switch, plus SFTP, port forwarding and snippets
   - <a href=https://termphin.dev>`https://termphin.dev`</a>
-  - [` App Store`](https://apps.apple.com/app/id6813191168) <a href='https://raw.githubusercontent.com/Termphin/Termphin/main/docs/images/readme-pixel.webp'>`Screenshot 1`</a> 
+  - [` App Store`](https://apps.apple.com/app/id6813191168) <a href='https://raw.githubusercontent.com/Termphin/Termphin/main/docs/images/readme-devices.webp'>`Screenshot 1`</a> 
   -  `2026` `flutter` `dart` `ssh` `sftp` 
   -  ☆`19` 
 ## Duo 
