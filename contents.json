@@ -37108,9 +37108,10 @@
       "category-ids": [
         "developer"
       ],
-      "description": "Manage App Store Connect and Firebase from iPhone and iPad: versions and metadata, App Review submissions, TestFlight, customer reviews, certificates, team roles, Remote Config and Cloud Messaging, with keys kept in the Keychain and no server in between",
+      "description": "Manage App Store Connect, Firebase, GitHub, GitLab and Azure DevOps from iPhone and iPad: versions and App Review submissions, TestFlight, customer reviews, Remote Config, pull request reviews, CI/CD pipelines and 2FA codes, with keys kept in the Keychain and no server in between",
       "source": "https://github.com/r1b2ns/stack-connect",
       "itunes": "https://apps.apple.com/app/id6761390987",
+      "homepage": "https://r1b2ns.github.io/stack-connect/",
       "license": "mit",
       "tags": [
         "swift",
