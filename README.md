@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1799-green.svg) ![](https://img.shields.io/badge/Updated-December%2011,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1800-green.svg) ![](https://img.shields.io/badge/Updated-December%2011,%202026-lightgrey.svg)
 
 Jump to
 
@@ -2260,6 +2260,10 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/vibe-music-player/id1582482361) <a href='https://github.com/cmicali/vibe/blob/main/Assets/app-store/screenshots/en/ios/iphone/01-player.png?raw=true'>`Screenshot 1`</a> 
   -  `2026` `objc` 
   -  ☆`54` 
+- [VoiceToText](https://github.com/gug007/voice-to-text/tree/main/Mobile): Records or imports audio and transcribes it on the phone with a local Parakeet model, and starts, stops and listens in on recordings on a paired Mac running VoiceToText
+  - <a href=https://voicetotext.cc/iphone>`https://voicetotext.cc/iphone`</a>
+  - [` App Store`](https://apps.apple.com/app/id6835456541) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/99/66/4e9966c9-5ad0-764f-0df7-01c760069ffc/01-list.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/f4/a5/44f4a54c-65f7-ddbf-96a8-f0a082dadbb4/02-transcript.png/320x480bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
 - [Vowel Practice](https://github.com/fulldecent/vowel-practice): Find formants in spoken sounds
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/36840778-4f5a-4fed-8e71-c90862c5d193'>`Screenshot 1`</a> 
   -  `2026` `swift` `macos` `ipad` 
@@ -2904,6 +2908,10 @@ https://newsapi.org/ — [back to top](#readme)
   - <a href=https://ax.trina.app>`https://ax.trina.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6829192435) <a href='https://raw.githubusercontent.com/trina-app/trina-ax/main/docs/images/readme/v4/team-drive.webp'>`Screenshot 1`</a> 
   - `typescript` `react-native` `expo` 
+- [VoiceToText](https://github.com/gug007/voice-to-text/tree/main/Mobile): Records or imports audio and transcribes it on the phone with a local Parakeet model, and starts, stops and listens in on recordings on a paired Mac running VoiceToText
+  - <a href=https://voicetotext.cc/iphone>`https://voicetotext.cc/iphone`</a>
+  - [` App Store`](https://apps.apple.com/app/id6835456541) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/99/66/4e9966c9-5ad0-764f-0df7-01c760069ffc/01-list.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/f4/a5/44f4a54c-65f7-ddbf-96a8-f0a082dadbb4/02-transcript.png/320x480bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
 ## Sample 
  
 [back to top](#readme) 
