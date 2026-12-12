@@ -37684,6 +37684,29 @@
       ],
       "date_added": "Dec 11 2026",
       "suggested_by": "@EminBudak"
+    },
+    {
+      "title": "Listenjar",
+      "category-ids": [
+        "audio",
+        "video",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "podcast"
+      ],
+      "description": "Podcast app that plays YouTube videos too: watch, or turn the picture off and just listen, with chapters, transcripts and a sleep timer",
+      "source": "https://github.com/listenjar/app",
+      "homepage": "https://testflight.apple.com/join/HHHDHV2a",
+      "license": "mpl-2.0",
+      "screenshots": [
+        "https://github.com/user-attachments/assets/85834d54-3fa1-4c66-9fbb-253002c73b28",
+        "https://github.com/user-attachments/assets/d7427fa1-7ac7-46b3-939f-f2a3f9a742b9"
+      ],
+      "date_added": "Dec 12 2026",
+      "suggested_by": "@meoyawn"
     }
   ]
 }
