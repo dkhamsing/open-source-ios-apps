@@ -527,7 +527,7 @@
       ],
       "description": "Watch videos from EX.UA file sharing",
       "license": "lgpl-2.1",
-      "source": "https://github.com/IGRSoft/exTVPlayer",
+      "source": "https://github.com/Agnidia/exTVPlayer",
       "stars": 22,
       "screenshots": [
         "https://raw.githubusercontent.com/IGRSoft/exTVPlayer/master/Screenshots/4.png"
@@ -1265,7 +1265,7 @@
         "clone"
       ],
       "description": "Hangman game on your wrist",
-      "source": "https://github.com/DanToml/Watchman",
+      "source": "https://github.com/endocrimes/Watchman",
       "tags": [
         "swift",
         "watchos2",
@@ -1384,7 +1384,7 @@
       ],
       "description": "Order the right product with one tap on your wrist",
       "license": "mit",
-      "source": "https://github.com/contentful-graveyard/Wunderschnell",
+      "source": "https://github.com/contentful/Wunderschnell",
       "tags": [
         "swift",
         "archive"
@@ -1620,7 +1620,7 @@
         "otp",
         "archive"
       ],
-      "source": "https://github.com/satishbabariya/WhatsUp",
+      "source": "https://github.com/nomuq/WhatsUp",
       "screenshots": [
         "https://raw.githubusercontent.com/satishbabariya/WhatsUp/master/screenshot2.jpg"
       ],
@@ -1991,7 +1991,7 @@
       "tags": [
         "archive"
       ],
-      "source": "https://github.com/ParsePlatform/ParseDeveloperDay",
+      "source": "https://github.com/facebookarchive/ParseDeveloperDay",
       "stars": 84,
       "license": "cc0-1.0",
       "date_added": "Tue, 17 Mar 2015 14:51:44 -0400",
@@ -2502,7 +2502,7 @@
       ],
       "description": "Bitcoin value tracker",
       "license": "mit",
-      "source": "https://github.com/nothingmagical/coins",
+      "source": "https://github.com/soffes/coins",
       "stars": 164,
       "tags": [
         "swift",
@@ -2703,7 +2703,7 @@
         "game"
       ],
       "lang": "zho",
-      "source": "https://github.com/duquewu/FanFanSwift",
+      "source": "https://github.com/geek5nan/FanFanSwift",
       "stars": 208,
       "tags": [
         "swift",
@@ -3248,7 +3248,7 @@
       "category-ids": [
         "spritekit"
       ],
-      "source": "https://github.com/Aaron-A/Orbit7",
+      "source": "https://github.com/Aaron-A-zz/Orbit7",
       "tags": [
         "swift",
         "archive"
@@ -3501,7 +3501,7 @@
         "fitness"
       ],
       "description": "Track your gym workouts",
-      "source": "https://github.com/kylejm/Jim",
+      "source": "https://github.com/ky1ejs/Jim",
       "tags": [
         "swift",
         "parse",
@@ -3975,7 +3975,7 @@
         "archive"
       ],
       "description": "iBeacon to-do reminders",
-      "source": "https://github.com/TomekB/iBeaconTasks",
+      "source": "https://github.com/tombaranowicz/iBeaconTasks",
       "screenshots": [
         "https://s25.postimg.org/4y6bvq67z/20140221051029-screen1.png"
       ],
@@ -6692,7 +6692,7 @@
       "category-ids": [
         "weather"
       ],
-      "source": "https://github.com/Aaron-A/Project-RainMan",
+      "source": "https://github.com/Aaron-A-zz/Project-RainMan",
       "stars": 657,
       "tags": [
         "swift",
@@ -7598,7 +7598,7 @@
         "misc"
       ],
       "description": "See your realtime Google Analytics data",
-      "source": "https://github.com/aciidb0mb3r/Swiflytics",
+      "source": "https://github.com/aciidgh/Swiflytics",
       "tags": [
         "swift",
         "archive"
@@ -7661,7 +7661,7 @@
         "misc"
       ],
       "description": "Check availability of iPhones",
-      "source": "https://github.com/kimar/TheReservist",
+      "source": "https://github.com/DK1DA/TheReservist",
       "tags": [
         "swift",
         "archive"
@@ -8308,7 +8308,7 @@
         "archive"
       ],
       "description": "App with likes, comments, posting images/videos",
-      "source": "https://github.com/TomekB/Parse-Challenge-App",
+      "source": "https://github.com/tombaranowicz/Parse-Challenge-App",
       "itunes": "https://apps.apple.com/app/lets-challenge-me/id944004497",
       "stars": 123,
       "license": "other",
@@ -8393,7 +8393,7 @@
         "https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/4c5c0ef5-6962-403c-9723-77cc35ae5dea"
       ],
       "description": "App by Facebook",
-      "source": "https://github.com/facebook/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/2048",
+      "source": "https://github.com/react/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/2048",
       "license": "other",
       "date_added": "Fri, 5 Feb 2016 07:55:10 -0800",
       "suggested_by": "@dkhamsing"
@@ -8411,7 +8411,7 @@
         "https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/cb6f1747-ed1d-4e9f-8430-a8ce2ccdef7b"
       ],
       "description": "App by Facebook",
-      "source": "https://github.com/facebook/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/Movies",
+      "source": "https://github.com/react/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/Movies",
       "license": "other",
       "date_added": "Fri, 5 Feb 2016 07:55:10 -0800",
       "suggested_by": "@dkhamsing"
@@ -8429,7 +8429,7 @@
         "https://i.giphy.com/3oKIPyok1FHmdX4FuE.gif"
       ],
       "description": "App by Facebook",
-      "source": "https://github.com/facebook/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/TicTacToe",
+      "source": "https://github.com/react/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/TicTacToe",
       "license": "other",
       "date_added": "Fri, 5 Feb 2016 07:55:10 -0800",
       "suggested_by": "@dkhamsing"
@@ -8465,7 +8465,7 @@
         "https://raw.githubusercontent.com/bgryszko/react-native-example/master/preview.gif"
       ],
       "description": "Display Instagram photos around your location",
-      "source": "https://github.com/bgryszko/react-native-example",
+      "source": "https://github.com/bartgryszko/react-native-example",
       "stars": 259,
       "license": "other",
       "date_added": "Tue Oct 13 07:33:44 2015 -0700",
@@ -8682,7 +8682,7 @@
         "archive"
       ],
       "license": "mit",
-      "source": "https://github.com/paranoida/IcelandEarthquakes",
+      "source": "https://github.com/rafalbromirski/IcelandEarthquakes",
       "screenshots": [
         "https://raw.githubusercontent.com/paranoida/IcelandEarthquakes/master/preview.png"
       ],
@@ -9237,7 +9237,7 @@
         "https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/c4dae92b-136a-4046-a353-86334a8de79a"
       ],
       "license": "mit",
-      "source": "https://github.com/mutualmobile/Counter",
+      "source": "https://github.com/griddynamics-archive/Counter",
       "stars": 346,
       "date_added": "Mon Feb 8 07:10:05 2016 -0800",
       "suggested_by": "@dkhamsing",
@@ -9437,7 +9437,7 @@
         "misc"
       ],
       "license": "bsd-2-clause",
-      "source": "https://github.com/nothingmagical/cheddar-ios",
+      "source": "https://github.com/soffes/cheddar-ios",
       "itunes": "https://apps.apple.com/app/cheddar-plus/id919567005",
       "tags": [
         "archive"
@@ -9925,7 +9925,7 @@
       ],
       "description": "A WeChat alternative",
       "license": "mit",
-      "source": "https://github.com/lanceylai/TSWeChat",
+      "source": "https://github.com/JeceyLai/TSWeChat",
       "screenshots": [
         "https://github.com/lanceylai/TSWeChat/raw/master/images/preview1.gif"
       ],
@@ -9944,7 +9944,7 @@
         "researchkit"
       ],
       "description": "Easy test for colorblind people",
-      "source": "https://github.com/boostcode/ResearchKit-ColorBlind",
+      "source": "https://github.com/matteocrippa/ResearchKit-ColorBlind",
       "tags": [
         "swift",
         "archive"
@@ -13055,7 +13055,7 @@
     {
       "title": "iOS 10 Day by Day",
       "description": "Code examples for the new functions in iOS 10",
-      "source": "https://github.com/ShinobiControls/iOS10-day-by-day",
+      "source": "https://github.com/ScottLogic/iOS10-day-by-day",
       "category-ids": [
         "sample"
       ],
@@ -13748,7 +13748,7 @@
     {
       "title": "VIPER-SWIFT",
       "description": "Todo list",
-      "source": "https://github.com/mutualmobile/VIPER-SWIFT",
+      "source": "https://github.com/griddynamics-archive/VIPER-SWIFT",
       "category-ids": [
         "viper",
         "tasks"
@@ -15329,7 +15329,7 @@
     },
     {
       "title": "Forecast",
-      "source": "https://github.com/richardxyx/Forecast",
+      "source": "https://github.com/richardneitzke/Forecast",
       "tags": [
         "swift",
         "archive"
@@ -15434,7 +15434,7 @@
     {
       "title": "Helio Workstation",
       "description": "Lightweight music creation playground",
-      "source": "https://github.com/helio-fm/helio-workstation",
+      "source": "https://github.com/helio-fm/helio-sequencer",
       "tags": [
         "ipad",
         "c++",
@@ -16559,7 +16559,7 @@
     },
     {
       "title": "Pokedex",
-      "source": "https://github.com/yoha/Pokedex",
+      "source": "https://github.com/yohannes/Pokedex",
       "tags": [
         "swift",
         "archive"
@@ -18039,7 +18039,7 @@
         "archive"
       ],
       "description": "Quickly and easily uploads text or code to https://pastebin.com",
-      "source": "https://github.com/jonluca/PasteBinApp",
+      "source": "https://github.com/jonluca/paste-bin-app",
       "license": "apache-2.0",
       "stars": 36,
       "screenshots": [
@@ -21168,7 +21168,7 @@
       ],
       "description": "Event management app for organizers using Open Event Platform",
       "license": "mit",
-      "source": "https://github.com/fossasia/open-event-organizer-ios",
+      "source": "https://github.com/fossasia/eventyay-exhibition",
       "stars": 1559,
       "tags": [
         "swift",
@@ -22820,7 +22820,7 @@
         "swift",
         "archive"
       ],
-      "source": "https://github.com/Aaron-A/Tripletz",
+      "source": "https://github.com/Aaron-A-zz/Tripletz",
       "license": "other",
       "date_added": "May 24 2020",
       "suggested_by": "@dkhamsing",
@@ -23309,7 +23309,7 @@
         "swiftui"
       ],
       "description": "To-do list with restful API",
-      "source": "https://github.com/jamfly/SwiftUI-Combine-todo-example",
+      "source": "https://github.com/freddy5566/SwiftUI-Combine-todo-example",
       "license": "other",
       "tags": [
         "swift",
@@ -23938,7 +23938,7 @@
       "category-ids": [
         "apple-watch"
       ],
-      "source": "https://github.com/Chubby-Apps/SafeTimer",
+      "source": "https://github.com/Chubby-Studio/SafeTimer",
       "itunes": "https://apps.apple.com/app/apple-store/id1512032981",
       "license": "other",
       "tags": [
@@ -26357,7 +26357,7 @@
       "tags": [
         "archive"
       ],
-      "source": "https://github.com/nhsx/COVID-19-app-iOS-BETA",
+      "source": "https://github.com/ukhsa-collaboration/COVID-19-app-iOS-BETA",
       "license": "other",
       "date_added": "Jan 9 2021",
       "suggested_by": "@dkhamsing",
@@ -27579,7 +27579,7 @@
       "category-ids": [
         "swiftui"
       ],
-      "source": "https://github.com/OpenSesameManager/OpenSesame",
+      "source": "https://github.com/EthanLipnik/OpenSesame",
       "screenshots": [
         "https://github.com/OpenSesameManager/OpenSesame/blob/main/Images/All.png?raw=true"
       ],
@@ -29276,7 +29276,7 @@
         "cryptocurrency"
       ],
       "homepage": "https://status.im/",
-      "source": "https://github.com/status-im/status-mobile",
+      "source": "https://github.com/status-im/status-legacy",
       "itunes": "https://apps.apple.com/app/status-private-communication/id1178893006",
       "screenshots": [
         "https://status.im/img/teaser-image.png"
@@ -35122,7 +35122,7 @@
         "cloudkit", "archive"
       ],
       "description": "Workout player for structured strength, cardio and mobility programmes with set recording, rest timing and target comparisons",
-      "source": "https://github.com/Significant-Hobbies/setline",
+      "source": "https://github.com/sarthakagrawal927/setline",
       "license": "mit",
       "screenshots": [
         "https://raw.githubusercontent.com/Significant-Hobbies/setline/main/ios/artifacts/app-store/iphone-6.9/workout-player.jpg"
