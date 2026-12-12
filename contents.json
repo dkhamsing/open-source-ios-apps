@@ -37663,6 +37663,27 @@
       ],
       "date_added": "Dec 11 2026",
       "suggested_by": "@gug007"
+    },
+    {
+      "title": "Dart-Realtime",
+      "category-ids": [
+        "sample",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "description": "Realtime voice AI example for Flutter: a live two-way voice conversation you can interrupt, live speech-to-text from the microphone and streaming text-to-speech, over the Wiro AI API (needs a Wiro AI API key)",
+      "source": "https://github.com/wiroai/Dart-Realtime",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/conversation.png",
+        "https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/transcription.png",
+        "https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/speech.png"
+      ],
+      "date_added": "Dec 11 2026",
+      "suggested_by": "@EminBudak"
     }
   ]
 }
