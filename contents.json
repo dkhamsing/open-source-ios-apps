@@ -37708,6 +37708,32 @@
       ],
       "date_added": "Dec 12 2026",
       "suggested_by": "@johnarleyburns"
+    },
+    {
+      "title": "Bare Sudoku",
+      "category-ids": [
+        "game",
+        "apple-tv"
+      ],
+      "tags": [
+        "objc",
+        "c",
+        "ipad",
+        "macos",
+        "tvos",
+        "visionos"
+      ],
+      "description": "Sudoku with hints that explain the logic and name the technique, five levels and a daily puzzle; no ads, no tracking, no dependencies",
+      "source": "https://github.com/alparslandev/baresudoku",
+      "homepage": "https://baresudoku.com",
+      "itunes": "https://apps.apple.com/app/id6817510508",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/1-board.png",
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/3-hint.png"
+      ],
+      "date_added": "Dec 13 2026",
+      "suggested_by": "@alparslandev"
     }
   ]
 }
