@@ -37684,6 +37684,30 @@
       ],
       "date_added": "Dec 11 2026",
       "suggested_by": "@EminBudak"
+    },
+    {
+      "title": "Platterhead",
+      "category-ids": [
+        "audio",
+        "media"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "music",
+        "carplay",
+        "watchos"
+      ],
+      "description": "Privacy-first music player for local files and 12 remote libraries, including Plex, Navidrome/Jellyfin, WebDAV and cloud drives, with CarPlay, Apple Watch and on-device BPM/key analysis",
+      "source": "https://github.com/johnarleyburns/parso-tonearm",
+      "homepage": "https://johnarleyburns.github.io/parso-tonearm/",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp",
+        "https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp"
+      ],
+      "date_added": "Dec 12 2026",
+      "suggested_by": "@johnarleyburns"
     }
   ]
 }
