@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1800-green.svg) ![](https://img.shields.io/badge/Updated-December%2011,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1802-green.svg) ![](https://img.shields.io/badge/Updated-December%2013,%202026-lightgrey.svg)
 
 Jump to
 
@@ -800,7 +800,8 @@ Jump to
   -  <a href='https://pisth.github.io/apt/screenshots.png'>`Screenshot 1`</a> 
   -  `2020` `swift` `javascript` `html` 
   -  ☆`438` 
-- [StackConnect](https://github.com/r1b2ns/stack-connect): Manage App Store Connect and Firebase from iPhone and iPad: versions and metadata, App Review submissions, TestFlight, customer reviews, certificates, team roles, Remote Config and Cloud Messaging, with keys kept in the Keychain and no server in between
+- [StackConnect](https://github.com/r1b2ns/stack-connect): Manage App Store Connect, Firebase, GitHub, GitLab and Azure DevOps from iPhone and iPad: versions and App Review submissions, TestFlight, customer reviews, Remote Config, pull request reviews, CI/CD pipelines and 2FA codes, with keys kept in the Keychain and no server in between
+  - <a href=https://r1b2ns.github.io/stack-connect/>`https://r1b2ns.github.io/stack-connect/`</a>
   - [` App Store`](https://apps.apple.com/app/id6761390987) <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_6.png'>`Screenshot 3`</a> 
   - `swift` `swiftui` `swiftdata` `rust` `ipad` 
 - [SymbolGrid for SF Symbols](https://github.com/dl-alexandre/SymbolGrid)
@@ -1836,10 +1837,6 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/rise-sleep-companion/id6451386327) <a href='https://github.com/VladimirBrejcha/Rise/assets/44097057/f680e08c-2c2b-4293-a1cd-2bd342f284b0'>`Screenshot 1`</a> 
   -  `2023` `swift` 
   -  ☆`46` 
-- [Setline](https://github.com/Significant-Hobbies/setline): Workout player for structured strength, cardio and mobility programmes with set recording, rest timing and target comparisons
-  -  <a href='https://raw.githubusercontent.com/Significant-Hobbies/setline/main/ios/artifacts/app-store/iphone-6.9/workout-player.jpg'>`Screenshot 1`</a> 
-  -  `2026` `swift` `swiftui` `cloudkit` 
-  -  ☆`1` 
 - [Solstice](https://github.com/daneden/Solstice): Tells you how the daylight is changing
   -  `2026` `swift` 
   -  ☆`118` 
@@ -2142,6 +2139,10 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/pixelfed/id1632519816) <a href='https://pixelfed.nyc3.cdn.digitaloceanspaces.com/media/pixelfed-app-screenshot-3.jpg'>`Screenshot 1`</a> 
   -  `2026` `react-native` `typescript` 
   -  ☆`369` 
+- [Platterhead](https://github.com/johnarleyburns/parso-tonearm): Privacy-first music player for local files and 12 remote libraries, including Plex, Navidrome/Jellyfin, WebDAV and cloud drives, with CarPlay, Apple Watch and on-device BPM/key analysis
+  - <a href=https://johnarleyburns.github.io/parso-tonearm/>`https://johnarleyburns.github.io/parso-tonearm/`</a>
+  -  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `music` `carplay` `watchos` 
 - [Pocket Casts](https://github.com/Automattic/pocket-casts-ios)
   - [` App Store`](https://apps.apple.com/app/pocket-casts-podcast-player/id414834813)
   -  `2026` `swift` `podcast` 
@@ -2234,6 +2235,10 @@ Image, video, audio, reading — [back to top](#readme)
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/7d6171ac-a14c-497b-9208-a3dc2cd778ab'>`Screenshot 1`</a> 
   -  `2020` `swift` `alamofire` 
   -  ☆`8` 
+- [Platterhead](https://github.com/johnarleyburns/parso-tonearm): Privacy-first music player for local files and 12 remote libraries, including Plex, Navidrome/Jellyfin, WebDAV and cloud drives, with CarPlay, Apple Watch and on-device BPM/key analysis
+  - <a href=https://johnarleyburns.github.io/parso-tonearm/>`https://johnarleyburns.github.io/parso-tonearm/`</a>
+  -  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `music` `carplay` `watchos` 
 - [PodLocal](https://github.com/JinghaoZhao/podlocal): Local-first AI podcast client with bilingual transcripts, structured notes, cross-episode Q&A, and Obsidian/Notion export
   - <a href=https://zhaojinghao.com/podlocal/>`https://zhaojinghao.com/podlocal/`</a>
   -  <a href='https://raw.githubusercontent.com/JinghaoZhao/podlocal/main/assets/ios-library.png'>`Screenshot 1`</a> 
@@ -2942,6 +2947,9 @@ https://newsapi.org/ — [back to top](#readme)
 - [Custom View Controller Transitions](https://github.com/DreamingInBinary/Custom-ViewController-Transitions): Make custom view controller transitions in the most simple way possible
   -  `2021` `swift` 
   -  ☆`102` 
+- [Dart-Realtime](https://github.com/wiroai/Dart-Realtime): Realtime voice AI example for Flutter: a live two-way voice conversation you can interrupt, live speech-to-text from the microphone and streaming text-to-speech, over the Wiro AI API (needs a Wiro AI API key)
+  -  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/conversation.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/transcription.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/speech.png'>`Screenshot 3`</a> 
+  - `flutter` `dart` 
 - [Demo](https://github.com/ivan-magda/ios-demo)
   -  `2020` `swift` 
   -  ☆`1` 
@@ -3856,6 +3864,9 @@ https://flutter.dev — [back to top](#readme)
   -  <a href='https://github.com/alfianlosari/CoronaVirusTrackerFlutter/raw/master/promo.jpg?raw=true'>`Screenshot 1`</a> 
   -  `2020` `flutter` `dart` 
   -  ☆`88` 
+- [Dart-Realtime](https://github.com/wiroai/Dart-Realtime): Realtime voice AI example for Flutter: a live two-way voice conversation you can interrupt, live speech-to-text from the microphone and streaming text-to-speech, over the Wiro AI API (needs a Wiro AI API key)
+  -  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/conversation.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/transcription.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/speech.png'>`Screenshot 3`</a> 
+  - `flutter` `dart` 
 - [DartPDF](https://github.com/ben-milanko/dart-pdf/tree/main/app): PDF editor for annotating documents and filling forms
   - <a href=https://dart-pdf.com/>`https://dart-pdf.com/`</a>
   - [` App Store`](https://apps.apple.com/app/id6780083686) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/5c/fb/ef5cfb41-b366-a352-0e64-43a466f850b3/02-editor.png/600x1300bb-60.jpg'>`Screenshot 1`</a> 
