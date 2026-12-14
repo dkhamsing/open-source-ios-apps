@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1806-green.svg) ![](https://img.shields.io/badge/Updated-December%2014,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1807-green.svg) ![](https://img.shields.io/badge/Updated-December%2014,%202026-lightgrey.svg)
 
 Jump to
 
@@ -2234,6 +2234,10 @@ Image, video, audio, reading — [back to top](#readme)
   -  <a href='https://github.com/yuripetrosyan/Controllers/assets/73176415/f60607c2-7a1b-4df3-b6af-6c6f3988f478'>`Screenshot 1`</a> 
   -  `2024` `swift` `swiftui` 
   -  ☆`12` 
+- [Listenjar](https://github.com/listenjar/app): Podcast app that plays YouTube videos too: watch, or turn the picture off and just listen, with chapters, transcripts and a sleep timer
+  - <a href=https://testflight.apple.com/join/HHHDHV2a>`https://testflight.apple.com/join/HHHDHV2a`</a>
+  -  <a href='https://github.com/user-attachments/assets/85834d54-3fa1-4c66-9fbb-253002c73b28'>`Screenshot 1`</a>  <a href='https://github.com/user-attachments/assets/d7427fa1-7ac7-46b3-939f-f2a3f9a742b9'>`Screenshot 2`</a> 
+  - `flutter` `dart` `podcast` 
 - [Lyricar](https://github.com/noluyorAbi/lyricar): Synced lyrics for whatever plays on your Spotify, on the Lock Screen, Dynamic Island, Home Screen widgets and CarPlay
   - <a href=https://lyricar.adatepe.dev>`https://lyricar.adatepe.dev`</a>
   -  `2026` `swift` `swiftui` `spotify` `lrclib` `activitykit` `widgetkit` `carplay` `app-intents` 
@@ -2562,6 +2566,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   -  <a href='https://raw.githubusercontent.com/w3ltyyy/Grain/main/docs/images/cover-en.webp'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` `vlckit` `tmdb` `macos` 
   -  ☆`1` 
+- [Listenjar](https://github.com/listenjar/app): Podcast app that plays YouTube videos too: watch, or turn the picture off and just listen, with chapters, transcripts and a sleep timer
+  - <a href=https://testflight.apple.com/join/HHHDHV2a>`https://testflight.apple.com/join/HHHDHV2a`</a>
+  -  <a href='https://github.com/user-attachments/assets/85834d54-3fa1-4c66-9fbb-253002c73b28'>`Screenshot 1`</a>  <a href='https://github.com/user-attachments/assets/d7427fa1-7ac7-46b3-939f-f2a3f9a742b9'>`Screenshot 2`</a> 
+  - `flutter` `dart` `podcast` 
 - [Loadify](https://github.com/VishwaiOSDev/Loadify-iOS): Instant YouTube video downloader
   -  `2026` `swift` `swift5` `download` `youtube` `downloader` 
   -  ☆`152` 
@@ -3962,6 +3970,10 @@ https://flutter.dev — [back to top](#readme)
 - [Invoice Ninja](https://github.com/invoiceninja/admin-portal): https://www.invoiceninja.com/
   -  `2026` `flutter` `dart` 
   -  ☆`1760` 
+- [Listenjar](https://github.com/listenjar/app): Podcast app that plays YouTube videos too: watch, or turn the picture off and just listen, with chapters, transcripts and a sleep timer
+  - <a href=https://testflight.apple.com/join/HHHDHV2a>`https://testflight.apple.com/join/HHHDHV2a`</a>
+  -  <a href='https://github.com/user-attachments/assets/85834d54-3fa1-4c66-9fbb-253002c73b28'>`Screenshot 1`</a>  <a href='https://github.com/user-attachments/assets/d7427fa1-7ac7-46b3-939f-f2a3f9a742b9'>`Screenshot 2`</a> 
+  - `flutter` `dart` `podcast` 
 - [Math Matrix](https://github.com/rwema3/Math-Matrix-App): Game to improve your math skills in a fun way
   -  <a href='https://user-images.githubusercontent.com/52289151/155140417-d18d0716-c84f-43c8-8e9e-cdbdd17a950a.JPG'>`Screenshot 1`</a> 
   -  `2023` `flutter` `dart` 
