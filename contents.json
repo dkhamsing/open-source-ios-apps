@@ -37216,8 +37216,8 @@
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp",
-        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-recording-a-hike.webp",
-        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/08-draw-your-own-trail.webp",
+        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-choose-your-map.webp",
+        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/04-following-the-trail.webp",
         "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp"
       ],
       "date_added": "Dec 1 2026",
@@ -37734,6 +37734,52 @@
       ],
       "date_added": "Dec 13 2026",
       "suggested_by": "@alparslandev"
+    },
+    {
+      "title": "Dictate",
+      "category-ids": [
+        "productivity",
+        "extension"
+      ],
+      "description": "Dictation app and keyboard that transcribes speech and cleans it up into a tidy message on the phone, with no server or account",
+      "source": "https://github.com/satviksinha/dictate",
+      "itunes": "https://apps.apple.com/app/id6843225770",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "mlx",
+        "llm",
+        "foundation-models"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/56/fe/0956fec0-4d33-e0fc-8198-f5823bd8f985/01-on-device.png/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/71/d7/6d71d7cc-e34f-0abf-2431-224bfe519528/02-any-app.png/600x1300bb.jpg"
+      ],
+      "date_added": "Dec 10 2026",
+      "suggested_by": "@satviksinha"
+    },
+    {
+      "title": "OpenAthlete",
+      "category-ids": [
+        "fitness"
+      ],
+      "description": "Training platform for endurance athletes and coaches: season planning, structured workouts sent to the watch, activity analysis and training load",
+      "source": "https://github.com/openathleteorg/openathlete",
+      "itunes": "https://apps.apple.com/app/id6756783342",
+      "homepage": "https://openathlete.org",
+      "license": "agpl-3.0",
+      "tags": [
+        "capacitor",
+        "react",
+        "typescript"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/f6/81/76f681f1-6de8-d45b-a0d8-365765bf894b/iphone-6.9-01-today.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/8b/25/878b255c-7095-471d-3bc2-1ffceb03ad6e/iphone-6.9-02-calendar.png/320x480bb.jpg"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@tristanblt"
     },
     {
       "title": "Med Herb Lens",
