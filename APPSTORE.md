@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **377** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **378** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -438,7 +438,8 @@ Jump to
   - <a href=https://ovenlight.app>`https://ovenlight.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6817561066) <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/launcher-960.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/house-guide-960.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/join-960.jpg'>`Screenshot 3`</a> 
   - `swift` `swiftui` 
-- [StackConnect](https://github.com/r1b2ns/stack-connect): Manage App Store Connect and Firebase from iPhone and iPad: versions and metadata, App Review submissions, TestFlight, customer reviews, certificates, team roles, Remote Config and Cloud Messaging, with keys kept in the Keychain and no server in between
+- [StackConnect](https://github.com/r1b2ns/stack-connect): Manage App Store Connect, Firebase, GitHub, GitLab and Azure DevOps from iPhone and iPad: versions and App Review submissions, TestFlight, customer reviews, Remote Config, pull request reviews, CI/CD pipelines and 2FA codes, with keys kept in the Keychain and no server in between
+  - <a href=https://r1b2ns.github.io/stack-connect/>`https://r1b2ns.github.io/stack-connect/`</a>
   - [` App Store`](https://apps.apple.com/app/id6761390987) <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_6.png'>`Screenshot 3`</a> 
   - `swift` `swiftui` `swiftdata` `rust` `ipad` 
 - [SymbolGrid for SF Symbols](https://github.com/dl-alexandre/SymbolGrid)
@@ -499,7 +500,7 @@ Jump to
   -  ☆`689` 
 - [Termphin](https://github.com/Termphin/Termphin): SSH client with sessions that survive a locked phone, lost signal or network switch, plus SFTP, port forwarding and snippets
   - <a href=https://termphin.dev>`https://termphin.dev`</a>
-  - [` App Store`](https://apps.apple.com/app/id6813191168) <a href='https://raw.githubusercontent.com/Termphin/Termphin/main/docs/images/readme-pixel.webp'>`Screenshot 1`</a> 
+  - [` App Store`](https://apps.apple.com/app/id6813191168) <a href='https://raw.githubusercontent.com/Termphin/Termphin/main/docs/images/readme-devices.webp'>`Screenshot 1`</a> 
   -  `2026` `flutter` `dart` `ssh` `sftp` 
   -  ☆`19` 
 ## Duo 
@@ -1299,6 +1300,10 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/vibe-music-player/id1582482361) <a href='https://github.com/cmicali/vibe/blob/main/Assets/app-store/screenshots/en/ios/iphone/01-player.png?raw=true'>`Screenshot 1`</a> 
   -  `2026` `objc` 
   -  ☆`54` 
+- [VoiceToText](https://github.com/gug007/voice-to-text/tree/main/Mobile): Records or imports audio and transcribes it on the phone with a local Parakeet model, and starts, stops and listens in on recordings on a paired Mac running VoiceToText
+  - <a href=https://voicetotext.cc/iphone>`https://voicetotext.cc/iphone`</a>
+  - [` App Store`](https://apps.apple.com/app/id6835456541) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/99/66/4e9966c9-5ad0-764f-0df7-01c760069ffc/01-list.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/f4/a5/44f4a54c-65f7-ddbf-96a8-f0a082dadbb4/02-transcript.png/320x480bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
 - [ZenTuner](https://github.com/jpsim/ZenTuner): Minimal chromatic tuner
   - [` App Store`](https://apps.apple.com/app/zen-tuner/id1550640624) <a href='https://github.com/jpsim/ZenTuner/raw/main/images/zentuner-ios-dark.png'>`Screenshot 1`</a> 
   -  `2024` `swift` 
@@ -1594,7 +1599,7 @@ https://newsapi.org/ — [back to top](#readme)
 - [DartPDF](https://github.com/ben-milanko/dart-pdf/tree/main/app): PDF editor for annotating documents and filling forms
   - <a href=https://dart-pdf.com/>`https://dart-pdf.com/`</a>
   - [` App Store`](https://apps.apple.com/app/id6780083686) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/5c/fb/ef5cfb41-b366-a352-0e64-43a466f850b3/02-editor.png/600x1300bb-60.jpg'>`Screenshot 1`</a> 
-- [Foqos](https://github.com/awaseem/foqos): Block distractions, lock apps behind the tap of a NFC tag
+- [Foqos](https://github.com/foqos-community/foqos): Block distractions, lock apps behind the tap of a NFC tag
   - [` App Store`](https://apps.apple.com/app/foqos/id6736793117) <a href='https://www.foqos.app/assets/screenshot.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` 
   -  ☆`956` 
@@ -1647,6 +1652,10 @@ https://newsapi.org/ — [back to top](#readme)
   - <a href=https://ax.trina.app>`https://ax.trina.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6829192435) <a href='https://raw.githubusercontent.com/trina-app/trina-ax/main/docs/images/readme/v4/team-drive.webp'>`Screenshot 1`</a> 
   - `typescript` `react-native` `expo` 
+- [VoiceToText](https://github.com/gug007/voice-to-text/tree/main/Mobile): Records or imports audio and transcribes it on the phone with a local Parakeet model, and starts, stops and listens in on recordings on a paired Mac running VoiceToText
+  - <a href=https://voicetotext.cc/iphone>`https://voicetotext.cc/iphone`</a>
+  - [` App Store`](https://apps.apple.com/app/id6835456541) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/99/66/4e9966c9-5ad0-764f-0df7-01c760069ffc/01-list.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/f4/a5/44f4a54c-65f7-ddbf-96a8-f0a082dadbb4/02-transcript.png/320x480bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
 ## Sample 
  
 [back to top](#readme) 
