@@ -37734,6 +37734,27 @@
       ],
       "date_added": "Dec 13 2026",
       "suggested_by": "@alparslandev"
+    },
+    {
+      "title": "Med Herb Lens",
+      "category-ids": [
+        "education"
+      ],
+      "tags": [
+        "kotlin",
+        "ipad"
+      ],
+      "description": "Offline plant identification with 4,799 medicinal plants, plus training your own plant identifier on the phone; built with Kotlin Multiplatform and Compose Multiplatform",
+      "source": "https://github.com/trientran/oriental-herb-lens",
+      "homepage": "https://medherblens.com",
+      "itunes": "https://apps.apple.com/app/id6819173768",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/trientran/oriental-herb-lens/master/play-store-screenshots/phone-1-identify.png",
+        "https://raw.githubusercontent.com/trientran/oriental-herb-lens/master/play-store-screenshots/phone-5-train.png"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@trientran"
     }
   ]
 }
