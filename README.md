@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1802-green.svg) ![](https://img.shields.io/badge/Updated-December%2013,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1805-green.svg) ![](https://img.shields.io/badge/Updated-December%2014,%202026-lightgrey.svg)
 
 Jump to
 
@@ -97,6 +97,10 @@ Jump to
 [back to top](#readme) 
  
 
+- [Bare Sudoku](https://github.com/alparslandev/baresudoku): Sudoku with hints that explain the logic and name the technique, five levels and a daily puzzle; no ads, no tracking, no dependencies
+  - <a href=https://baresudoku.com>`https://baresudoku.com`</a>
+  - [` App Store`](https://apps.apple.com/app/id6817510508) <a href='https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/1-board.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/3-hint.png'>`Screenshot 2`</a> 
+  - `objc` `c` `ipad` `macos` `tvos` `visionos` 
 - [BiliBili](https://github.com/yichengchen/ATV-Bilibili-demo)
   -  <a href='https://github.com/yichengchen/ATV-Bilibili-demo/raw/main/imgs/1.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` 
@@ -1124,6 +1128,9 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/id6745511563) <a href='https://craftify.korchasa.dev/assets/shot-actions.png'>`Screenshot 1`</a>  <a href='https://craftify.korchasa.dev/assets/shot-explain.png'>`Screenshot 2`</a>  <a href='https://craftify.korchasa.dev/assets/shot-settings.png'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`2` 
+- [Dictate](https://github.com/satviksinha/dictate): Dictation app and keyboard that transcribes speech and cleans it up into a tidy message on the phone, with no server or account
+  - [` App Store`](https://apps.apple.com/app/id6843225770) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/56/fe/0956fec0-4d33-e0fc-8198-f5823bd8f985/01-on-device.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/71/d7/6d71d7cc-e34f-0abf-2431-224bfe519528/02-any-app.png/600x1300bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `mlx` `llm` `foundation-models` 
 - [HTTPS4All](https://github.com/bouk/HTTPS4All): Port of HTTPS Everywhere to force (most) links to use HTTPS
   - [` App Store`](https://apps.apple.com/app/https4all/id1305430042)
   -  `2020` `swift` 
@@ -1459,6 +1466,10 @@ File Management — [back to top](#readme)
   -  <a href='https://github.com/pedrommcarrasco/ARbusters/blob/master/screenshots.png?raw=true'>`Screenshot 1`</a> 
   -  `2020` `swift` 
   -  ☆`108` 
+- [Bare Sudoku](https://github.com/alparslandev/baresudoku): Sudoku with hints that explain the logic and name the technique, five levels and a daily puzzle; no ads, no tracking, no dependencies
+  - <a href=https://baresudoku.com>`https://baresudoku.com`</a>
+  - [` App Store`](https://apps.apple.com/app/id6817510508) <a href='https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/1-board.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/3-hint.png'>`Screenshot 2`</a> 
+  - `objc` `c` `ipad` `macos` `tvos` `visionos` 
 - [Board Buddy](https://github.com/khlebobul/board_buddy): Track scores and look up rules for board and card games, with dedicated scoring tools and a universal counter
   - <a href=https://boardbuddyapp.vercel.app>`https://boardbuddyapp.vercel.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6743980638) <a href='https://raw.githubusercontent.com/khlebobul/board_buddy/main/docs/store-preview.png'>`Screenshot 1`</a> 
@@ -1951,6 +1962,10 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
 - [Minimalistic Push](https://github.com/jonaspoxleitner/minimalistic_push): Track your push-ups and see an overview of your sessions
   -  `2022` `flutter` `dart` 
   -  ☆`13` 
+- [OpenAthlete](https://github.com/openathleteorg/openathlete): Training platform for endurance athletes and coaches: season planning, structured workouts sent to the watch, activity analysis and training load
+  - <a href=https://openathlete.org>`https://openathlete.org`</a>
+  - [` App Store`](https://apps.apple.com/app/id6756783342) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/f6/81/76f681f1-6de8-d45b-a0d8-365765bf894b/iphone-6.9-01-today.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/8b/25/878b255c-7095-471d-3bc2-1ffceb03ad6e/iphone-6.9-02-calendar.png/320x480bb.jpg'>`Screenshot 2`</a> 
+  - `capacitor` `react` `typescript` 
 - [OutRun](https://github.com/timfraedrich/OutRun): Outdoor fitness tracker that supports walking, hiking, cycling & skating
   - [` App Store`](https://apps.apple.com/app/OutRun/id1477511092) <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/1f87f25c-a3fe-45fc-83e1-719d38fbd18d'>`Screenshot 1`</a> 
   -  `2026` `swift` `snapkit` `charts` 
@@ -2853,6 +2868,9 @@ https://newsapi.org/ — [back to top](#readme)
 - [DartPDF](https://github.com/ben-milanko/dart-pdf/tree/main/app): PDF editor for annotating documents and filling forms
   - <a href=https://dart-pdf.com/>`https://dart-pdf.com/`</a>
   - [` App Store`](https://apps.apple.com/app/id6780083686) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ef/5c/fb/ef5cfb41-b366-a352-0e64-43a466f850b3/02-editor.png/600x1300bb-60.jpg'>`Screenshot 1`</a> 
+- [Dictate](https://github.com/satviksinha/dictate): Dictation app and keyboard that transcribes speech and cleans it up into a tidy message on the phone, with no server or account
+  - [` App Store`](https://apps.apple.com/app/id6843225770) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/56/fe/0956fec0-4d33-e0fc-8198-f5823bd8f985/01-on-device.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/71/d7/6d71d7cc-e34f-0abf-2431-224bfe519528/02-any-app.png/600x1300bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `mlx` `llm` `foundation-models` 
 - [Foqos](https://github.com/foqos-community/foqos): Block distractions, lock apps behind the tap of a NFC tag
   - [` App Store`](https://apps.apple.com/app/foqos/id6736793117) <a href='https://www.foqos.app/assets/screenshot.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` 
