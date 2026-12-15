@@ -37896,6 +37896,29 @@
       ],
       "date_added": "Dec 15 2026",
       "suggested_by": "@kaishi00"
+    },
+    {
+      "title": "Foldertone",
+      "category-ids": [
+        "audio",
+        "media"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "music"
+      ],
+      "description": "Turns a folder in Files or iCloud Drive into a playlist that follows changes, with MP3, FLAC and ALAC, shuffle, repeat and background playback",
+      "source": "https://github.com/wiltodelta/foldertone",
+      "homepage": "https://wiltodelta.com/projects/foldertone/",
+      "itunes": "https://apps.apple.com/app/id6835675011",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/library.png",
+        "https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/player.png"
+      ],
+      "date_added": "Dec 15 2026",
+      "suggested_by": "@wiltodelta"
     }
   ]
 }
