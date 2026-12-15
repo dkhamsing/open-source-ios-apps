@@ -37870,6 +37870,32 @@
       ],
       "date_added": "Dec 15 2026",
       "suggested_by": "@mikecerisano"
+    },
+    {
+      "title": "Hermes Conduit",
+      "category-ids": [
+        "developer",
+        "apple-watch",
+        "swiftui"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad",
+        "ai"
+      ],
+      "description": "Independent client for a self-hosted Hermes agent on iPhone, iPad and Apple Watch: chat with your bots, approve commands, talk to them live, and get a call when a job finishes",
+      "source": "https://github.com/kaishi00/hermes-conduit",
+      "homepage": "https://hermesconduit.app",
+      "itunes": "https://apps.apple.com/app/hermes-conduit/id6790977764",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/voice.webp",
+        "https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-speaking.webp",
+        "https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-approval.webp"
+      ],
+      "date_added": "Dec 15 2026",
+      "suggested_by": "@kaishi00"
     }
   ]
 }
