@@ -37846,6 +37846,28 @@
       ],
       "date_added": "Dec 14 2026",
       "suggested_by": "@lukyrys"
+    },
+    {
+      "title": "Hand-Me-Down Cameras",
+      "category-ids": [
+        "photo"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "description": "Shoot with a 3D point-and-shoot, disposable or instant camera and sort the prints in a drawer. On iPhone Duo, open the phone to see your prints. Public TestFlight beta.",
+      "source": "https://github.com/mikecerisano/hand-me-down",
+      "homepage": "https://mikecerisano.github.io/hand-me-down/",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/pink-compact.jpg",
+        "https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/drawer.jpg",
+        "https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/instant.jpg"
+      ],
+      "date_added": "Dec 15 2026",
+      "suggested_by": "@mikecerisano"
     }
   ]
 }
