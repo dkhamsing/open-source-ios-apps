@@ -392,7 +392,9 @@
       "homepage": "https://testflight.apple.com/join/eYvCADyn",
       "license": "mit",
       "screenshots": [
-        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-20/screenshots/iphone-setup.png"
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/iphone-copy.png",
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/ipad-copy.png",
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/ipad-cart.png"
       ],
       "date_added": "Dec 9 2026",
       "suggested_by": "@mikecerisano"
