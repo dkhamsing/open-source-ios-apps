@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1807-green.svg) ![](https://img.shields.io/badge/Updated-December%2014,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1808-green.svg) ![](https://img.shields.io/badge/Updated-December%2015,%202026-lightgrey.svg)
 
 Jump to
 
@@ -608,6 +608,9 @@ Jump to
   -  <a href='https://niochat.github.io/screenshots.png'>`Screenshot 1`</a> 
   -  `2026` `swift` 
   -  ☆`556` 
+- [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk): Chat and video-calling client for Nextcloud Talk with several accounts and offline history
+  - [` App Store`](https://apps.apple.com/app/owntalk/id6805831712) <a href='https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-conversations.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-chat.png'>`Screenshot 2`</a> 
+  - `flutter` `dart` `nextcloud` 
 - [ProtonMail](https://github.com/ProtonMail/ios-mail): Encrypted Email
   - <a href=https://protonmail.com/>`https://protonmail.com/`</a>
   - [` App Store`](https://apps.apple.com/app/id979659905) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/1d/c0/ba/1dc0bacb-bd7e-bfb3-4a14-ab9cdfd6336d/pr_source.png/460x0w.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/9c/e3/23/9ce32347-1f99-dfa0-2434-c032e6264eda/pr_source.png/460x0w.png'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/11/33/5c/11335cff-69e3-6a55-3248-ebe2e98c4e87/pr_source.png/460x0w.png'>`Screenshot 3`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/bc/08/4b/bc084bb4-d8d1-26aa-606f-03de254a345d/pr_source.png/460x0w.png'>`Screenshot 4`</a> 
@@ -1282,7 +1285,7 @@ File Management — [back to top](#readme)
   -  ☆`50` 
 - [BitMatch](https://github.com/BitmatchApp/Bitmatch): Camera-card offloading with multi-destination backups and checksum verification. iPhone and iPad early alpha; use noncritical footage and retain originals.
   - <a href=https://testflight.apple.com/join/eYvCADyn>`https://testflight.apple.com/join/eYvCADyn`</a>
-  -  <a href='https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-20/screenshots/iphone-setup.png'>`Screenshot 1`</a> 
+  -  <a href='https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/iphone-copy.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/ipad-copy.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/ipad-cart.png'>`Screenshot 3`</a> 
   - `swift` `swiftui` `ipad` 
 - [CrocApp](https://github.com/bakirgdev/CrocApp): Send files, folders and text to another device with a short code phrase, end-to-end encrypted and compatible with the croc command line
   - <a href=https://crocapp.dev>`https://crocapp.dev`</a>
@@ -2458,7 +2461,7 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   -  ☆`5` 
 - [BitMatch](https://github.com/BitmatchApp/Bitmatch): Camera-card offloading with multi-destination backups and checksum verification. iPhone and iPad early alpha; use noncritical footage and retain originals.
   - <a href=https://testflight.apple.com/join/eYvCADyn>`https://testflight.apple.com/join/eYvCADyn`</a>
-  -  <a href='https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-20/screenshots/iphone-setup.png'>`Screenshot 1`</a> 
+  -  <a href='https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/iphone-copy.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/ipad-copy.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/ipad-cart.png'>`Screenshot 3`</a> 
   - `swift` `swiftui` `ipad` 
 - [Blear](https://github.com/sindresorhus/blear): Transform your photos into stunning blurry wallpapers for your device
   - [` App Store`](https://apps.apple.com/app/blear-create-blurry-wallpapers/id994182280) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/92/6f/a4/926fa4b0-7002-a610-2d29-aa5d0598ffaf/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/4c/af/9b/4caf9b23-c3a5-8177-c7cd-f02e4e3d7ba2/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/52/fb/46/52fb4604-c9fb-1799-ba61-3c1523986e03/pr_source.png/460x0w.jpg'>`Screenshot 3`</a> 
@@ -4013,6 +4016,9 @@ https://flutter.dev — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/origin-lens/id6756628121) <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analyze-image-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analysis-results-exif.png'>`Screenshot 2`</a> 
   -  `2026` `flutter` `dart` `rust` `ipad` 
   -  ☆`5` 
+- [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk): Chat and video-calling client for Nextcloud Talk with several accounts and offline history
+  - [` App Store`](https://apps.apple.com/app/owntalk/id6805831712) <a href='https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-conversations.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-chat.png'>`Screenshot 2`</a> 
+  - `flutter` `dart` `nextcloud` 
 - [Pegma](https://github.com/khlebobul/pegma): Classic peg solitaire puzzle with an interactive tutorial, available move hints, undo and redo
   - <a href=https://pegma.vercel.app>`https://pegma.vercel.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6754343848) <a href='https://raw.githubusercontent.com/khlebobul/pegma/main/screenshots/github.jpg'>`Screenshot 1`</a> 
