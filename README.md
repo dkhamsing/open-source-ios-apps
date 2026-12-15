@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1808-green.svg) ![](https://img.shields.io/badge/Updated-December%2015,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1809-green.svg) ![](https://img.shields.io/badge/Updated-December%2015,%202026-lightgrey.svg)
 
 Jump to
 
@@ -2486,6 +2486,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id1506500202) <a href='https://open.getfind.app/assets/Find.jpg'>`Screenshot 1`</a> 
   -  `2023` `swift` `swiftui` `realm` `camera` 
   -  ☆`1071` 
+- [Hand-Me-Down Cameras](https://github.com/mikecerisano/hand-me-down): Shoot with a 3D point-and-shoot, disposable or instant camera and sort the prints in a drawer. On iPhone Duo, open the phone to see your prints. Public TestFlight beta.
+  - <a href=https://mikecerisano.github.io/hand-me-down/>`https://mikecerisano.github.io/hand-me-down/`</a>
+  -  <a href='https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/pink-compact.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/drawer.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/instant.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` 
 - [iOS-Depth-Sampler](https://github.com/shu223/iOS-Depth-Sampler): Code examples for Depth APIs
   -  <a href='https://github.com/shu223/iOS-Depth-Sampler/blob/master/README_resources/3d.gif?raw=true'>`Screenshot 1`</a>  <a href='https://github.com/shu223/iOS-Depth-Sampler/blob/master/README_resources/portraitmatte.gif?raw=true'>`Screenshot 2`</a>  <a href='https://github.com/shu223/iOS-Depth-Sampler/blob/master/README_resources/arkit-depth.gif?raw=true'>`Screenshot 3`</a>  <a href='https://github.com/shu223/iOS-Depth-Sampler/blob/master/README_resources/depth_1.gif?raw=true'>`Screenshot 4`</a> 
   -  `2023` `swift` 
