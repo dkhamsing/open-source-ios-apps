@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1809-green.svg) ![](https://img.shields.io/badge/Updated-December%2015,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1810-green.svg) ![](https://img.shields.io/badge/Updated-December%2015,%202026-lightgrey.svg)
 
 Jump to
 
@@ -256,6 +256,10 @@ Jump to
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/5df9d7bf-c8d6-4977-9692-98100471123d'>`Screenshot 1`</a> 
   -  `2021` `swift` `watchos3` 
   -  ☆`201` 
+- [Hermes Conduit](https://github.com/kaishi00/hermes-conduit): Independent client for a self-hosted Hermes agent on iPhone, iPad and Apple Watch: chat with your bots, approve commands, talk to them live, and get a call when a job finishes
+  - <a href=https://hermesconduit.app>`https://hermesconduit.app`</a>
+  - [` App Store`](https://apps.apple.com/app/hermes-conduit/id6790977764) <a href='https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/voice.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-speaking.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-approval.webp'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `ai` 
 - [Ischys](https://github.com/ischys-app/Ischys): Strength training log that keeps everything on the phone, with an Apple Watch app and a Lock Screen Live Activity, no account
   - <a href=https://ischys.app>`https://ischys.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6790443643) <a href='https://raw.githubusercontent.com/ischys-app/Ischys/main/docs/screenshots/home.png'>`Screenshot 1`</a> 
@@ -742,6 +746,10 @@ Jump to
 - [Harbour](https://github.com/rrroyal/Harbour): Docker/Portainer app
   -  `2026` `swift` `docker` `swiftui` `ipad` 
   -  ☆`769` 
+- [Hermes Conduit](https://github.com/kaishi00/hermes-conduit): Independent client for a self-hosted Hermes agent on iPhone, iPad and Apple Watch: chat with your bots, approve commands, talk to them live, and get a call when a job finishes
+  - <a href=https://hermesconduit.app>`https://hermesconduit.app`</a>
+  - [` App Store`](https://apps.apple.com/app/hermes-conduit/id6790977764) <a href='https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/voice.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-speaking.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-approval.webp'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `ai` 
 - [Hermex](https://github.com/uzairansaruzi/hermex): Connect to a self-hosted Hermes agent to run sessions, review changes and manage tasks from a phone or tablet
   - <a href=https://hermexapp.com>`https://hermexapp.com`</a>
   - [` App Store`](https://apps.apple.com/app/hermex/id6767006319) <a href='https://raw.githubusercontent.com/uzairansaruzi/hermex/master/docs/assets/readme/screenshot-chat.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/uzairansaruzi/hermex/master/docs/assets/readme/screenshot-git.png'>`Screenshot 2`</a> 
@@ -4572,6 +4580,10 @@ https://github.com/ReactiveX/RxSwift — [back to top](#readme)
 - [Harbour](https://github.com/rrroyal/Harbour): Docker/Portainer app
   -  `2026` `swift` `docker` `swiftui` `ipad` 
   -  ☆`769` 
+- [Hermes Conduit](https://github.com/kaishi00/hermes-conduit): Independent client for a self-hosted Hermes agent on iPhone, iPad and Apple Watch: chat with your bots, approve commands, talk to them live, and get a call when a job finishes
+  - <a href=https://hermesconduit.app>`https://hermesconduit.app`</a>
+  - [` App Store`](https://apps.apple.com/app/hermes-conduit/id6790977764) <a href='https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/voice.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-speaking.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-approval.webp'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `ai` 
 - [Hermex](https://github.com/uzairansaruzi/hermex): Connect to a self-hosted Hermes agent to run sessions, review changes and manage tasks from a phone or tablet
   - <a href=https://hermexapp.com>`https://hermexapp.com`</a>
   - [` App Store`](https://apps.apple.com/app/hermex/id6767006319) <a href='https://raw.githubusercontent.com/uzairansaruzi/hermex/master/docs/assets/readme/screenshot-chat.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/uzairansaruzi/hermex/master/docs/assets/readme/screenshot-git.png'>`Screenshot 2`</a> 
