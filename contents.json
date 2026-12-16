@@ -37702,6 +37702,7 @@
       ],
       "description": "Privacy-first music player for local files and 12 remote libraries, including Plex, Navidrome/Jellyfin, WebDAV and cloud drives, with CarPlay, Apple Watch and on-device BPM/key analysis",
       "source": "https://github.com/johnarleyburns/parso-tonearm",
+      "itunes": "https://apps.apple.com/us/app/platterhead/id6787837058",
       "homepage": "https://johnarleyburns.github.io/parso-tonearm/",
       "license": "gpl-3.0",
       "screenshots": [
