@@ -37919,6 +37919,31 @@
       ],
       "date_added": "Dec 15 2026",
       "suggested_by": "@wiltodelta"
+    },
+    {
+      "title": "ACPlay",
+      "category-ids": [
+        "apple-tv",
+        "game"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad",
+        "tvos",
+        "remote-play"
+      ],
+      "description": "Remote play and local PC game streaming client for PS5/PS4 consoles and Sunshine Windows hosts with controller-first tvOS navigation, network check and button remapping",
+      "source": "https://github.com/zhangwei798879/acplay",
+      "homepage": "https://zhangwei798879.github.io/acplay/",
+      "itunes": "https://apps.apple.com/app/id6842929050",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/f2/bc/d0/f2bcd0fd-f425-443a-2193-7db2c4c0a1ee/1-home.jpg/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/d2/24/c8d22464-545d-8039-edb8-e068a305c756/2-host-info.jpg/320x480bb.jpg"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@zhangwei798879"
     }
   ]
 }
