@@ -37952,6 +37952,30 @@
       ],
       "date_added": "Dec 17 2026",
       "suggested_by": "@690591397"
+    },
+    {
+      "title": "Duality VPN",
+      "category-ids": [
+        "security"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "network-extension",
+        "xray"
+      ],
+      "description": "VPN client that can send traffic for your own country outside the tunnel, so local banking and government apps keep working",
+      "source": "https://github.com/dualityvpn/ios",
+      "homepage": "https://dualityvpn.io",
+      "itunes": "https://apps.apple.com/app/id6752567973",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/5a/c5/5f5ac518-51a4-8833-30fc-771e391bd1a8/01-en.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/13/c7/1313c731-8be9-776b-36e2-8edf74df2f4a/02-en.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/83/62/4083622b-4a83-5856-dd3e-1e6c79079ef6/03-en.jpg/392x696bb.jpg"
+      ],
+      "date_added": "Dec 17 2026",
+      "suggested_by": "@tbasics"
     }
   ]
 }
