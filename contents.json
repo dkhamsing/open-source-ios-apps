@@ -37995,6 +37995,27 @@
       ],
       "date_added": "Dec 17 2026",
       "suggested_by": "@tbasics"
+    },
+    {
+      "title": "RunView",
+      "category-ids": [
+        "widget"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "widgetkit",
+        "healthkit"
+      ],
+      "description": "StandBy widget that shows today's running record from HealthKit next to tomorrow morning's weather",
+      "source": "https://github.com/MIINGIJANG/RunView",
+      "homepage": "https://miingijang.github.io/RunView/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/MIINGIJANG/RunView/main/docs/assets/demo-iphone.webp"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@MIINGIJANG"
     }
   ]
 }
