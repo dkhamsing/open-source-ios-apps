@@ -37899,6 +37899,17 @@
       "suggested_by": "@kaishi00"
     },
     {
+  "title": "OpenHoop",
+  "category-ids": ["fitness"],
+  "description": "For WHOOP 5.0 and MG bands that reads the band over Bluetooth and works out sleep, readiness, training load and stress on the phone, with no account or server",
+  "source": "https://github.com/DarioDML/OpenHoop",
+  "license": "gpl-3.0",
+  "tags": ["react-native", "expo", "typescript", "bluetooth"],
+  "screenshots": ["https://raw.githubusercontent.com/DarioDML/OpenHoop/master/assets/screenshots/today.png"],
+  "date_added": "Dec 16 2026",
+  "suggested_by": "@DarioDML"
+},
+    {
       "title": "Foldertone",
       "category-ids": [
         "audio"
