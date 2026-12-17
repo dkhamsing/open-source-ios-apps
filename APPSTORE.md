@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **384** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **388** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -1266,6 +1266,10 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/pixelfed/id1632519816) <a href='https://pixelfed.nyc3.cdn.digitaloceanspaces.com/media/pixelfed-app-screenshot-3.jpg'>`Screenshot 1`</a> 
   -  `2026` `react-native` `typescript` 
   -  ☆`369` 
+- [Platterhead](https://github.com/johnarleyburns/parso-tonearm): Privacy-first music player for local files and 12 remote libraries, including Plex, Navidrome/Jellyfin, WebDAV and cloud drives, with CarPlay, Apple Watch and on-device BPM/key analysis
+  - <a href=https://johnarleyburns.github.io/parso-tonearm/>`https://johnarleyburns.github.io/parso-tonearm/`</a>
+  - [` App Store`](https://apps.apple.com/app/platterhead/id6787837058) <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `music` `carplay` `watchos` 
 - [Pocket Casts](https://github.com/Automattic/pocket-casts-ios)
   - [` App Store`](https://apps.apple.com/app/pocket-casts-podcast-player/id414834813)
   -  `2026` `swift` `podcast` 
@@ -1312,6 +1316,10 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/bookplayer-audio-book-player/id1138219998) <a href='https://user-images.githubusercontent.com/14112819/42383876-3619b35c-80fe-11e8-8923-e5f80a3bb0d2.PNG'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/14112819/42383878-36354798-80fe-11e8-9621-9c88e54474ce.PNG'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/14112819/42383879-3655af6a-80fe-11e8-8516-81c19ba5f4cc.PNG'>`Screenshot 3`</a> 
   -  `2026` `swift` 
   -  ☆`2292` 
+- [Foldertone](https://github.com/wiltodelta/foldertone): Turns a folder in Files or iCloud Drive into a playlist that follows changes, with MP3, FLAC and ALAC, shuffle, repeat and background playback
+  - <a href=https://wiltodelta.com/projects/foldertone/>`https://wiltodelta.com/projects/foldertone/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6835675011) <a href='https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/library.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/player.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `music` 
 - [LysnBox](https://github.com/joseph6377/J7seven): Listen to EPUBs, PDFs, web articles and text with on-device AI voices in 31 languages, fully offline
   - <a href=https://books.josepht.in>`https://books.josepht.in`</a>
   - [` App Store`](https://apps.apple.com/app/lysnbox/id6772035198) <a href='https://raw.githubusercontent.com/joseph6377/J7seven/master/AppStoreScreenshots/6.7_1_Library.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/joseph6377/J7seven/master/AppStoreScreenshots/6.7_3_Voices.png'>`Screenshot 2`</a> 
@@ -1320,6 +1328,10 @@ Image, video, audio, reading — [back to top](#readme)
 - [Metro Mate](https://github.com/alexfriedl/metro-mate-ios): Metronome for drummers with sample-accurate click, accents, subdivisions and groove learning, no ads, no tracking
   - [` App Store`](https://apps.apple.com/app/id6747667519) <a href='https://raw.githubusercontent.com/alexfriedl/metro-mate-ios/main/docs/store/screenshots/01-feel-every-beat.png'>`Screenshot 1`</a> 
   - `swift` `swiftui` `ipad` 
+- [Platterhead](https://github.com/johnarleyburns/parso-tonearm): Privacy-first music player for local files and 12 remote libraries, including Plex, Navidrome/Jellyfin, WebDAV and cloud drives, with CarPlay, Apple Watch and on-device BPM/key analysis
+  - <a href=https://johnarleyburns.github.io/parso-tonearm/>`https://johnarleyburns.github.io/parso-tonearm/`</a>
+  - [` App Store`](https://apps.apple.com/app/platterhead/id6787837058) <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `music` `carplay` `watchos` 
 - [Podverse](https://github.com/podverse/podverse-rn): Feature-rich, cross-platform podcast app with a focus on clip sharing and discovery
   - <a href=https://podverse.fm>`https://podverse.fm`</a>
   - [` App Store`](https://apps.apple.com/app/podverse/id1390888454) <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/b7d0b732-f756-4d80-b1a5-8578ea71b817'>`Screenshot 1`</a> 
@@ -1416,6 +1428,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/origin-lens/id6756628121) <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analyze-image-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analysis-results-exif.png'>`Screenshot 2`</a> 
   -  `2026` `flutter` `dart` `rust` `ipad` 
   -  ☆`5` 
+- [P-Pass](https://github.com/hawkeye-xb/P-Pass): Copies photos, 4K videos, and Live Photos straight to plain folders on your Mac or Windows computer over local Wi-Fi, with verified disk checks before freeing up phone storage
+  - <a href=https://p-pass.hawkeye-xb.com/>`https://p-pass.hawkeye-xb.com/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6822143047) <a href='https://raw.githubusercontent.com/hawkeye-xb/P-Pass/main/docs/images/mobile-timeline.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` `photokit` `storekit2` 
 - [Silverphase](https://github.com/akinal5765-byte/Silverphase): Digital darkroom, lets photographers pair a film stock with a paper and adjust exposure, development, and printing on-device
   - [` App Store`](https://apps.apple.com/app/silverphase-film-simulator/id6829987567)
   -  `2026` `ipad` `swiftui` 
@@ -1731,6 +1747,10 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6756290503) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/20/40/9c2040af-58f8-6f25-319f-499f5a8c0030/01-photo-en.png/320x480bb.jpg'>`Screenshot 1`</a> 
   -  `2026` 
   -  ☆`1` 
+- [Duality VPN](https://github.com/dualityvpn/ios): VPN client that can send traffic for your own country outside the tunnel, so local banking and government apps keep working
+  - <a href=https://dualityvpn.io>`https://dualityvpn.io`</a>
+  - [` App Store`](https://apps.apple.com/app/id6752567973) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/5a/c5/5f5ac518-51a4-8833-30fc-771e391bd1a8/01-en.jpg/392x696bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/13/c7/1313c731-8be9-776b-36e2-8edf74df2f4a/02-en.jpg/392x696bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/83/62/4083622b-4a83-5856-dd3e-1e6c79079ef6/03-en.jpg/392x696bb.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `network-extension` `xray` 
 - [HTTPS4All](https://github.com/bouk/HTTPS4All): Port of HTTPS Everywhere to force (most) links to use HTTPS
   - [` App Store`](https://apps.apple.com/app/https4all/id1305430042)
   -  `2020` `swift` 

@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1810-green.svg) ![](https://img.shields.io/badge/Updated-December%2015,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1815-green.svg) ![](https://img.shields.io/badge/Updated-December%2017,%202026-lightgrey.svg)
 
 Jump to
 
@@ -1981,6 +1981,9 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   - <a href=https://openathlete.org>`https://openathlete.org`</a>
   - [` App Store`](https://apps.apple.com/app/id6756783342) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/f6/81/76f681f1-6de8-d45b-a0d8-365765bf894b/iphone-6.9-01-today.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/8b/25/878b255c-7095-471d-3bc2-1ffceb03ad6e/iphone-6.9-02-calendar.png/320x480bb.jpg'>`Screenshot 2`</a> 
   - `capacitor` `react` `typescript` 
+- [OpenHoop](https://github.com/DarioDML/OpenHoop): For WHOOP 5.0 and MG bands that reads the band over Bluetooth and works out sleep, readiness, training load and stress on the phone, with no account or server
+  -  <a href='https://raw.githubusercontent.com/DarioDML/OpenHoop/master/assets/screenshots/today.png'>`Screenshot 1`</a> 
+  - `react-native` `expo` `typescript` `bluetooth` 
 - [OutRun](https://github.com/timfraedrich/OutRun): Outdoor fitness tracker that supports walking, hiking, cycling & skating
   - [` App Store`](https://apps.apple.com/app/OutRun/id1477511092) <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/1f87f25c-a3fe-45fc-83e1-719d38fbd18d'>`Screenshot 1`</a> 
   -  `2026` `swift` `snapkit` `charts` 
@@ -2171,7 +2174,7 @@ Image, video, audio, reading — [back to top](#readme)
   -  ☆`369` 
 - [Platterhead](https://github.com/johnarleyburns/parso-tonearm): Privacy-first music player for local files and 12 remote libraries, including Plex, Navidrome/Jellyfin, WebDAV and cloud drives, with CarPlay, Apple Watch and on-device BPM/key analysis
   - <a href=https://johnarleyburns.github.io/parso-tonearm/>`https://johnarleyburns.github.io/parso-tonearm/`</a>
-  -  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp'>`Screenshot 2`</a> 
+  - [` App Store`](https://apps.apple.com/app/platterhead/id6787837058) <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp'>`Screenshot 2`</a> 
   - `swift` `swiftui` `music` `carplay` `watchos` 
 - [Pocket Casts](https://github.com/Automattic/pocket-casts-ios)
   - [` App Store`](https://apps.apple.com/app/pocket-casts-podcast-player/id414834813)
@@ -2245,6 +2248,10 @@ Image, video, audio, reading — [back to top](#readme)
   -  <a href='https://github.com/yuripetrosyan/Controllers/assets/73176415/f60607c2-7a1b-4df3-b6af-6c6f3988f478'>`Screenshot 1`</a> 
   -  `2024` `swift` `swiftui` 
   -  ☆`12` 
+- [Foldertone](https://github.com/wiltodelta/foldertone): Turns a folder in Files or iCloud Drive into a playlist that follows changes, with MP3, FLAC and ALAC, shuffle, repeat and background playback
+  - <a href=https://wiltodelta.com/projects/foldertone/>`https://wiltodelta.com/projects/foldertone/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6835675011) <a href='https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/library.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/player.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `music` 
 - [Listenjar](https://github.com/listenjar/app): Podcast app that plays YouTube videos too: watch, or turn the picture off and just listen, with chapters, transcripts and a sleep timer
   - <a href=https://testflight.apple.com/join/HHHDHV2a>`https://testflight.apple.com/join/HHHDHV2a`</a>
   -  <a href='https://github.com/user-attachments/assets/85834d54-3fa1-4c66-9fbb-253002c73b28'>`Screenshot 1`</a>  <a href='https://github.com/user-attachments/assets/d7427fa1-7ac7-46b3-939f-f2a3f9a742b9'>`Screenshot 2`</a> 
@@ -2271,7 +2278,7 @@ Image, video, audio, reading — [back to top](#readme)
   -  ☆`8` 
 - [Platterhead](https://github.com/johnarleyburns/parso-tonearm): Privacy-first music player for local files and 12 remote libraries, including Plex, Navidrome/Jellyfin, WebDAV and cloud drives, with CarPlay, Apple Watch and on-device BPM/key analysis
   - <a href=https://johnarleyburns.github.io/parso-tonearm/>`https://johnarleyburns.github.io/parso-tonearm/`</a>
-  -  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp'>`Screenshot 2`</a> 
+  - [` App Store`](https://apps.apple.com/app/platterhead/id6787837058) <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp'>`Screenshot 2`</a> 
   - `swift` `swiftui` `music` `carplay` `watchos` 
 - [PodLocal](https://github.com/JinghaoZhao/podlocal): Local-first AI podcast client with bilingual transcripts, structured notes, cross-episode Q&A, and Obsidian/Notion export
   - <a href=https://zhaojinghao.com/podlocal/>`https://zhaojinghao.com/podlocal/`</a>
@@ -2527,6 +2534,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/origin-lens/id6756628121) <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analyze-image-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analysis-results-exif.png'>`Screenshot 2`</a> 
   -  `2026` `flutter` `dart` `rust` `ipad` 
   -  ☆`5` 
+- [P-Pass](https://github.com/hawkeye-xb/P-Pass): Copies photos, 4K videos, and Live Photos straight to plain folders on your Mac or Windows computer over local Wi-Fi, with verified disk checks before freeing up phone storage
+  - <a href=https://p-pass.hawkeye-xb.com/>`https://p-pass.hawkeye-xb.com/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6822143047) <a href='https://raw.githubusercontent.com/hawkeye-xb/P-Pass/main/docs/images/mobile-timeline.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` `photokit` `storekit2` 
 - [PixPic](https://github.com/Yalantis/PixPic): Photo editing
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/418dc9f3-3670-4074-8cd8-af7397b8aa58'>`Screenshot 1`</a> 
   -  `2020` `swift` 
@@ -2898,6 +2909,9 @@ https://newsapi.org/ — [back to top](#readme)
 - [Dictate](https://github.com/satviksinha/dictate): Dictation app and keyboard that transcribes speech and cleans it up into a tidy message on the phone, with no server or account
   - [` App Store`](https://apps.apple.com/app/id6843225770) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/56/fe/0956fec0-4d33-e0fc-8198-f5823bd8f985/01-on-device.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/71/d7/6d71d7cc-e34f-0abf-2431-224bfe519528/02-any-app.png/600x1300bb.jpg'>`Screenshot 2`</a> 
   - `swift` `swiftui` `mlx` `llm` `foundation-models` 
+- [Dubu AI](https://github.com/dudqks0319-cpu/Kanana-Local-Assistant): Draft polite Korean replies on device, extract key sentences from notices and compare unit prices
+  -  <a href='https://raw.githubusercontent.com/dudqks0319-cpu/Kanana-Local-Assistant/main/media/preview.jpg'>`Screenshot 1`</a> 
+  - `swift` `swiftui` 
 - [Foqos](https://github.com/foqos-community/foqos): Block distractions, lock apps behind the tap of a NFC tag
   - [` App Store`](https://apps.apple.com/app/foqos/id6736793117) <a href='https://www.foqos.app/assets/screenshot.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` 
@@ -3158,6 +3172,10 @@ https://newsapi.org/ — [back to top](#readme)
 - [DNSCloak](https://github.com/s-s/dnscloak): Override & secure DNS queries
   -  `2020` `objc` `cordova` 
   -  ☆`361` 
+- [Duality VPN](https://github.com/dualityvpn/ios): VPN client that can send traffic for your own country outside the tunnel, so local banking and government apps keep working
+  - <a href=https://dualityvpn.io>`https://dualityvpn.io`</a>
+  - [` App Store`](https://apps.apple.com/app/id6752567973) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/5a/c5/5f5ac518-51a4-8833-30fc-771e391bd1a8/01-en.jpg/392x696bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/13/c7/1313c731-8be9-776b-36e2-8edf74df2f4a/02-en.jpg/392x696bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/83/62/4083622b-4a83-5856-dd3e-1e6c79079ef6/03-en.jpg/392x696bb.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `network-extension` `xray` 
 - [FileManager](https://github.com/xsxs18-dev/FileManager): Local, sideloaded file manager with Face ID-locked folders, a hidden vault, real password-protected PDFs, and AES-256 encrypted zips
   -  `2026` `swift` `swiftui` 
   -  ☆`9` 
