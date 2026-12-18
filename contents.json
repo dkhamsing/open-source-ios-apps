@@ -38016,6 +38016,26 @@
       ],
       "date_added": "Dec 18 2026",
       "suggested_by": "@MIINGIJANG"
+    },
+    {
+      "title": "Rybbit Mobile",
+      "category-ids": [
+        "developer",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "description": "Unofficial client for Rybbit web analytics: dashboards, sessions, goals, funnels and Core Web Vitals of a self-hosted or cloud instance; sends anonymous usage statistics unless turned off in Settings",
+      "source": "https://github.com/nks-hub/rybbit-app",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/dashboard_en.png",
+        "https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/analytics_en.png"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@lukyrys"
     }
   ]
 }
