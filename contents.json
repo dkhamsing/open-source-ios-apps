@@ -38057,6 +38057,29 @@
       ],
       "date_added": "Dec 18 2026",
       "suggested_by": "@csprasad"
+    },
+    {
+      "title": "OwnNotes",
+      "category-ids": [
+        "notes",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "nextcloud",
+        "markdown"
+      ],
+      "description": "Client for Nextcloud Notes that keeps notes available offline and stores each note as a Markdown file and each category as a folder on the server",
+      "source": "https://github.com/nks-hub/ownnotes",
+      "homepage": "https://ownnotes.nks-hub.cz/en/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-notes.png",
+        "https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-editor.png"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@lukyrys"
     }
   ]
 }
