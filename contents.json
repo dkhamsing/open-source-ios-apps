@@ -38036,6 +38036,27 @@
       ],
       "date_added": "Dec 18 2026",
       "suggested_by": "@lukyrys"
+    },
+    {
+      "title": "ShowUI",
+      "category-ids": [
+        "education"
+      ],
+      "description": "Learn SwiftUI through interactive lessons and hands-on demonstrations.",
+      "source": "https://github.com/csprasad/ShowUI",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "learning"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/csprasad/showui/main/gifs/home.gif",
+        "https://raw.githubusercontent.com/csprasad/showui/main/gifs/animation.gif",
+        "https://raw.githubusercontent.com/csprasad/showui/main/gifs/sfSymbol.gif"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@csprasad"
     }
   ]
 }
