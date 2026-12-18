@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1815-green.svg) ![](https://img.shields.io/badge/Updated-December%2017,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1819-green.svg) ![](https://img.shields.io/badge/Updated-December%2018,%202026-lightgrey.svg)
 
 Jump to
 
@@ -815,6 +815,9 @@ Jump to
   -  <a href='https://pisth.github.io/apt/screenshots.png'>`Screenshot 1`</a> 
   -  `2020` `swift` `javascript` `html` 
   -  ☆`438` 
+- [Rybbit Mobile](https://github.com/nks-hub/rybbit-app): Unofficial client for Rybbit web analytics: dashboards, sessions, goals, funnels and Core Web Vitals of a self-hosted or cloud instance; sends anonymous usage statistics unless turned off in Settings
+  -  <a href='https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/dashboard_en.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/analytics_en.png'>`Screenshot 2`</a> 
+  - `flutter` `dart` 
 - [StackConnect](https://github.com/r1b2ns/stack-connect): Manage App Store Connect, Firebase, GitHub, GitLab and Azure DevOps from iPhone and iPad: versions and App Review submissions, TestFlight, customer reviews, Remote Config, pull request reviews, CI/CD pipelines and 2FA codes, with keys kept in the Keychain and no server in between
   - <a href=https://r1b2ns.github.io/stack-connect/>`https://r1b2ns.github.io/stack-connect/`</a>
   - [` App Store`](https://apps.apple.com/app/id6761390987) <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_6.png'>`Screenshot 3`</a> 
@@ -1039,6 +1042,9 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/scribe-language-keyboards/id1596613886) <a href='https://raw.githubusercontent.com/scribe-org/Scribe-iOS/main/.github/resources/images/scribeAppStoreImages.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `iphone` `ipad` `reference` 
   -  ☆`173` 
+- [ShowUI](https://github.com/csprasad/ShowUI): Learn SwiftUI through interactive lessons and hands-on demonstrations.
+  -  <a href='https://raw.githubusercontent.com/csprasad/showui/main/gifs/home.gif'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/csprasad/showui/main/gifs/animation.gif'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/csprasad/showui/main/gifs/sfSymbol.gif'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `learning` 
 - [Space!](https://github.com/jtbandes/SpacePOD): iOS 14 widget displaying NASA's Astronomy Picture of the Day
   - [` App Store`](https://apps.apple.com/app/id1536864924) <a href='https://user-images.githubusercontent.com/14237/96915139-c171b980-145a-11eb-8ff5-191c6cba9f66.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/14237/96915188-cdf61200-145a-11eb-99b8-d5ee109c2b5c.png'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/14237/96915181-ccc4e500-145a-11eb-8627-781621ffc87a.png'>`Screenshot 3`</a>  <a href='https://user-images.githubusercontent.com/14237/96915186-cd5d7b80-145a-11eb-9be7-a233ce575081.png'>`Screenshot 4`</a> 
   -  `2026` 
@@ -1258,6 +1264,10 @@ Widget (iOS 14) — [back to top](#readme)
   -  ☆`404` 
 - [Fruta](https://developer.apple.com/documentation/appclip/fruta-building-a-feature-rich-app-with-swiftui): Create a shared codebase to build a multiplatform app that offers widgets and an App Clip - WWDC 2020 and WWDC 2021 sample code by Apple
   - `swift` `ios14` `ios15` `widgetkit` `macos` `app-clip` 
+- [RunView](https://github.com/MIINGIJANG/RunView): StandBy widget that shows today's running record from HealthKit next to tomorrow morning's weather
+  - <a href=https://miingijang.github.io/RunView/>`https://miingijang.github.io/RunView/`</a>
+  -  <a href='https://raw.githubusercontent.com/MIINGIJANG/RunView/main/docs/assets/demo-iphone.webp'>`Screenshot 1`</a> 
+  - `swift` `swiftui` `widgetkit` `healthkit` 
 - [Space!](https://github.com/jtbandes/SpacePOD): iOS 14 widget displaying NASA's Astronomy Picture of the Day
   - [` App Store`](https://apps.apple.com/app/id1536864924) <a href='https://user-images.githubusercontent.com/14237/96915139-c171b980-145a-11eb-8ff5-191c6cba9f66.png'>`Screenshot 1`</a>  <a href='https://user-images.githubusercontent.com/14237/96915188-cdf61200-145a-11eb-99b8-d5ee109c2b5c.png'>`Screenshot 2`</a>  <a href='https://user-images.githubusercontent.com/14237/96915181-ccc4e500-145a-11eb-8627-781621ffc87a.png'>`Screenshot 3`</a>  <a href='https://user-images.githubusercontent.com/14237/96915186-cd5d7b80-145a-11eb-9be7-a233ce575081.png'>`Screenshot 4`</a> 
   -  `2026` 
@@ -1806,7 +1816,7 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   -  ☆`7` 
 - [KFinder](https://github.com/robertwtucker/kfinderapp-ios): Promotes consistent Vitamin K intake and regular blood testing for warfarin users
   - <a href=https://kfinderapp.com>`https://kfinderapp.com`</a>
-  - [` App Store`](https://apps.apple.com/app/kfinder/id6738031531) <a href='https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/assets/kfinder-home.png'>`Screenshot 1`</a> 
+  - [` App Store`](https://apps.apple.com/app/kfinder/id6738031531) <a href='https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/docs/assets/screenshots/home.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`4` 
 - [Migraine Log](https://gitlab.com/mglog/org.zerodogg.migraineLog): A headache diary that respects your privacy
@@ -3514,6 +3524,10 @@ https://joinmastodon.org — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/notesnook-keep-notes-private/id1544027013) <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg?raw=true'>`Screenshot 1`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg?raw=true'>`Screenshot 2`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg?raw=true'>`Screenshot 3`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg?raw=true'>`Screenshot 4`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg?raw=true'>`Screenshot 5`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg?raw=true'>`Screenshot 6`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/7.jpg?raw=true'>`Screenshot 7`</a> 
   -  `2026` `react-native` 
   -  ☆`14982` 
+- [OwnNotes](https://github.com/nks-hub/ownnotes): Client for Nextcloud Notes that keeps notes available offline and stores each note as a Markdown file and each category as a folder on the server
+  - <a href=https://ownnotes.nks-hub.cz/en/>`https://ownnotes.nks-hub.cz/en/`</a>
+  -  <a href='https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-notes.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-editor.png'>`Screenshot 2`</a> 
+  - `flutter` `dart` `nextcloud` `markdown` 
 - [Pet Note](https://github.com/XunMengWinter/PetNote-oss): Record the life of pets
   - [` App Store`](https://apps.apple.com/app/id6657973126) <a href='https://mymx2-oss.oss-cn-shanghai.aliyuncs.com/doc/img-aichongshe-oss-demo.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` 
@@ -4046,6 +4060,10 @@ https://flutter.dev — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/origin-lens/id6756628121) <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analyze-image-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analysis-results-exif.png'>`Screenshot 2`</a> 
   -  `2026` `flutter` `dart` `rust` `ipad` 
   -  ☆`5` 
+- [OwnNotes](https://github.com/nks-hub/ownnotes): Client for Nextcloud Notes that keeps notes available offline and stores each note as a Markdown file and each category as a folder on the server
+  - <a href=https://ownnotes.nks-hub.cz/en/>`https://ownnotes.nks-hub.cz/en/`</a>
+  -  <a href='https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-notes.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-editor.png'>`Screenshot 2`</a> 
+  - `flutter` `dart` `nextcloud` `markdown` 
 - [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk): Chat and video-calling client for Nextcloud Talk with several accounts and offline history
   - [` App Store`](https://apps.apple.com/app/owntalk/id6805831712) <a href='https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-conversations.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-chat.png'>`Screenshot 2`</a> 
   - `flutter` `dart` `nextcloud` 
@@ -4069,6 +4087,9 @@ https://flutter.dev — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/rainvu/id6754812264) <a href='https://github.com/davidbits/RainVu/blob/main/docs/home_screen.png?raw=true'>`Screenshot 1`</a>  <a href='https://github.com/davidbits/RainVu/blob/main/docs/insights_screen.png?raw=true'>`Screenshot 2`</a> 
   -  `2026` `flutter` `dart` 
   -  ☆`7` 
+- [Rybbit Mobile](https://github.com/nks-hub/rybbit-app): Unofficial client for Rybbit web analytics: dashboards, sessions, goals, funnels and Core Web Vitals of a self-hosted or cloud instance; sends anonymous usage statistics unless turned off in Settings
+  -  <a href='https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/dashboard_en.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/analytics_en.png'>`Screenshot 2`</a> 
+  - `flutter` `dart` 
 - [Slide Puzzle](https://github.com/kevmoo/slide_puzzle)
   -  `2026` `flutter` `dart` 
   -  ☆`178` 
