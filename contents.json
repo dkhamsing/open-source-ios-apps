@@ -37159,7 +37159,7 @@
         "swift",
         "swiftui",
         "ai",
-        "claude-code"
+        "claude-code", "archive"
       ],
       "description": "Client for Claude Code and pi running in a Mac's tmux session, showing each tmux window as a chat with approval and question cards or as the real terminal, connected directly to a bridge on the Mac with no relay server",
       "source": "https://github.com/munggo/antenna",
