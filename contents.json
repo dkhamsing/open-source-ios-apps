@@ -38121,6 +38121,26 @@
       ],
       "date_added": "Dec 18 2026",
       "suggested_by": "@jhancock1975"
+    },
+    {
+      "title": "Earnline",
+      "category-ids": [
+        "finance"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "swiftdata"
+      ],
+      "description": "Local-first income ledger for independent work, with amounts, clients, projects and payment status, and optional sync between your own devices",
+      "source": "https://github.com/Piwqust/earnline",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Piwqust/earnline/main/docs/screenshots/readme/ios-ledger.png",
+        "https://raw.githubusercontent.com/Piwqust/earnline/main/docs/screenshots/readme/ios-composer.png"
+      ],
+      "date_added": "Dec 19 2026",
+      "suggested_by": "@Piwqust"
     }
   ]
 }
