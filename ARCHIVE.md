@@ -39,6 +39,7 @@ This is an archive of the [main list](https://github.com/dkhamsing/open-source-i
 - [American Chronicle](https://github.com/opensourceios/AmericanChronicle)
 - [Amplosion](https://github.com/christianselig/Amplosion)
 - [Animoji Studio](https://github.com/insidegui/AnimojiStudio)
+- [Antenna](https://github.com/munggo/antenna)
 - [Antidote](https://github.com/Antidote-for-Tox/Antidote)
 - [AntiMap](https://github.com/trentbrooks/AntiMap)
 - [Anypic](https://github.com/opensourceios/Anypic)

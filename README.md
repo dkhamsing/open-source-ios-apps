@@ -282,7 +282,7 @@ Jump to
   -  `2026` `watchos` 
   -  ☆`34` 
 - [OpenHikes](https://github.com/ZsomborRajki/OpenHikes): Private, local-first hiking app with free offline maps of any country, GPS recording matched to OpenStreetMap trails, trail drawing, GPX import/export and iCloud sync
-  - [` App Store`](https://apps.apple.com/app/openhikes/id6787467479) <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-choose-your-map.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/04-following-the-trail.webp'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp'>`Screenshot 4`</a> 
+  - [` App Store`](https://apps.apple.com/app/openhikes/id6787467479)
   - `swift` `swiftui` `swiftdata` `mapkit` `cloudkit` `weatherkit` `widgetkit` `activitykit` `watchos` `openstreetmap api` `gpx` 
 - [Paint Anytime](https://github.com/denis-kolchev/Paint-Anytime): Draw, sketch and create tiny pieces of art directly on Apple Watch
   - [` App Store`](https://apps.apple.com/app/paint-anytime/id6816100087) <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-6CDF876B-5B5B-406D-AE09-4C4DF3FBD48A.PNG'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-4E3E4793-5295-448D-84D5-496EA4E122A2.PNG'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-4D2D5F4B-0080-4027-90C2-0D0496BF7369.PNG'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/denis-kolchev/Paint-Anytime/main/images/app%20previews/release%201.1/incoming-3130074F-56B5-43F4-B57A-162A5D5F04E0.PNG'>`Screenshot 4`</a> 
@@ -386,8 +386,8 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/hexacalc/id1529225315) <a href='https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveHex.png?raw=true'>`Screenshot 1`</a>  <a href='https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveBin.png?raw=true'>`Screenshot 2`</a>  <a href='https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/GreenPositiveDec.png?raw=true'>`Screenshot 3`</a>  <a href='https://github.com/AnthonyH93/HexaCalc/raw/master/DeviceScreenshots/1.6.0/DefaultSettings.png?raw=true'>`Screenshot 4`</a> 
   -  `2026` `swift` `core-data` 
   -  ☆`59` 
-- [Mr.Tip](https://github.com/csprasad/Mr-Tip): Designed to easily calculate tips and split bills with a simple, intuitive interface
-  -  <a href='https://github.com/csprasad/Mr-Tip/raw/main/Mr.%20Tip/screenshots/light.png'>`Screenshot 1`</a>  <a href='https://github.com/csprasad/Mr-Tip/raw/main/Mr.%20Tip/screenshots/dark.png'>`Screenshot 2`</a> 
+- [Mr.Tip](https://github.com/csprasad/Mr-Tip): A simple, elegant way to calculate tips and split bills.
+  -  <a href='https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/tip.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/split.png'>`Screenshot 2`</a> 
   -  `2025` `swift` 
   -  ☆`4` 
 - [NeuCalc](https://github.com/YusuFKaan48/NeuCalc): Embraces the neumorphism design language to deliver a modern, soft and intuitive user experience
@@ -676,9 +676,6 @@ Jump to
 [back to top](#readme) 
  
 
-- [Antenna](https://github.com/munggo/antenna): Client for Claude Code and pi running in a Mac's tmux session, showing each tmux window as a chat with approval and question cards or as the real terminal, connected directly to a bridge on the Mac with no relay server
-  -  <a href='https://raw.githubusercontent.com/munggo/antenna/main/docs/images/app-chat-en.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/munggo/antenna/main/docs/images/app-terminal-en.png'>`Screenshot 2`</a> 
-  - `swift` `swiftui` `ai` `claude-code` 
 - [Bark](https://github.com/Finb/Bark): Send custom push notifications by calling an HTTP API
   - <a href=https://bark.day.app/>`https://bark.day.app/`</a>
   - [` App Store`](https://apps.apple.com/app/bark-custom-notifications/id1403753865) <a href='https://github.com/user-attachments/assets/0425d8ed-0c2a-49ea-92f8-b5062c91e411'>`Screenshot 1`</a> 
@@ -2100,7 +2097,7 @@ https://www.apple.com/researchkit/ — [back to top](#readme)
   -  `2026` `objc` 
   -  ☆`20` 
 - [OpenHikes](https://github.com/ZsomborRajki/OpenHikes): Private, local-first hiking app with free offline maps of any country, GPS recording matched to OpenStreetMap trails, trail drawing, GPX import/export and iCloud sync
-  - [` App Store`](https://apps.apple.com/app/openhikes/id6787467479) <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-choose-your-map.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/04-following-the-trail.webp'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp'>`Screenshot 4`</a> 
+  - [` App Store`](https://apps.apple.com/app/openhikes/id6787467479)
   - `swift` `swiftui` `swiftdata` `mapkit` `cloudkit` `weatherkit` `widgetkit` `activitykit` `watchos` `openstreetmap api` `gpx` 
 - [Organic Maps](https://github.com/organicmaps/organicmaps): Privacy-focused, ads-free, donation-based offline maps & GPS app with navigation for hiking, cycling, biking, and driving
   - <a href=https://organicmaps.app/>`https://organicmaps.app/`</a>
@@ -2519,7 +2516,7 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   -  `2023` `swift` `swiftui` `realm` `camera` 
   -  ☆`1071` 
 - [Hand-Me-Down Cameras](https://github.com/mikecerisano/hand-me-down): Shoot with a 3D point-and-shoot, disposable or instant camera and sort the prints in a drawer. On iPhone Duo, open the phone to see your prints. Public TestFlight beta.
-  - <a href=https://mikecerisano.github.io/hand-me-down/>`https://mikecerisano.github.io/hand-me-down/`</a>
+  - <a href=https://handmedown.camera/>`https://handmedown.camera/`</a>
   -  <a href='https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/pink-compact.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/drawer.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/instant.jpg'>`Screenshot 3`</a> 
   - `swift` `swiftui` `ipad` 
 - [iOS-Depth-Sampler](https://github.com/shu223/iOS-Depth-Sampler): Code examples for Depth APIs
@@ -4750,7 +4747,7 @@ https://github.com/ReactiveX/RxSwift — [back to top](#readme)
   -  `2024` `swift` `swiftui` `openai` 
   -  ☆`327` 
 - [OpenHikes](https://github.com/ZsomborRajki/OpenHikes): Private, local-first hiking app with free offline maps of any country, GPS recording matched to OpenStreetMap trails, trail drawing, GPX import/export and iCloud sync
-  - [` App Store`](https://apps.apple.com/app/openhikes/id6787467479) <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-choose-your-map.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/04-following-the-trail.webp'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp'>`Screenshot 4`</a> 
+  - [` App Store`](https://apps.apple.com/app/openhikes/id6787467479)
   - `swift` `swiftui` `swiftdata` `mapkit` `cloudkit` `weatherkit` `widgetkit` `activitykit` `watchos` `openstreetmap api` `gpx` 
 - [Oralo](https://github.com/CH563/oralo): AI teleprompter that follows your voice on-device, waits when you pause, and helps you find your place after going off script
   - [` App Store`](https://apps.apple.com/us/app/oralo-ai-teleprompter/id6835449605) <a href='https://raw.githubusercontent.com/CH563/oralo/main/docs/assets/screenshots-en.webp'>`Screenshot 1`</a> 
