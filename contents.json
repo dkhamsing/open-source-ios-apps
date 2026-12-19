@@ -38101,6 +38101,32 @@
       ],
       "date_added": "Dec 19 2026",
       "suggested_by": "@pungme"
+    },
+    {
+      "title": "Pockterm",
+      "category-ids": [
+        "terminal"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ssh",
+        "sftp",
+        "mosh",
+        "ipad"
+      ],
+      "description": "SSH and mosh client with tmux reconnect, SFTP, port forwarding, Secure Enclave keys, and a full-screen terminal on video glasses or an external display; no account, no tracking",
+      "source": "https://github.com/jhancock1975/pockterm",
+      "itunes": "https://apps.apple.com/app/id6789968094",
+      "homepage": "https://pockterm.com",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/f3/53/4bf35335-7ec6-8a29-aae5-a62953e49e9c/shot-glasses-en-US.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/77/81/d27781d7-d22b-c85d-79a7-16112ae2b9c9/shot-en-1-live-theme-switch.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/d6/6f/d4d66f0f-1171-f4d4-e894-3f7ad0efb3c7/shot-en-2-terminal-theme.png/320x480bb.jpg"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@jhancock1975"
     }
   ]
 }
