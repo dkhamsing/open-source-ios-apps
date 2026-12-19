@@ -33382,7 +33382,7 @@
       "category-ids": [
         "calculator"
       ],
-      "description": "Designed to easily calculate tips and split bills with a simple, intuitive interface",
+      "description": "A simple, elegant way to calculate tips and split bills.",
       "source": "https://github.com/csprasad/Mr-Tip",
       "license": "mit",
       "lang": "eng",
@@ -33390,8 +33390,8 @@
         "swift"
       ],
       "screenshots": [
-        "https://github.com/csprasad/Mr-Tip/raw/main/Mr.%20Tip/screenshots/light.png",
-        "https://github.com/csprasad/Mr-Tip/raw/main/Mr.%20Tip/screenshots/dark.png"
+        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/tip.png",
+        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/split.png"
       ],
       "date_added": "Apr 14 2025",
       "suggested_by": "@csprasad",
