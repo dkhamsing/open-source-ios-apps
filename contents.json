@@ -38164,6 +38164,28 @@
       ],
       "date_added": "Dec 20 2026",
       "suggested_by": "@gemglobalventures"
+    },
+    {
+      "title": "Lumen",
+      "category-ids": [
+        "home",
+        "macos"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "macos"
+      ],
+      "description": "Controls Matter lights directly over Thread or Wi-Fi, without the Home app or a vendor cloud",
+      "source": "https://github.com/ozeranskii/Lumen",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/ozeranskii/Lumen/main/docs/images/hero.png",
+        "https://raw.githubusercontent.com/ozeranskii/Lumen/main/docs/images/light.png",
+        "https://raw.githubusercontent.com/ozeranskii/Lumen/main/docs/images/lamp.png"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@ozeranskii"
     }
   ]
 }
