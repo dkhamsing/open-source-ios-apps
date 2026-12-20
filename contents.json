@@ -38162,6 +38162,31 @@
       ],
       "date_added": "Dec 20 2026",
       "suggested_by": "@gemglobalventures"
+    },
+    {
+      "title": "SoloMD",
+      "category-ids": [
+        "notes",
+        "productivity"
+      ],
+      "tags": [
+        "rust",
+        "tauri",
+        "markdown",
+        "iphone",
+        "ipad"
+      ],
+      "description": "Local-first Markdown editor and personal knowledge workspace with live preview, lossless whole-note mindmap view, Excalidraw/tldraw whiteboards, free E2EE multi-device sync, and Pandoc-free export",
+      "source": "https://github.com/zhitongblog/solomd",
+      "itunes": "https://apps.apple.com/app/id6762498874",
+      "homepage": "https://solomd.app",
+      "license": "mit",
+      "screenshots": [
+        "https://solomd.app/v5/en/phone-editor.webp",
+        "https://solomd.app/v5/en/ipad-portrait.webp"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@zhitongblog"
     }
   ]
 }
