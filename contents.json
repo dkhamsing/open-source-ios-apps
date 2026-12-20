@@ -38162,6 +38162,45 @@
       ],
       "date_added": "Dec 20 2026",
       "suggested_by": "@gemglobalventures"
+    ,
+    {
+      "title": "Outlayr",
+      "category-ids": [
+        "finance"
+      ],
+      "description": "Local-first expense tracker, budget app, and subscription tracker with natural-language, voice, and receipt logging across 165 currencies",
+      "source": "https://github.com/tryoutlayr/outlayr",
+      "itunes": "https://apps.apple.com/app/id6801652978",
+      "homepage": "https://tryoutlayr.com",
+      "tags": [
+        "react-native",
+        "expo",
+        "typescript"
+      ],
+      "license": "gpl-3.0",
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@danestves"
     }
   ]
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
