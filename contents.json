@@ -38141,6 +38141,29 @@
       ],
       "date_added": "Dec 19 2026",
       "suggested_by": "@Piwqust"
+    },
+    {
+      "title": "Gleeman",
+      "category-ids": [
+        "audio"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "iphone"
+      ],
+      "description": "Audiobook player for DRM-free files that keeps the sentence you just heard as a highlight, with read along and CarPlay",
+      "source": "https://github.com/gvdb-dev/gleeman",
+      "itunes": "https://apps.apple.com/app/gleeman/id6845535564",
+      "homepage": "https://gleemanapp.com",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://gleemanapp.com/img/1-player.jpg",
+        "https://gleemanapp.com/img/2-marks.jpg",
+        "https://gleemanapp.com/img/3-reading.jpg"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@gemglobalventures"
     }
   ]
 }
