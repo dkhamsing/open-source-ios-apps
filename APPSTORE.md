@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **390** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **391** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -1327,6 +1327,10 @@ Image, video, audio, reading — [back to top](#readme)
   - <a href=https://wiltodelta.com/projects/foldertone/>`https://wiltodelta.com/projects/foldertone/`</a>
   - [` App Store`](https://apps.apple.com/app/id6835675011) <a href='https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/library.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/player.png'>`Screenshot 2`</a> 
   - `swift` `swiftui` `music` 
+- [Gleeman](https://github.com/gvdb-dev/gleeman): Audiobook player for DRM-free files that keeps the sentence you just heard as a highlight, with read along and CarPlay
+  - <a href=https://gleemanapp.com>`https://gleemanapp.com`</a>
+  - [` App Store`](https://apps.apple.com/app/gleeman/id6845535564) <a href='https://gleemanapp.com/img/1-player.jpg'>`Screenshot 1`</a>  <a href='https://gleemanapp.com/img/2-marks.jpg'>`Screenshot 2`</a>  <a href='https://gleemanapp.com/img/3-reading.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `iphone` 
 - [LysnBox](https://github.com/joseph6377/J7seven): Listen to EPUBs, PDFs, web articles and text with on-device AI voices in 31 languages, fully offline
   - <a href=https://books.josepht.in>`https://books.josepht.in`</a>
   - [` App Store`](https://apps.apple.com/app/lysnbox/id6772035198) <a href='https://raw.githubusercontent.com/joseph6377/J7seven/master/AppStoreScreenshots/6.7_1_Library.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/joseph6377/J7seven/master/AppStoreScreenshots/6.7_3_Voices.png'>`Screenshot 2`</a> 

@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1821-green.svg) ![](https://img.shields.io/badge/Updated-December%2019,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1823-green.svg) ![](https://img.shields.io/badge/Updated-December%2020,%202026-lightgrey.svg)
 
 Jump to
 
@@ -1369,6 +1369,9 @@ File Management — [back to top](#readme)
   -  <a href='https://github.com/ThasianX/DivRise/blob/develop/AppPhotos/portfolio.png?raw=true'>`Screenshot 1`</a>  <a href='https://github.com/ThasianX/DivRise/blob/develop/AppPhotos/details.png?raw=true'>`Screenshot 2`</a>  <a href='https://github.com/ThasianX/DivRise/blob/develop/AppPhotos/income.png?raw=true'>`Screenshot 3`</a> 
   -  `2020` `swiftui` `dividend` `income tracker` 
   -  ☆`102` 
+- [Earnline](https://github.com/Piwqust/earnline): Local-first income ledger for independent work, with amounts, clients, projects and payment status, and optional sync between your own devices
+  -  <a href='https://raw.githubusercontent.com/Piwqust/earnline/main/docs/screenshots/readme/ios-ledger.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Piwqust/earnline/main/docs/screenshots/readme/ios-composer.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `swiftdata` 
 - [Expense Tracker](https://github.com/abdorizak/Expense-Tracker-App): Track daily expense from your income
   -  <a href='https://raw.githubusercontent.com/abdorizak/Expense-Tracker-App/main/Screenshots.png'>`Screenshot 1`</a> 
   -  `2024` `swift` 
@@ -2266,6 +2269,10 @@ Image, video, audio, reading — [back to top](#readme)
   - <a href=https://wiltodelta.com/projects/foldertone/>`https://wiltodelta.com/projects/foldertone/`</a>
   - [` App Store`](https://apps.apple.com/app/id6835675011) <a href='https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/library.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/player.png'>`Screenshot 2`</a> 
   - `swift` `swiftui` `music` 
+- [Gleeman](https://github.com/gvdb-dev/gleeman): Audiobook player for DRM-free files that keeps the sentence you just heard as a highlight, with read along and CarPlay
+  - <a href=https://gleemanapp.com>`https://gleemanapp.com`</a>
+  - [` App Store`](https://apps.apple.com/app/gleeman/id6845535564) <a href='https://gleemanapp.com/img/1-player.jpg'>`Screenshot 1`</a>  <a href='https://gleemanapp.com/img/2-marks.jpg'>`Screenshot 2`</a>  <a href='https://gleemanapp.com/img/3-reading.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `iphone` 
 - [Listenjar](https://github.com/listenjar/app): Podcast app that plays YouTube videos too: watch, or turn the picture off and just listen, with chapters, transcripts and a sleep timer
   - <a href=https://testflight.apple.com/join/HHHDHV2a>`https://testflight.apple.com/join/HHHDHV2a`</a>
   -  <a href='https://github.com/user-attachments/assets/85834d54-3fa1-4c66-9fbb-253002c73b28'>`Screenshot 1`</a>  <a href='https://github.com/user-attachments/assets/d7427fa1-7ac7-46b3-939f-f2a3f9a742b9'>`Screenshot 2`</a> 
@@ -3528,10 +3535,10 @@ https://joinmastodon.org — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/notesnook-keep-notes-private/id1544027013) <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg?raw=true'>`Screenshot 1`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg?raw=true'>`Screenshot 2`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg?raw=true'>`Screenshot 3`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg?raw=true'>`Screenshot 4`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg?raw=true'>`Screenshot 5`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg?raw=true'>`Screenshot 6`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/7.jpg?raw=true'>`Screenshot 7`</a> 
   -  `2026` `react-native` 
   -  ☆`14982` 
-- [OwnNotes](https://github.com/nks-hub/ownnotes): Client for Nextcloud Notes that keeps notes available offline and stores each note as a Markdown file and each category as a folder on the server
+- [OwnNotes](https://github.com/nks-hub/ownnotes): Nextcloud notes client with offline support, storing notes as Markdown files and categories as folders on your server.
   - <a href=https://ownnotes.nks-hub.cz/en/>`https://ownnotes.nks-hub.cz/en/`</a>
   -  <a href='https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-notes.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-editor.png'>`Screenshot 2`</a> 
-  - `flutter` `dart` `nextcloud` `markdown` 
+  - `flutter` `nextcloud` `markdown` 
 - [Pet Note](https://github.com/XunMengWinter/PetNote-oss): Record the life of pets
   - [` App Store`](https://apps.apple.com/app/id6657973126) <a href='https://mymx2-oss.oss-cn-shanghai.aliyuncs.com/doc/img-aichongshe-oss-demo.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` 
@@ -4064,10 +4071,6 @@ https://flutter.dev — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/origin-lens/id6756628121) <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analyze-image-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/aloth/origin-lens/main/screenshots/origin-lens-analysis-results-exif.png'>`Screenshot 2`</a> 
   -  `2026` `flutter` `dart` `rust` `ipad` 
   -  ☆`5` 
-- [OwnNotes](https://github.com/nks-hub/ownnotes): Client for Nextcloud Notes that keeps notes available offline and stores each note as a Markdown file and each category as a folder on the server
-  - <a href=https://ownnotes.nks-hub.cz/en/>`https://ownnotes.nks-hub.cz/en/`</a>
-  -  <a href='https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-notes.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-editor.png'>`Screenshot 2`</a> 
-  - `flutter` `dart` `nextcloud` `markdown` 
 - [OwnTalk](https://github.com/nks-hub/nks-nextcloud-talk): Chat and video-calling client for Nextcloud Talk with several accounts and offline history
   - [` App Store`](https://apps.apple.com/app/owntalk/id6805831712) <a href='https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-conversations.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-chat.png'>`Screenshot 2`</a> 
   - `flutter` `dart` `nextcloud` 
