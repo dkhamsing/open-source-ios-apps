@@ -38271,6 +38271,26 @@
       ],
       "date_added": "Dec 9 2026",
       "suggested_by": "@sithewok13-dev"
+    },
+    {
+      "title": "LobeFind",
+      "category-ids": [
+        "location"
+      ],
+      "tags": [
+        "swift",
+        "bluetooth",
+        "coremotion"
+      ],
+      "description": "Experimental finder that estimates the direction of a Bluetooth LE accessory from signal strength and phone motion",
+      "source": "https://github.com/Steve8323/LobeFind",
+      "homepage": "https://steve8323.github.io/LobeFind/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Steve8323/LobeFind/main/docs/demo.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@Steve8323"
     }
   ]
 }
