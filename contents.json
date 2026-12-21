@@ -379,7 +379,6 @@
     {
       "title": "MacRemote",
       "category-ids": [
-        "media",
         "productivity"
       ],
       "tags": [
@@ -387,7 +386,7 @@
         "swiftui",
         "macos"
       ],
-      "description": "Control your Mac from your phone: trackpad with MacBook gestures, keyboard, media, volume and lock over the local network",
+      "description": "Control your Mac remotely with a touchpad, keyboard, media controls, volume and system shortcuts over your local network",
       "source": "https://github.com/Eeman1113/MacRemote",
       "homepage": "https://eeman1113.github.io/MacRemote/",
       "license": "mit",
