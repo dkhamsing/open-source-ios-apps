@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1825-green.svg) ![](https://img.shields.io/badge/Updated-December%2021,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1828-green.svg) ![](https://img.shields.io/badge/Updated-December%2021,%202026-lightgrey.svg)
 
 Jump to
 
@@ -1525,6 +1525,10 @@ File Management — [back to top](#readme)
   -  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple18/v4/0f/ba/ac/0fbaac33-c886-8e11-e597-2c2356bd7b19/mzl.mgimezjp.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple20/v4/9c/9e/51/9c9e5174-c951-4160-d3ae-fd3bdc96483f/mzl.svdtshvp.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple30/v4/7c/0f/68/7c0f68fd-3a99-78d7-ee00-bc3d2adbe725/mzl.pryailjm.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple30/v4/64/29/be/6429be2e-f4d4-45de-ff6f-cf68008cecbc/mzl.nsqxiigs.png/460x0w.jpg'>`Screenshot 4`</a> 
   -  `2020` `objc` 
   -  ☆`8` 
+- [Dark Forces for iOS](https://github.com/sithewok13-dev/TheForceEngine): Unofficial iPhone and iPad port of The Force Engine, playing Star Wars: Dark Forces (the Remaster with its HD graphics, or the original), with touch controls. Needs your own copy of the game
+  - <a href=https://sithewok13-dev.github.io/dark-forces/>`https://sithewok13-dev.github.io/dark-forces/`</a>
+  -  <a href='https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/dark-trooper.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/talay-stormtroopers.jpg'>`Screenshot 2`</a> 
+  - `c` `cpp` `objc` 
 - [Domination](https://sourceforge.net/projects/domination/): Clone of the classic board game Risk using MOE https://multi-os-engine.org
   - <a href=https://domination.sourceforge.io/>`https://domination.sourceforge.io/`</a>
   - [` App Store`](https://apps.apple.com/app/id1602913079) <a href='https://domination.sourceforge.io/screenshots/ss_tegmap.png'>`Screenshot 1`</a> 
@@ -1585,6 +1589,10 @@ File Management — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/whos-the-impostor/id784258202) <a href='https://github.com/user-attachments/assets/98a0f456-ca55-4667-9cb4-86f88feaf81a'>`Screenshot 1`</a> 
   -  `2026` `swift` 
   -  ☆`2` 
+- [Keen for iOS](https://github.com/sithewok13-dev/Commander-Genius): Unofficial iPhone and iPad port of Commander Genius, playing Commander Keen 1 to 6 and Keen Dreams, with touch controls. Needs the games' own files
+  - <a href=https://sithewok13-dev.github.io/keen/>`https://sithewok13-dev.github.io/keen/`</a>
+  -  <a href='https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen4-shadowlands.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen6-action.png'>`Screenshot 2`</a> 
+  - `cpp` `objc` 
 - [littlego](https://github.com/herzbube/littlego): Game of Go
   - [` App Store`](https://apps.apple.com/app/little-go/id490753989) <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple71/v4/af/a9/34/afa934c6-45c5-c194-d179-f34520fe8b1c/mzl.jfnjvioh.png/460x0w.jpg'>`Screenshot 1`</a> 
   -  `2026` `iphone` `ipad` 
@@ -2954,6 +2962,10 @@ https://newsapi.org/ — [back to top](#readme)
 - [Local AI](https://github.com/yu-ken0207/local-chat): Chat with the AI models on your own computer through Ollama or LM Studio; the AI adds calendar events and reminders after you confirm, and several AIs can discuss in one chat
   -  <a href='https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/chat-en.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/models-en.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/yu-ken0207/local-chat/main/docs/screenshots/agents-en.jpg'>`Screenshot 3`</a> 
   - `react-native` `expo` `typescript` `ai` `llm` 
+- [MacRemote](https://github.com/Eeman1113/MacRemote): Control your Mac remotely with a touchpad, keyboard, media controls, volume and system shortcuts over your local network
+  - <a href=https://eeman1113.github.io/MacRemote/>`https://eeman1113.github.io/MacRemote/`</a>
+  -  <a href='https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/media.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/trackpad.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/keyboard.jpg'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/controls.jpg'>`Screenshot 4`</a> 
+  - `swift` `swiftui` `macos` 
 - [Minder](https://github.com/Mattbusel/minder): Focus timer with a pair of animated eyes that watch you work (body doubling), with goals, streaks, a Live Activity and widgets
   - [` App Store`](https://apps.apple.com/app/id6813451929) <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/01_iPhone.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/02_iPhone.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/03_iPhone.png'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` 
