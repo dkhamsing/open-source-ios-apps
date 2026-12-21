@@ -38187,6 +38187,26 @@
       ],
       "date_added": "Dec 20 2026",
       "suggested_by": "@zhitongblog"
+    },
+    {
+      "title": "Instagram-replica",
+      "category-ids": [
+        "clone"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Unofficial Instagram clone built with SwiftUI, featuring Stories, Reels, a floating tab bar, and offline local messaging",
+      "source": "https://github.com/MqMrMqR/Instagram-replica",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/MqMrMqR/Instagram-replica/main/Preview/Home.png",
+        "https://raw.githubusercontent.com/MqMrMqR/Instagram-replica/main/Preview/Inbox.png",
+        "https://raw.githubusercontent.com/MqMrMqR/Instagram-replica/main/Preview/Profile.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@MqMrMqR"
     }
   ]
 }
