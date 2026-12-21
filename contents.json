@@ -377,6 +377,29 @@
   ],
   "projects": [
     {
+      "title": "BitMatch",
+      "category-ids": [
+        "file",
+        "photo"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "description": "Camera-card offloading with multi-destination backups and checksum verification. iPhone and iPad early alpha; use noncritical footage and retain originals.",
+      "source": "https://github.com/BitmatchApp/Bitmatch",
+      "homepage": "https://testflight.apple.com/join/eYvCADyn",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/iphone-copy.png",
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/ipad-copy.png",
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/ipad-cart.png"
+      ],
+      "date_added": "Dec 9 2026",
+      "suggested_by": "@mikecerisano"
+    },
+    {
       "title": "BG Trainer",
       "category-ids": [
         "education"
@@ -506,7 +529,7 @@
       ],
       "description": "Watch videos from EX.UA file sharing",
       "license": "lgpl-2.1",
-      "source": "https://github.com/IGRSoft/exTVPlayer",
+      "source": "https://github.com/Agnidia/exTVPlayer",
       "stars": 22,
       "screenshots": [
         "https://raw.githubusercontent.com/IGRSoft/exTVPlayer/master/Screenshots/4.png"
@@ -1244,7 +1267,7 @@
         "clone"
       ],
       "description": "Hangman game on your wrist",
-      "source": "https://github.com/DanToml/Watchman",
+      "source": "https://github.com/endocrimes/Watchman",
       "tags": [
         "swift",
         "watchos2",
@@ -1363,7 +1386,7 @@
       ],
       "description": "Order the right product with one tap on your wrist",
       "license": "mit",
-      "source": "https://github.com/contentful-graveyard/Wunderschnell",
+      "source": "https://github.com/contentful/Wunderschnell",
       "tags": [
         "swift",
         "archive"
@@ -1599,7 +1622,7 @@
         "otp",
         "archive"
       ],
-      "source": "https://github.com/satishbabariya/WhatsUp",
+      "source": "https://github.com/nomuq/WhatsUp",
       "screenshots": [
         "https://raw.githubusercontent.com/satishbabariya/WhatsUp/master/screenshot2.jpg"
       ],
@@ -1970,7 +1993,7 @@
       "tags": [
         "archive"
       ],
-      "source": "https://github.com/ParsePlatform/ParseDeveloperDay",
+      "source": "https://github.com/facebookarchive/ParseDeveloperDay",
       "stars": 84,
       "license": "cc0-1.0",
       "date_added": "Tue, 17 Mar 2015 14:51:44 -0400",
@@ -2481,7 +2504,7 @@
       ],
       "description": "Bitcoin value tracker",
       "license": "mit",
-      "source": "https://github.com/nothingmagical/coins",
+      "source": "https://github.com/soffes/coins",
       "stars": 164,
       "tags": [
         "swift",
@@ -2682,7 +2705,7 @@
         "game"
       ],
       "lang": "zho",
-      "source": "https://github.com/duquewu/FanFanSwift",
+      "source": "https://github.com/geek5nan/FanFanSwift",
       "stars": 208,
       "tags": [
         "swift",
@@ -3227,7 +3250,7 @@
       "category-ids": [
         "spritekit"
       ],
-      "source": "https://github.com/Aaron-A/Orbit7",
+      "source": "https://github.com/Aaron-A-zz/Orbit7",
       "tags": [
         "swift",
         "archive"
@@ -3480,7 +3503,7 @@
         "fitness"
       ],
       "description": "Track your gym workouts",
-      "source": "https://github.com/kylejm/Jim",
+      "source": "https://github.com/ky1ejs/Jim",
       "tags": [
         "swift",
         "parse",
@@ -3954,7 +3977,7 @@
         "archive"
       ],
       "description": "iBeacon to-do reminders",
-      "source": "https://github.com/TomekB/iBeaconTasks",
+      "source": "https://github.com/tombaranowicz/iBeaconTasks",
       "screenshots": [
         "https://s25.postimg.org/4y6bvq67z/20140221051029-screen1.png"
       ],
@@ -6671,7 +6694,7 @@
       "category-ids": [
         "weather"
       ],
-      "source": "https://github.com/Aaron-A/Project-RainMan",
+      "source": "https://github.com/Aaron-A-zz/Project-RainMan",
       "stars": 657,
       "tags": [
         "swift",
@@ -7577,7 +7600,7 @@
         "misc"
       ],
       "description": "See your realtime Google Analytics data",
-      "source": "https://github.com/aciidb0mb3r/Swiflytics",
+      "source": "https://github.com/aciidgh/Swiflytics",
       "tags": [
         "swift",
         "archive"
@@ -7640,7 +7663,7 @@
         "misc"
       ],
       "description": "Check availability of iPhones",
-      "source": "https://github.com/kimar/TheReservist",
+      "source": "https://github.com/DK1DA/TheReservist",
       "tags": [
         "swift",
         "archive"
@@ -8287,7 +8310,7 @@
         "archive"
       ],
       "description": "App with likes, comments, posting images/videos",
-      "source": "https://github.com/TomekB/Parse-Challenge-App",
+      "source": "https://github.com/tombaranowicz/Parse-Challenge-App",
       "itunes": "https://apps.apple.com/app/lets-challenge-me/id944004497",
       "stars": 123,
       "license": "other",
@@ -8372,7 +8395,7 @@
         "https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/4c5c0ef5-6962-403c-9723-77cc35ae5dea"
       ],
       "description": "App by Facebook",
-      "source": "https://github.com/facebook/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/2048",
+      "source": "https://github.com/react/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/2048",
       "license": "other",
       "date_added": "Fri, 5 Feb 2016 07:55:10 -0800",
       "suggested_by": "@dkhamsing"
@@ -8390,7 +8413,7 @@
         "https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/cb6f1747-ed1d-4e9f-8430-a8ce2ccdef7b"
       ],
       "description": "App by Facebook",
-      "source": "https://github.com/facebook/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/Movies",
+      "source": "https://github.com/react/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/Movies",
       "license": "other",
       "date_added": "Fri, 5 Feb 2016 07:55:10 -0800",
       "suggested_by": "@dkhamsing"
@@ -8408,7 +8431,7 @@
         "https://i.giphy.com/3oKIPyok1FHmdX4FuE.gif"
       ],
       "description": "App by Facebook",
-      "source": "https://github.com/facebook/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/TicTacToe",
+      "source": "https://github.com/react/react-native/tree/d2fc08d33b2c89812d1871f8b786d666207ed362/Examples/TicTacToe",
       "license": "other",
       "date_added": "Fri, 5 Feb 2016 07:55:10 -0800",
       "suggested_by": "@dkhamsing"
@@ -8444,7 +8467,7 @@
         "https://raw.githubusercontent.com/bgryszko/react-native-example/master/preview.gif"
       ],
       "description": "Display Instagram photos around your location",
-      "source": "https://github.com/bgryszko/react-native-example",
+      "source": "https://github.com/bartgryszko/react-native-example",
       "stars": 259,
       "license": "other",
       "date_added": "Tue Oct 13 07:33:44 2015 -0700",
@@ -8661,7 +8684,7 @@
         "archive"
       ],
       "license": "mit",
-      "source": "https://github.com/paranoida/IcelandEarthquakes",
+      "source": "https://github.com/rafalbromirski/IcelandEarthquakes",
       "screenshots": [
         "https://raw.githubusercontent.com/paranoida/IcelandEarthquakes/master/preview.png"
       ],
@@ -9216,7 +9239,7 @@
         "https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/c4dae92b-136a-4046-a353-86334a8de79a"
       ],
       "license": "mit",
-      "source": "https://github.com/mutualmobile/Counter",
+      "source": "https://github.com/griddynamics-archive/Counter",
       "stars": 346,
       "date_added": "Mon Feb 8 07:10:05 2016 -0800",
       "suggested_by": "@dkhamsing",
@@ -9416,7 +9439,7 @@
         "misc"
       ],
       "license": "bsd-2-clause",
-      "source": "https://github.com/nothingmagical/cheddar-ios",
+      "source": "https://github.com/soffes/cheddar-ios",
       "itunes": "https://apps.apple.com/app/cheddar-plus/id919567005",
       "tags": [
         "archive"
@@ -9904,7 +9927,7 @@
       ],
       "description": "A WeChat alternative",
       "license": "mit",
-      "source": "https://github.com/lanceylai/TSWeChat",
+      "source": "https://github.com/JeceyLai/TSWeChat",
       "screenshots": [
         "https://github.com/lanceylai/TSWeChat/raw/master/images/preview1.gif"
       ],
@@ -9923,7 +9946,7 @@
         "researchkit"
       ],
       "description": "Easy test for colorblind people",
-      "source": "https://github.com/boostcode/ResearchKit-ColorBlind",
+      "source": "https://github.com/matteocrippa/ResearchKit-ColorBlind",
       "tags": [
         "swift",
         "archive"
@@ -13034,7 +13057,7 @@
     {
       "title": "iOS 10 Day by Day",
       "description": "Code examples for the new functions in iOS 10",
-      "source": "https://github.com/ShinobiControls/iOS10-day-by-day",
+      "source": "https://github.com/ScottLogic/iOS10-day-by-day",
       "category-ids": [
         "sample"
       ],
@@ -13727,7 +13750,7 @@
     {
       "title": "VIPER-SWIFT",
       "description": "Todo list",
-      "source": "https://github.com/mutualmobile/VIPER-SWIFT",
+      "source": "https://github.com/griddynamics-archive/VIPER-SWIFT",
       "category-ids": [
         "viper",
         "tasks"
@@ -15308,7 +15331,7 @@
     },
     {
       "title": "Forecast",
-      "source": "https://github.com/richardxyx/Forecast",
+      "source": "https://github.com/richardneitzke/Forecast",
       "tags": [
         "swift",
         "archive"
@@ -15413,7 +15436,7 @@
     {
       "title": "Helio Workstation",
       "description": "Lightweight music creation playground",
-      "source": "https://github.com/helio-fm/helio-workstation",
+      "source": "https://github.com/helio-fm/helio-sequencer",
       "tags": [
         "ipad",
         "c++",
@@ -16538,7 +16561,7 @@
     },
     {
       "title": "Pokedex",
-      "source": "https://github.com/yoha/Pokedex",
+      "source": "https://github.com/yohannes/Pokedex",
       "tags": [
         "swift",
         "archive"
@@ -18018,7 +18041,7 @@
         "archive"
       ],
       "description": "Quickly and easily uploads text or code to https://pastebin.com",
-      "source": "https://github.com/jonluca/PasteBinApp",
+      "source": "https://github.com/jonluca/paste-bin-app",
       "license": "apache-2.0",
       "stars": 36,
       "screenshots": [
@@ -20816,7 +20839,7 @@
       "tags": [
         "swift",
         "swiftui",
-        "combine"
+        "combine", "archive"
       ],
       "date_added": "Apr 11 2020",
       "suggested_by": "@sloria",
@@ -21147,7 +21170,7 @@
       ],
       "description": "Event management app for organizers using Open Event Platform",
       "license": "mit",
-      "source": "https://github.com/fossasia/open-event-organizer-ios",
+      "source": "https://github.com/fossasia/eventyay-exhibition",
       "stars": 1559,
       "tags": [
         "swift",
@@ -22799,7 +22822,7 @@
         "swift",
         "archive"
       ],
-      "source": "https://github.com/Aaron-A/Tripletz",
+      "source": "https://github.com/Aaron-A-zz/Tripletz",
       "license": "other",
       "date_added": "May 24 2020",
       "suggested_by": "@dkhamsing",
@@ -23288,7 +23311,7 @@
         "swiftui"
       ],
       "description": "To-do list with restful API",
-      "source": "https://github.com/jamfly/SwiftUI-Combine-todo-example",
+      "source": "https://github.com/freddy5566/SwiftUI-Combine-todo-example",
       "license": "other",
       "tags": [
         "swift",
@@ -23917,7 +23940,7 @@
       "category-ids": [
         "apple-watch"
       ],
-      "source": "https://github.com/Chubby-Apps/SafeTimer",
+      "source": "https://github.com/Chubby-Studio/SafeTimer",
       "itunes": "https://apps.apple.com/app/apple-store/id1512032981",
       "license": "other",
       "tags": [
@@ -26336,7 +26359,7 @@
       "tags": [
         "archive"
       ],
-      "source": "https://github.com/nhsx/COVID-19-app-iOS-BETA",
+      "source": "https://github.com/ukhsa-collaboration/COVID-19-app-iOS-BETA",
       "license": "other",
       "date_added": "Jan 9 2021",
       "suggested_by": "@dkhamsing",
@@ -27558,7 +27581,7 @@
       "category-ids": [
         "swiftui"
       ],
-      "source": "https://github.com/OpenSesameManager/OpenSesame",
+      "source": "https://github.com/EthanLipnik/OpenSesame",
       "screenshots": [
         "https://github.com/OpenSesameManager/OpenSesame/blob/main/Images/All.png?raw=true"
       ],
@@ -29255,7 +29278,7 @@
         "cryptocurrency"
       ],
       "homepage": "https://status.im/",
-      "source": "https://github.com/status-im/status-mobile",
+      "source": "https://github.com/status-im/status-legacy",
       "itunes": "https://apps.apple.com/app/status-private-communication/id1178893006",
       "screenshots": [
         "https://status.im/img/teaser-image.png"
@@ -33071,7 +33094,7 @@
         "swiftui"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/assets/kfinder-home.png"
+        "https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/docs/assets/screenshots/home.png"
       ],
       "date_added": "Dec 15 2024",
       "suggested_by": "@robertwtucker",
@@ -33142,7 +33165,7 @@
       "category-ids": [
         "productivity"
       ],
-      "source": "https://github.com/awaseem/foqos",
+      "source": "https://github.com/foqos-community/foqos",
       "itunes": "https://apps.apple.com/app/foqos/id6736793117",
       "tags": [
         "swift"
@@ -33359,7 +33382,7 @@
       "category-ids": [
         "calculator"
       ],
-      "description": "Designed to easily calculate tips and split bills with a simple, intuitive interface",
+      "description": "A simple, elegant way to calculate tips and split bills.",
       "source": "https://github.com/csprasad/Mr-Tip",
       "license": "mit",
       "lang": "eng",
@@ -33367,8 +33390,8 @@
         "swift"
       ],
       "screenshots": [
-        "https://github.com/csprasad/Mr-Tip/raw/main/Mr.%20Tip/screenshots/light.png",
-        "https://github.com/csprasad/Mr-Tip/raw/main/Mr.%20Tip/screenshots/dark.png"
+        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/tip.png",
+        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/split.png"
       ],
       "date_added": "Apr 14 2025",
       "suggested_by": "@csprasad",
@@ -35098,10 +35121,10 @@
       "tags": [
         "swift",
         "swiftui",
-        "cloudkit"
+        "cloudkit", "archive"
       ],
       "description": "Workout player for structured strength, cardio and mobility programmes with set recording, rest timing and target comparisons",
-      "source": "https://github.com/Significant-Hobbies/setline",
+      "source": "https://github.com/sarthakagrawal927/setline",
       "license": "mit",
       "screenshots": [
         "https://raw.githubusercontent.com/Significant-Hobbies/setline/main/ios/artifacts/app-store/iphone-6.9/workout-player.jpg"
@@ -36696,7 +36719,7 @@
       "homepage": "https://termphin.dev",
       "license": "gpl-3.0",
       "screenshots": [
-        "https://raw.githubusercontent.com/Termphin/Termphin/main/docs/images/readme-pixel.webp"
+        "https://raw.githubusercontent.com/Termphin/Termphin/main/docs/images/readme-devices.webp"
       ],
       "date_added": "Nov 17 2026",
       "suggested_by": "@mikolajbadyl",
@@ -37087,9 +37110,10 @@
       "category-ids": [
         "developer"
       ],
-      "description": "Manage App Store Connect and Firebase from iPhone and iPad: versions and metadata, App Review submissions, TestFlight, customer reviews, certificates, team roles, Remote Config and Cloud Messaging, with keys kept in the Keychain and no server in between",
+      "description": "Manage App Store Connect, Firebase, GitHub, GitLab and Azure DevOps from iPhone and iPad: versions and App Review submissions, TestFlight, customer reviews, Remote Config, pull request reviews, CI/CD pipelines and 2FA codes, with keys kept in the Keychain and no server in between",
       "source": "https://github.com/r1b2ns/stack-connect",
       "itunes": "https://apps.apple.com/app/id6761390987",
+      "homepage": "https://r1b2ns.github.io/stack-connect/",
       "license": "mit",
       "tags": [
         "swift",
@@ -37135,7 +37159,7 @@
         "swift",
         "swiftui",
         "ai",
-        "claude-code"
+        "claude-code", "archive"
       ],
       "description": "Client for Claude Code and pi running in a Mac's tmux session, showing each tmux window as a chat with approval and question cards or as the real terminal, connected directly to a bridge on the Mac with no relay server",
       "source": "https://github.com/munggo/antenna",
@@ -37191,12 +37215,6 @@
         "watchos",
         "openstreetmap api",
         "gpx"
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp",
-        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-recording-a-hike.webp",
-        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/08-draw-your-own-trail.webp",
-        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp"
       ],
       "date_added": "Dec 1 2026",
       "suggested_by": "@ZsomborRajki"
@@ -37496,6 +37514,25 @@
       "date_added": "Dec 4 2026",
       "suggested_by": "@1orgar"
     },
+     {
+      "title": "Inferno",
+      "category-ids": [
+        "emulator"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Emulate an iPhone 11 running iOS 14 with guest touch, terminal and file transfer",
+      "source": "https://github.com/MakrSas/Inferno-iOS",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/MakrSas/Inferno-iOS/main/docs/screenshots/home.jpg",
+        "https://raw.githubusercontent.com/MakrSas/Inferno-iOS/main/docs/screenshots/shell.jpg"
+      ],
+      "date_added": "Dec 4 2026",
+      "suggested_by": "@brunnojob"
+    },
     {
       "title": "Cloudroll",
       "category-ids": [
@@ -37535,6 +37572,596 @@
       ],
       "date_added": "Dec 8 2026",
       "suggested_by": "@brunnojob"
+    },
+    {
+      "title": "Upcycle",
+      "category-ids": [
+        "fitness",
+        "apple-watch"
+      ],
+      "description": "Turns a non-smart Bluetooth exercise bike into a smart trainer: live watts, cadence and Apple Watch heart rate, workouts, Apple Health, and an FTMS bridge so Zwift, MyWhoosh or Rouvy can use the bike",
+      "source": "https://github.com/louiskl/upcycle-source",
+      "itunes": "https://apps.apple.com/app/id6839647573",
+      "homepage": "https://getupcycle.de/",
+      "license": "gpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "corebluetooth",
+        "healthkit",
+        "watchconnectivity",
+        "activitykit"
+      ],
+      "screenshots": [
+        "https://getupcycle.de/img/en-ride.jpg",
+        "https://getupcycle.de/img/en-watch.jpg"
+      ],
+      "date_added": "Dec 8 2026",
+      "suggested_by": "@louiskl"
+    },
+    {
+      "title": "PodLocal",
+      "category-ids": [
+        "audio",
+        "media"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "podcast"
+      ],
+      "description": "Local-first AI podcast client with bilingual transcripts, structured notes, cross-episode Q&A, and Obsidian/Notion export",
+      "source": "https://github.com/JinghaoZhao/podlocal",
+      "homepage": "https://zhaojinghao.com/podlocal/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/JinghaoZhao/podlocal/main/assets/ios-library.png"
+      ],
+      "date_added": "Dec 9 2026",
+      "suggested_by": "@JinghaoZhao"
+    }
+,
+    {
+      "title": "ZFeed (知新)",
+      "category-ids": [
+        "rss",
+        "react-native"
+      ],
+      "lang": "zho",
+      "description": "Multi-provider RSS reader: local RSS with no login, plus Feedly and Inoreader; native rich-text rendering, e-ink mode, two-column reading, OPML and PDF/Markdown export",
+      "source": "https://github.com/mcxen/ZFeed",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mcxen/ZFeed/main/docs/screenshot/store/01-recommend.jpg",
+        "https://raw.githubusercontent.com/mcxen/ZFeed/main/docs/screenshot/store/02-subscriptions.jpg"
+      ],
+      "date_added": "Dec 10 2026",
+      "suggested_by": "@mcxen"
+    },
+    {
+      "title": "VoiceToText",
+      "category-ids": [
+        "audio",
+        "productivity"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Records or imports audio and transcribes it on the phone with a local Parakeet model, and starts, stops and listens in on recordings on a paired Mac running VoiceToText",
+      "source": "https://github.com/gug007/voice-to-text/tree/main/Mobile",
+      "itunes": "https://apps.apple.com/app/id6835456541",
+      "homepage": "https://voicetotext.cc/iphone",
+      "license": "mit",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4e/99/66/4e9966c9-5ad0-764f-0df7-01c760069ffc/01-list.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/44/f4/a5/44f4a54c-65f7-ddbf-96a8-f0a082dadbb4/02-transcript.png/320x480bb.jpg"
+      ],
+      "date_added": "Dec 11 2026",
+      "suggested_by": "@gug007"
+    },
+    {
+      "title": "Dart-Realtime",
+      "category-ids": [
+        "sample",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "description": "Realtime voice AI example for Flutter: a live two-way voice conversation you can interrupt, live speech-to-text from the microphone and streaming text-to-speech, over the Wiro AI API (needs a Wiro AI API key)",
+      "source": "https://github.com/wiroai/Dart-Realtime",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/conversation.png",
+        "https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/transcription.png",
+        "https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/speech.png"
+      ],
+      "date_added": "Dec 11 2026",
+      "suggested_by": "@EminBudak"
+    },
+    {
+      "title": "Platterhead",
+      "category-ids": [
+        "audio",
+        "media"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "music",
+        "carplay",
+        "watchos"
+      ],
+      "description": "Privacy-first music player for local files and 12 remote libraries, including Plex, Navidrome/Jellyfin, WebDAV and cloud drives, with CarPlay, Apple Watch and on-device BPM/key analysis",
+      "source": "https://github.com/johnarleyburns/parso-tonearm",
+      "itunes": "https://apps.apple.com/app/platterhead/id6787837058",
+      "homepage": "https://johnarleyburns.github.io/parso-tonearm/",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp",
+        "https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp"
+      ],
+      "date_added": "Dec 12 2026",
+      "suggested_by": "@johnarleyburns"
+    },
+    {
+      "title": "Bare Sudoku",
+      "category-ids": [
+        "game",
+        "apple-tv"
+      ],
+      "tags": [
+        "objc",
+        "c",
+        "ipad",
+        "macos",
+        "tvos",
+        "visionos"
+      ],
+      "description": "Sudoku with hints that explain the logic and name the technique, five levels and a daily puzzle; no ads, no tracking, no dependencies",
+      "source": "https://github.com/alparslandev/baresudoku",
+      "homepage": "https://baresudoku.com",
+      "itunes": "https://apps.apple.com/app/id6817510508",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/1-board.png",
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/3-hint.png"
+      ],
+      "date_added": "Dec 13 2026",
+      "suggested_by": "@alparslandev"
+    },
+    {
+      "title": "Dictate",
+      "category-ids": [
+        "productivity",
+        "extension"
+      ],
+      "description": "Dictation app and keyboard that transcribes speech and cleans it up into a tidy message on the phone, with no server or account",
+      "source": "https://github.com/satviksinha/dictate",
+      "itunes": "https://apps.apple.com/app/id6843225770",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "mlx",
+        "llm",
+        "foundation-models"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/56/fe/0956fec0-4d33-e0fc-8198-f5823bd8f985/01-on-device.png/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/71/d7/6d71d7cc-e34f-0abf-2431-224bfe519528/02-any-app.png/600x1300bb.jpg"
+      ],
+      "date_added": "Dec 10 2026",
+      "suggested_by": "@satviksinha"
+    },
+    {
+      "title": "OpenAthlete",
+      "category-ids": [
+        "fitness"
+      ],
+      "description": "Training platform for endurance athletes and coaches: season planning, structured workouts sent to the watch, activity analysis and training load",
+      "source": "https://github.com/openathleteorg/openathlete",
+      "itunes": "https://apps.apple.com/app/id6756783342",
+      "homepage": "https://openathlete.org",
+      "license": "agpl-3.0",
+      "tags": [
+        "capacitor",
+        "react",
+        "typescript"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/f6/81/76f681f1-6de8-d45b-a0d8-365765bf894b/iphone-6.9-01-today.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/8b/25/878b255c-7095-471d-3bc2-1ffceb03ad6e/iphone-6.9-02-calendar.png/320x480bb.jpg"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@tristanblt"
+    },
+    {
+      "title": "Med Herb Lens",
+      "category-ids": [
+        "education"
+      ],
+      "tags": [
+        "kotlin",
+        "ipad"
+      ],
+      "description": "Offline plant identification with 4,799 medicinal plants, plus training your own plant identifier on the phone; built with Kotlin Multiplatform and Compose Multiplatform",
+      "source": "https://github.com/trientran/oriental-herb-lens",
+      "homepage": "https://medherblens.com",
+      "itunes": "https://apps.apple.com/app/id6819173768",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/trientran/oriental-herb-lens/master/play-store-screenshots/phone-1-identify.png",
+        "https://raw.githubusercontent.com/trientran/oriental-herb-lens/master/play-store-screenshots/phone-5-train.png"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@trientran"
+    },
+    {
+      "title": "Listenjar",
+      "category-ids": [
+        "audio",
+        "video",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "podcast"
+      ],
+      "description": "Podcast app that plays YouTube videos too: watch, or turn the picture off and just listen, with chapters, transcripts and a sleep timer",
+      "source": "https://github.com/listenjar/app",
+      "homepage": "https://testflight.apple.com/join/HHHDHV2a",
+      "license": "mpl-2.0",
+      "screenshots": [
+        "https://github.com/user-attachments/assets/85834d54-3fa1-4c66-9fbb-253002c73b28",
+        "https://github.com/user-attachments/assets/d7427fa1-7ac7-46b3-939f-f2a3f9a742b9"
+      ],
+      "date_added": "Dec 12 2026",
+      "suggested_by": "@meoyawn"
+    },
+    {
+  "title": "Dubu AI",
+  "category-ids": [
+    "productivity"
+  ],
+  "tags": [
+    "swift",
+    "swiftui"
+  ],
+  "lang": "kor",
+  "description": "Draft polite Korean replies on device, extract key sentences from notices and compare unit prices",
+  "source": "https://github.com/dudqks0319-cpu/Kanana-Local-Assistant",
+  "screenshots": [
+    "https://raw.githubusercontent.com/dudqks0319-cpu/Kanana-Local-Assistant/main/media/preview.jpg"
+  ],
+  "license": "mit",
+  "date_added": "Dec 17 2026",
+  "suggested_by": "@dudqks0319-cpu"
+},
+    {
+      "title": "OwnTalk",
+      "category-ids": [
+        "communication",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "nextcloud"
+      ],
+      "description": "Chat and video-calling client for Nextcloud Talk with several accounts and offline history",
+      "source": "https://github.com/nks-hub/nks-nextcloud-talk",
+      "itunes": "https://apps.apple.com/app/owntalk/id6805831712",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-conversations.png",
+        "https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-chat.png"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@lukyrys"
+    },
+    {
+      "title": "Hand-Me-Down Cameras",
+      "category-ids": [
+        "photo"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "description": "Shoot with a 3D point-and-shoot, disposable or instant camera and sort the prints in a drawer. On iPhone Duo, open the phone to see your prints. Public TestFlight beta.",
+      "source": "https://github.com/mikecerisano/hand-me-down",
+      "homepage": "https://handmedown.camera/",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/pink-compact.jpg",
+        "https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/drawer.jpg",
+        "https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/instant.jpg"
+      ],
+      "date_added": "Dec 15 2026",
+      "suggested_by": "@mikecerisano"
+    },
+    {
+      "title": "Hermes Conduit",
+      "category-ids": [
+        "developer",
+        "apple-watch",
+        "swiftui"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad",
+        "ai"
+      ],
+      "description": "Independent client for a self-hosted Hermes agent on iPhone, iPad and Apple Watch: chat with your bots, approve commands, talk to them live, and get a call when a job finishes",
+      "source": "https://github.com/kaishi00/hermes-conduit",
+      "homepage": "https://hermesconduit.app",
+      "itunes": "https://apps.apple.com/app/hermes-conduit/id6790977764",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/voice.webp",
+        "https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-speaking.webp",
+        "https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-approval.webp"
+      ],
+      "date_added": "Dec 15 2026",
+      "suggested_by": "@kaishi00"
+    },
+    {
+  "title": "OpenHoop",
+  "category-ids": ["fitness"],
+  "description": "For WHOOP 5.0 and MG bands that reads the band over Bluetooth and works out sleep, readiness, training load and stress on the phone, with no account or server",
+  "source": "https://github.com/DarioDML/OpenHoop",
+  "license": "gpl-3.0",
+  "tags": ["react-native", "expo", "typescript", "bluetooth"],
+  "screenshots": ["https://raw.githubusercontent.com/DarioDML/OpenHoop/master/assets/screenshots/today.png"],
+  "date_added": "Dec 16 2026",
+  "suggested_by": "@DarioDML"
+},
+    {
+      "title": "Foldertone",
+      "category-ids": [
+        "audio"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "music"
+      ],
+      "description": "Turns a folder in Files or iCloud Drive into a playlist that follows changes, with MP3, FLAC and ALAC, shuffle, repeat and background playback",
+      "source": "https://github.com/wiltodelta/foldertone",
+      "homepage": "https://wiltodelta.com/projects/foldertone/",
+      "itunes": "https://apps.apple.com/app/id6835675011",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/library.png",
+        "https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/player.png"
+      ],
+      "date_added": "Dec 15 2026",
+      "suggested_by": "@wiltodelta"
+    },
+    {
+      "title": "P-Pass",
+      "category-ids": [
+        "photo"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "photokit",
+        "storekit2"
+      ],
+      "description": "Copies photos, 4K videos, and Live Photos straight to plain folders on your Mac or Windows computer over local Wi-Fi, with verified disk checks before freeing up phone storage",
+      "source": "https://github.com/hawkeye-xb/P-Pass",
+      "homepage": "https://p-pass.hawkeye-xb.com/",
+      "itunes": "https://apps.apple.com/app/id6822143047",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/hawkeye-xb/P-Pass/main/docs/images/mobile-timeline.png"
+      ],
+      "date_added": "Dec 17 2026",
+      "suggested_by": "@690591397"
+    },
+    {
+      "title": "Duality VPN",
+      "category-ids": [
+        "security"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "network-extension",
+        "xray"
+      ],
+      "description": "VPN client that can send traffic for your own country outside the tunnel, so local banking and government apps keep working",
+      "source": "https://github.com/dualityvpn/ios",
+      "homepage": "https://dualityvpn.io",
+      "itunes": "https://apps.apple.com/app/id6752567973",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/5a/c5/5f5ac518-51a4-8833-30fc-771e391bd1a8/01-en.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/13/c7/1313c731-8be9-776b-36e2-8edf74df2f4a/02-en.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/83/62/4083622b-4a83-5856-dd3e-1e6c79079ef6/03-en.jpg/392x696bb.jpg"
+      ],
+      "date_added": "Dec 17 2026",
+      "suggested_by": "@tbasics"
+    },
+    {
+      "title": "RunView",
+      "category-ids": [
+        "widget"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "widgetkit",
+        "healthkit"
+      ],
+      "description": "StandBy widget that shows today's running record from HealthKit next to tomorrow morning's weather",
+      "source": "https://github.com/MIINGIJANG/RunView",
+      "homepage": "https://miingijang.github.io/RunView/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/MIINGIJANG/RunView/main/docs/assets/demo-iphone.webp"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@MIINGIJANG"
+    },
+    {
+      "title": "Rybbit Mobile",
+      "category-ids": [
+        "developer",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "description": "Unofficial client for Rybbit web analytics: dashboards, sessions, goals, funnels and Core Web Vitals of a self-hosted or cloud instance; sends anonymous usage statistics unless turned off in Settings",
+      "source": "https://github.com/nks-hub/rybbit-app",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/dashboard_en.png",
+        "https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/analytics_en.png"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@lukyrys"
+    },
+    {
+      "title": "ShowUI",
+      "category-ids": [
+        "education"
+      ],
+      "description": "Learn SwiftUI through interactive lessons and hands-on demonstrations.",
+      "source": "https://github.com/csprasad/ShowUI",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "learning"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/csprasad/showui/main/gifs/home.gif",
+        "https://raw.githubusercontent.com/csprasad/showui/main/gifs/animation.gif",
+        "https://raw.githubusercontent.com/csprasad/showui/main/gifs/sfSymbol.gif"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@csprasad"
+    },
+    {
+      "title": "OwnNotes",
+      "category-ids": [
+        "notes"
+      ],
+      "tags": [
+        "flutter",
+        "nextcloud",
+        "markdown"
+      ],
+      "description": "Nextcloud notes client with offline support, storing notes as Markdown files and categories as folders on your server.",
+      "source": "https://github.com/nks-hub/ownnotes",
+      "homepage": "https://ownnotes.nks-hub.cz/en/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-notes.png",
+        "https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-editor.png"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@lukyrys"
+    },
+    {
+      "title": "Superagent",
+      "category-ids": [
+        "developer"
+      ],
+      "description": "Follow, steer and answer the coding agents (Claude Code, Codex, Antigravity) running on your Mac, end-to-end encrypted through an open-source relay.",
+      "source": "https://github.com/pungme/superagent-ios",
+      "itunes": "https://apps.apple.com/app/id6806598776",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://superagent.computer/phone-app.png",
+        "https://superagent.computer/ipad-app.png"
+      ],
+      "date_added": "Dec 19 2026",
+      "suggested_by": "@pungme"
+    },
+    {
+      "title": "Pockterm",
+      "category-ids": [
+        "terminal"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ssh",
+        "sftp",
+        "mosh",
+        "ipad"
+      ],
+      "description": "SSH and mosh client with tmux reconnect, SFTP, port forwarding, Secure Enclave keys, and a full-screen terminal on video glasses or an external display; no account, no tracking",
+      "source": "https://github.com/jhancock1975/pockterm",
+      "itunes": "https://apps.apple.com/app/id6789968094",
+      "homepage": "https://pockterm.com",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/f3/53/4bf35335-7ec6-8a29-aae5-a62953e49e9c/shot-glasses-en-US.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/77/81/d27781d7-d22b-c85d-79a7-16112ae2b9c9/shot-en-1-live-theme-switch.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/d6/6f/d4d66f0f-1171-f4d4-e894-3f7ad0efb3c7/shot-en-2-terminal-theme.png/320x480bb.jpg"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@jhancock1975"
+    },
+    {
+      "title": "Earnline",
+      "category-ids": [
+        "finance"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "swiftdata"
+      ],
+      "description": "Local-first income ledger for independent work, with amounts, clients, projects and payment status, and optional sync between your own devices",
+      "source": "https://github.com/Piwqust/earnline",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Piwqust/earnline/main/docs/screenshots/readme/ios-ledger.png",
+        "https://raw.githubusercontent.com/Piwqust/earnline/main/docs/screenshots/readme/ios-composer.png"
+      ],
+      "date_added": "Dec 19 2026",
+      "suggested_by": "@Piwqust"
+    },
+    {
+      "title": "Gleeman",
+      "category-ids": [
+        "audio"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "iphone"
+      ],
+      "description": "Audiobook player for DRM-free files that keeps the sentence you just heard as a highlight, with read along and CarPlay",
+      "source": "https://github.com/gvdb-dev/gleeman",
+      "itunes": "https://apps.apple.com/app/gleeman/id6845535564",
+      "homepage": "https://gleemanapp.com",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://gleemanapp.com/img/1-player.jpg",
+        "https://gleemanapp.com/img/2-marks.jpg",
+        "https://gleemanapp.com/img/3-reading.jpg"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@gemglobalventures"
     },
     {
       "title": "Dark Forces for iOS",
