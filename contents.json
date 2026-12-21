@@ -38271,6 +38271,26 @@
       ],
       "date_added": "Dec 9 2026",
       "suggested_by": "@sithewok13-dev"
+    },
+    {
+      "title": "Natrium",
+      "category-ids": [
+        "cryptocurrency"
+      ],
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "description": "Wallet for the Nano (XNO) cryptocurrency: feeless, near-instant transfers, biometric lock, contacts and representative changes",
+      "source": "https://github.com/appditto/natrium_wallet_flutter",
+      "itunes": "https://apps.apple.com/app/natrium/id1451425707",
+      "homepage": "https://natrium.io",
+      "license": "mit",
+      "screenshots": [
+        "https://natrium.io/assets/natrium-themes.jpg"
+      ],
+      "date_added": "Dec 22 2026",
+      "suggested_by": "@dhyabi2"
     }
   ]
 }
