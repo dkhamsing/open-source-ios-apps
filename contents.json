@@ -377,6 +377,26 @@
   ],
   "projects": [
     {
+      "title": "OpenNotes",
+      "category-ids": [
+        "notes"
+      ],
+      "tags": [
+        "react-native",
+        "ipad"
+      ],
+      "description": "Free, local-first handwritten notes and PDF markup app for iPad and iPhone with Apple Pencil support, vector PDF export, and iCloud Drive sync",
+      "source": "https://github.com/mathnotes-app/OpenNotes",
+      "itunes": "https://apps.apple.com/app/id6771224004",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mathnotes-app/OpenNotes/main/docs/assets/handwritten-notes.png",
+        "https://raw.githubusercontent.com/mathnotes-app/OpenNotes/main/docs/assets/pdf-annotation.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@markm39"
+    },
+    {
       "title": "MacRemote",
       "category-ids": [
         "productivity"
