@@ -38209,24 +38209,45 @@
       "suggested_by": "@MqMrMqR"
     },
     {
-        "title": "Keen for iOS",
-        "category-ids": [
-          "game"
-        ],
-        "tags": [
-          "cpp",
-          "objc"
-        ],
-        "description": "Unofficial iPhone and iPad port of Commander Genius, playing Commander Keen 1 to 6 and Keen Dreams, with touch controls. Needs the games' own files",
-        "source": "https://github.com/sithewok13-dev/Commander-Genius",
-        "homepage": "https://sithewok13-dev.github.io/keen/",
-        "license": "gpl-2.0",
-        "screenshots": [
-          "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen4-shadowlands.png",
-          "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen6-action.png"
-        ],
-        "date_added": "Dec 14 2026",
-        "suggested_by": "@sithewok13-dev"
+      "title": "Keen for iOS",
+      "category-ids": [
+        "game"
+      ],
+      "tags": [
+        "cpp",
+        "objc"
+      ],
+      "description": "Unofficial iPhone and iPad port of Commander Genius, playing Commander Keen 1 to 6 and Keen Dreams, with touch controls. Needs the games' own files",
+      "source": "https://github.com/sithewok13-dev/Commander-Genius",
+      "homepage": "https://sithewok13-dev.github.io/keen/",
+      "license": "gpl-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen4-shadowlands.png",
+        "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen6-action.png"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@sithewok13-dev"
+    },
+    {
+      "title": "Dark Forces for iOS",
+      "category-ids": [
+        "game"
+      ],
+      "tags": [
+        "c",
+        "cpp",
+        "objc"
+      ],
+      "description": "Unofficial iPhone and iPad port of The Force Engine, playing Star Wars: Dark Forces (the Remaster with its HD graphics, or the original), with touch controls. Needs your own copy of the game",
+      "source": "https://github.com/sithewok13-dev/TheForceEngine",
+      "homepage": "https://sithewok13-dev.github.io/dark-forces/",
+      "license": "gpl-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/dark-trooper.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/talay-stormtroopers.jpg"
+      ],
+      "date_added": "Dec 9 2026",
+      "suggested_by": "@sithewok13-dev"
     }
   ]
 }
