@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **391** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **392** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -991,7 +991,7 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   -  ☆`213` 
 - [KFinder](https://github.com/robertwtucker/kfinderapp-ios): Promotes consistent Vitamin K intake and regular blood testing for warfarin users
   - <a href=https://kfinderapp.com>`https://kfinderapp.com`</a>
-  - [` App Store`](https://apps.apple.com/app/kfinder/id6738031531) <a href='https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/docs/assets/screenshots/home.png'>`Screenshot 1`</a> 
+  - [` App Store`](https://apps.apple.com/app/kfinder/id6738031531) <a href='https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/assets/screenshots/home.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`4` 
 - [Migraine Log](https://gitlab.com/mglog/org.zerodogg.migraineLog): A headache diary that respects your privacy
@@ -1704,6 +1704,10 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6816359860) <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-1.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-3.jpg'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-4.jpg'>`Screenshot 4`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-5.jpg'>`Screenshot 5`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-6.jpg'>`Screenshot 6`</a> 
   -  `2026` `swift` `swiftui` `ipad` `macos` 
   -  ☆`5204` 
+- [SoloMD](https://github.com/zhitongblog/solomd): Local-first Markdown editor and personal knowledge workspace with live preview, lossless whole-note mindmap view, Excalidraw/tldraw whiteboards, free E2EE multi-device sync, and Pandoc-free export
+  - <a href=https://solomd.app>`https://solomd.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6762498874) <a href='https://solomd.app/v5/en/phone-editor.webp'>`Screenshot 1`</a>  <a href='https://solomd.app/v5/en/ipad-portrait.webp'>`Screenshot 2`</a> 
+  - `rust` `tauri` `markdown` `iphone` `ipad` 
 - [ThumbFree](https://github.com/kabrapratik28/ThumbFree): Keyboard that types what you say in any app; speech recognition runs on the phone, so it works offline
   - [` App Store`](https://apps.apple.com/app/id6817631006) <a href='https://raw.githubusercontent.com/kabrapratik28/ThumbFree/main/docs/brand/common/readme/iphone-1-listening.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/kabrapratik28/ThumbFree/main/docs/brand/common/readme/iphone-2-typed.png'>`Screenshot 2`</a> 
   -  `2026` `swift` `swiftui` `coreml` 
@@ -2052,6 +2056,10 @@ https://joinmastodon.org — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/simplenote/id289429962) <a href='https://github.com/user-attachments/assets/ff7d9e88-4bd3-4810-aa9e-52c94414cf16'>`Screenshot 1`</a> 
   -  `2026` `1password` `fabric` `crashlytics` 
   -  ☆`2146` 
+- [SoloMD](https://github.com/zhitongblog/solomd): Local-first Markdown editor and personal knowledge workspace with live preview, lossless whole-note mindmap view, Excalidraw/tldraw whiteboards, free E2EE multi-device sync, and Pandoc-free export
+  - <a href=https://solomd.app>`https://solomd.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6762498874) <a href='https://solomd.app/v5/en/phone-editor.webp'>`Screenshot 1`</a>  <a href='https://solomd.app/v5/en/ipad-portrait.webp'>`Screenshot 2`</a> 
+  - `rust` `tauri` `markdown` `iphone` `ipad` 
 - [Standard Notes](https://github.com/standardnotes/app): Notes app with focus on longevity, portability & privacy
   - [` App Store`](https://apps.apple.com/app/standard-notes/id1285392450) <a href='https://is1.mzstatic.com/image/thumb/Purple118/v4/20/d6/3e/20d63e81-ad02-c057-a4d8-fa105f8fff22/source/392x696bb.jpg'>`Screenshot 1`</a> 
   -  `2026` `react-native` 
