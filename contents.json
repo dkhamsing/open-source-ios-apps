@@ -33094,7 +33094,7 @@
         "swiftui"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/docs/assets/screenshots/home.png"
+        "https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/assets/screenshots/home.png"
       ],
       "date_added": "Dec 15 2024",
       "suggested_by": "@robertwtucker",
@@ -38162,6 +38162,71 @@
       ],
       "date_added": "Dec 20 2026",
       "suggested_by": "@gemglobalventures"
+    },
+    {
+      "title": "SoloMD",
+      "category-ids": [
+        "notes",
+        "productivity"
+      ],
+      "tags": [
+        "rust",
+        "tauri",
+        "markdown",
+        "iphone",
+        "ipad"
+      ],
+      "description": "Local-first Markdown editor and personal knowledge workspace with live preview, lossless whole-note mindmap view, Excalidraw/tldraw whiteboards, free E2EE multi-device sync, and Pandoc-free export",
+      "source": "https://github.com/zhitongblog/solomd",
+      "itunes": "https://apps.apple.com/app/id6762498874",
+      "homepage": "https://solomd.app",
+      "license": "mit",
+      "screenshots": [
+        "https://solomd.app/v5/en/phone-editor.webp",
+        "https://solomd.app/v5/en/ipad-portrait.webp"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@zhitongblog"
+    },
+    {
+      "title": "Instagram-replica",
+      "category-ids": [
+        "clone"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Unofficial Instagram clone built with SwiftUI, featuring Stories, Reels, a floating tab bar, and offline local messaging",
+      "source": "https://github.com/MqMrMqR/Instagram-replica",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/MqMrMqR/Instagram-replica/main/Preview/Home.png",
+        "https://raw.githubusercontent.com/MqMrMqR/Instagram-replica/main/Preview/Inbox.png",
+        "https://raw.githubusercontent.com/MqMrMqR/Instagram-replica/main/Preview/Profile.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@MqMrMqR"
+    },
+    {
+      "title": "Keen for iOS",
+      "category-ids": [
+        "game"
+      ],
+      "tags": [
+        "cpp",
+        "objc"
+      ],
+      "description": "Unofficial iPhone and iPad port of Commander Genius, playing Commander Keen 1 to 6 and Keen Dreams, with touch controls. Needs the games' own files",
+      "source": "https://github.com/sithewok13-dev/Commander-Genius",
+      "homepage": "https://sithewok13-dev.github.io/keen/",
+      "license": "gpl-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen4-shadowlands.png",
+        "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen6-action.png"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@sithewok13-dev"
     },
     {
       "title": "Dark Forces for iOS",
