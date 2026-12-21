@@ -377,6 +377,30 @@
   ],
   "projects": [
     {
+      "title": "MacRemote",
+      "category-ids": [
+        "media",
+        "productivity"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "macos"
+      ],
+      "description": "Control your Mac from your phone: trackpad with MacBook gestures, keyboard, media, volume and lock over the local network",
+      "source": "https://github.com/Eeman1113/MacRemote",
+      "homepage": "https://eeman1113.github.io/MacRemote/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/media.jpg",
+        "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/trackpad.jpg",
+        "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/keyboard.jpg",
+        "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/controls.jpg"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@Eeman1113"
+    },
+    {
       "title": "BitMatch",
       "category-ids": [
         "file",
