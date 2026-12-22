@@ -35637,7 +35637,8 @@
       ],
       "tags": [
         "swift",
-        "swiftui"
+        "swiftui",
+        "archive"
       ],
       "description": "Habit tracker with interactive Home Screen widgets, a year quilt per habit, streak freezes, quit-habit counters and Apple Health auto-complete",
       "source": "https://github.com/Mattbusel/chain",
