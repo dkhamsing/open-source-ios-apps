@@ -38290,6 +38290,28 @@
       ],
       "date_added": "Dec 21 2026",
       "suggested_by": "@torreyleonard"
+    },
+    {
+      "title": "Folderframe",
+      "category-ids": [
+        "video"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "iphone"
+      ],
+      "description": "Turns a folder in Files or iCloud Drive into a video library, groups episodes by season and resumes playback where you left off",
+      "source": "https://github.com/wiltodelta/folderframe",
+      "itunes": "https://apps.apple.com/app/folderframe/id6846177929",
+      "homepage": "https://wiltodelta.com/projects/folderframe/",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/library.png",
+        "https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/show.png"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@wiltodelta"
     }
   ]
 }
