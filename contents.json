@@ -377,6 +377,26 @@
   ],
   "projects": [
     {
+      "title": "OpenNotes",
+      "category-ids": [
+        "notes"
+      ],
+      "tags": [
+        "react-native",
+        "ipad"
+      ],
+      "description": "Free, local-first handwritten notes and PDF markup app for iPad and iPhone with Apple Pencil support, vector PDF export, and iCloud Drive sync",
+      "source": "https://github.com/mathnotes-app/OpenNotes",
+      "itunes": "https://apps.apple.com/app/id6771224004",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mathnotes-app/OpenNotes/main/docs/assets/handwritten-notes.png",
+        "https://raw.githubusercontent.com/mathnotes-app/OpenNotes/main/docs/assets/pdf-annotation.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@markm39"
+    },
+    {
       "title": "MacRemote",
       "category-ids": [
         "productivity"
@@ -38271,6 +38291,65 @@
       ],
       "date_added": "Dec 9 2026",
       "suggested_by": "@sithewok13-dev"
+    },
+    {
+      "title": "Starkmode",
+      "category-ids": [
+        "productivity",
+        "duo"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Stream your Mac desktop to your iPhone or display glasses and control it by voice with ChatGPT Skydive",
+      "source": "https://github.com/torreyleonard/starkmode",
+      "homepage": "https://torreyleonard.github.io/starkmode/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/torreyleonard/starkmode/main/docs/media/voice.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@torreyleonard"
+    },
+    {
+      "title": "Folderframe",
+      "category-ids": [
+        "video"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "iphone"
+      ],
+      "description": "Turns a folder in Files or iCloud Drive into a video library, groups episodes by season and resumes playback where you left off",
+      "source": "https://github.com/wiltodelta/folderframe",
+      "itunes": "https://apps.apple.com/app/folderframe/id6846177929",
+      "homepage": "https://wiltodelta.com/projects/folderframe/",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/library.png",
+        "https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/show.png"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@wiltodelta"
+    },
+    {
+      "title": "Outlayr",
+      "category-ids": [
+        "finance"
+      ],
+      "description": "Local-first expense tracker, budget app, and subscription tracker with natural-language, voice, and receipt logging across 165 currencies",
+      "source": "https://github.com/tryoutlayr/outlayr",
+      "itunes": "https://apps.apple.com/app/id6801652978",
+      "homepage": "https://tryoutlayr.com",
+      "tags": [
+        "react-native",
+        "expo",
+        "typescript"
+      ],
+      "license": "gpl-3.0",
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@danestves"
     },
     {
       "title": "Natrium",
