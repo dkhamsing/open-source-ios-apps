@@ -35588,7 +35588,8 @@
       ],
       "tags": [
         "swift",
-        "swiftui"
+        "swiftui",
+        "archive"
       ],
       "description": "Workout log for lifting: sets, personal records, a rest timer, plates math and progress charts",
       "source": "https://github.com/Mattbusel/ironbook",
