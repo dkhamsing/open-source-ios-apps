@@ -377,6 +377,26 @@
   ],
   "projects": [
     {
+      "title": "OpenNotes",
+      "category-ids": [
+        "notes"
+      ],
+      "tags": [
+        "react-native",
+        "ipad"
+      ],
+      "description": "Free, local-first handwritten notes and PDF markup app for iPad and iPhone with Apple Pencil support, vector PDF export, and iCloud Drive sync",
+      "source": "https://github.com/mathnotes-app/OpenNotes",
+      "itunes": "https://apps.apple.com/app/id6771224004",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mathnotes-app/OpenNotes/main/docs/assets/handwritten-notes.png",
+        "https://raw.githubusercontent.com/mathnotes-app/OpenNotes/main/docs/assets/pdf-annotation.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@markm39"
+    },
+    {
       "title": "MacRemote",
       "category-ids": [
         "productivity"
@@ -35568,7 +35588,8 @@
       ],
       "tags": [
         "swift",
-        "swiftui"
+        "swiftui",
+        "archive"
       ],
       "description": "Workout log for lifting: sets, personal records, a rest timer, plates math and progress charts",
       "source": "https://github.com/Mattbusel/ironbook",
@@ -35592,7 +35613,8 @@
       ],
       "tags": [
         "swift",
-        "swiftui"
+        "swiftui",
+        "archive"
       ],
       "description": "Focus timer with a pair of animated eyes that watch you work (body doubling), with goals, streaks, a Live Activity and widgets",
       "source": "https://github.com/Mattbusel/minder",
@@ -35615,7 +35637,8 @@
       ],
       "tags": [
         "swift",
-        "swiftui"
+        "swiftui",
+        "archive"
       ],
       "description": "Habit tracker with interactive Home Screen widgets, a year quilt per habit, streak freezes, quit-habit counters and Apple Health auto-complete",
       "source": "https://github.com/Mattbusel/chain",
@@ -38299,6 +38322,128 @@
       ],
       "date_added": "Dec 21 2026",
       "suggested_by": "@steffen-roemer"
+    },
+    {
+      "title": "Starkmode",
+      "category-ids": [
+        "productivity",
+        "duo"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Stream your Mac desktop to your iPhone or display glasses and control it by voice with ChatGPT Skydive",
+      "source": "https://github.com/torreyleonard/starkmode",
+      "homepage": "https://torreyleonard.github.io/starkmode/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/torreyleonard/starkmode/main/docs/media/voice.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@torreyleonard"
+    },
+    {
+      "title": "Folderframe",
+      "category-ids": [
+        "video"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "iphone"
+      ],
+      "description": "Turns a folder in Files or iCloud Drive into a video library, groups episodes by season and resumes playback where you left off",
+      "source": "https://github.com/wiltodelta/folderframe",
+      "itunes": "https://apps.apple.com/app/folderframe/id6846177929",
+      "homepage": "https://wiltodelta.com/projects/folderframe/",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/library.png",
+        "https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/show.png"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@wiltodelta"
+    },
+    {
+      "title": "Outlayr",
+      "category-ids": [
+        "finance"
+      ],
+      "description": "Local-first expense tracker, budget app, and subscription tracker with natural-language, voice, and receipt logging across 165 currencies",
+      "source": "https://github.com/tryoutlayr/outlayr",
+      "itunes": "https://apps.apple.com/app/id6801652978",
+      "homepage": "https://tryoutlayr.com",
+      "tags": [
+        "react-native",
+        "expo",
+        "typescript"
+      ],
+      "license": "gpl-3.0",
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@danestves"
+    },
+    {
+      "title": "Natrium",
+      "category-ids": [
+        "cryptocurrency"
+      ],
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "description": "Wallet for the Nano (XNO) cryptocurrency: feeless, near-instant transfers, biometric lock, contacts and representative changes",
+      "source": "https://github.com/appditto/natrium_wallet_flutter",
+      "itunes": "https://apps.apple.com/app/natrium/id1451425707",
+      "homepage": "https://natrium.io",
+      "license": "mit",
+      "screenshots": [
+        "https://natrium.io/assets/natrium-themes.jpg"
+      ],
+      "date_added": "Dec 22 2026",
+      "suggested_by": "@dhyabi2"
+    }, 
+    {
+      "title": "Gubernos",
+      "category-ids": [
+        "tasks"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "javascript"
+      ],
+      "description": "Personal operating system: today's plan with one #1, habits, tasks, projects and goals, a daily reflection and a weekly review, kept as plain Markdown files in your iCloud Drive. Apple Watch app, optional AI",
+      "source": "https://github.com/old-bozman/gubernos-ios",
+      "itunes": "https://apps.apple.com/app/gubernos/id6825759260",
+      "homepage": "https://gubernos.app",
+      "license": "mit",
+      "screenshots": [
+        "https://gubernos.app/shots/iphone-today.png",
+        "https://gubernos.app/shots/iphone-protocol.png",
+        "https://gubernos.app/shots/iphone-inbox.png",
+        "https://gubernos.app/shots/watch-protocol.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@old-bozman"
+    },
+    {
+      "title": "Local Ring",
+      "category-ids": [
+        "health"
+      ],
+      "description": "Sleep, readiness and activity from an Oura Ring 4 over Bluetooth, stored on the iPhone, with widgets",
+      "source": "https://github.com/nickwells01/LocalRing",
+      "license": "agpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "healthkit"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/nickwells01/LocalRing/main/docs/screenshots/sample-day.png"
+      ],
+      "date_added": "Dec 22 2026",
+      "suggested_by": "@nickwells01"
     }
   ]
 }
