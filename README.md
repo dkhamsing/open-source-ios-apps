@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1828-green.svg) ![](https://img.shields.io/badge/Updated-December%2021,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1834-green.svg) ![](https://img.shields.io/badge/Updated-December%2022,%202026-lightgrey.svg)
 
 Jump to
 
@@ -958,6 +958,10 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/id6816359860) <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-1.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-3.jpg'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-4.jpg'>`Screenshot 4`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-5.jpg'>`Screenshot 5`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-6.jpg'>`Screenshot 6`</a> 
   -  `2026` `swift` `swiftui` `ipad` `macos` 
   -  ☆`5204` 
+- [Starkmode](https://github.com/torreyleonard/starkmode): Stream your Mac desktop to your iPhone or display glasses and control it by voice with ChatGPT Skydive
+  - <a href=https://torreyleonard.github.io/starkmode/>`https://torreyleonard.github.io/starkmode/`</a>
+  -  <a href='https://raw.githubusercontent.com/torreyleonard/starkmode/main/docs/media/voice.png'>`Screenshot 1`</a> 
+  - `swift` 
 ## Education 
  
 [back to top](#readme) 
@@ -1257,10 +1261,6 @@ Today Extensions or Widgets — [back to top](#readme)
 Widget (iOS 14) — [back to top](#readme) 
  
 
-- [Chain](https://github.com/Mattbusel/chain): Habit tracker with interactive Home Screen widgets, a year quilt per habit, streak freezes, quit-habit counters and Apple Health auto-complete
-  - [` App Store`](https://apps.apple.com/app/id6814264554) <a href='https://raw.githubusercontent.com/Mattbusel/chain/main/fastlane/screenshots/en-US/01_iPhone.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/chain/main/fastlane/screenshots/en-US/02_iPhone.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/chain/main/fastlane/screenshots/en-US/03_iPhone.png'>`Screenshot 3`</a> 
-  -  `2026` `swift` `swiftui` 
-  -  ☆`3` 
 - [Clendar](https://github.com/vinhnx/Clendar): Minimal calendar & widgets
   -  <a href='https://user-images.githubusercontent.com/4723115/211681182-b43b1c2d-b754-4408-ae44-c94fbd83370c.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` `iphone` `ipad` 
@@ -1412,6 +1412,10 @@ File Management — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6761003751) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3a/1d/a6/3a1da697-6981-0d1b-cf2d-971cbee965a6/1.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/28/35/f3/2835f3a1-da06-2421-2cbe-25eb2070c386/2.png/320x480bb.jpg'>`Screenshot 2`</a> 
   -  `2026` `flutter` `dart` 
   -  ☆`3` 
+- [Outlayr](https://github.com/tryoutlayr/outlayr): Local-first expense tracker, budget app, and subscription tracker with natural-language, voice, and receipt logging across 165 currencies
+  - <a href=https://tryoutlayr.com>`https://tryoutlayr.com`</a>
+  - [` App Store`](https://apps.apple.com/app/id6801652978)
+  - `react-native` `expo` `typescript` 
 - [Sbu Subscriptions](https://github.com/mgiuditta/sbu-apps/tree/main/Apps/SbuSubscriptions): Track subscriptions and renewals, see what you spend each year, reminders before each payment; data stays on the device
   - [` App Store`](https://apps.apple.com/app/id6780154928) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/82/3b/dd/823bdd51-1f6d-f224-dbb1-0f7f8ffa1dfb/iPhone_17_Pro_Max-01-main_framed.png/320x480bb.jpg'>`Screenshot 1`</a> 
   - `swift` `swiftui` `widget` 
@@ -1458,6 +1462,10 @@ File Management — [back to top](#readme)
 - [lil wallet](https://github.com/jordansinger/lil-wallet):  Ethereum wallet
   -  `2024` `swift` `swiftui` 
   -  ☆`152` 
+- [Natrium](https://github.com/appditto/natrium_wallet_flutter): Wallet for the Nano (XNO) cryptocurrency: feeless, near-instant transfers, biometric lock, contacts and representative changes
+  - <a href=https://natrium.io>`https://natrium.io`</a>
+  - [` App Store`](https://apps.apple.com/app/natrium/id1451425707) <a href='https://natrium.io/assets/natrium-themes.jpg'>`Screenshot 1`</a> 
+  - `flutter` `dart` 
 - [Oath Wallet](https://github.com/OathWallet/oath-wallet): Manage Bitcoin, Ethereum and other assets on iPhone and iPad
   - <a href=https://oathwallet.org>`https://oathwallet.org`</a>
   - [` App Store`](https://apps.apple.com/app/id6780187283) <a href='https://oathwallet.org/assets/press/2026-10/oath-portfolio-iphone.png'>`Screenshot 1`</a> 
@@ -1989,10 +1997,6 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/gym-routine-tracker/id6444747204) <a href='https://raw.githubusercontent.com/gym-routine-tracker/gym-routine-tracker.github.io/gh-pages/assets/images/exercise-run-display.png'>`Screenshot 1`</a> 
   -  `2023` `swift` `swiftui` 
   -  ☆`63` 
-- [Ironbook](https://github.com/Mattbusel/ironbook): Workout log for lifting: sets, personal records, a rest timer, plates math and progress charts
-  - [` App Store`](https://apps.apple.com/app/id6814264434) <a href='https://raw.githubusercontent.com/Mattbusel/ironbook/main/fastlane/screenshots/en-US/01_iPhone.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/ironbook/main/fastlane/screenshots/en-US/02_iPhone.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/ironbook/main/fastlane/screenshots/en-US/03_iPhone.png'>`Screenshot 3`</a> 
-  -  `2026` `swift` `swiftui` 
-  -  ☆`3` 
 - [Ischys](https://github.com/ischys-app/Ischys): Strength training log that keeps everything on the phone, with an Apple Watch app and a Lock Screen Live Activity, no account
   - <a href=https://ischys.app>`https://ischys.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6790443643) <a href='https://raw.githubusercontent.com/ischys-app/Ischys/main/docs/screenshots/home.png'>`Screenshot 1`</a> 
@@ -2619,6 +2623,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   -  <a href='https://pbs.twimg.com/media/F8Bb6h9XAAE05jU?format=jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` `youtube` 
   -  ☆`70` 
+- [Folderframe](https://github.com/wiltodelta/folderframe): Turns a folder in Files or iCloud Drive into a video library, groups episodes by season and resumes playback where you left off
+  - <a href=https://wiltodelta.com/projects/folderframe/>`https://wiltodelta.com/projects/folderframe/`</a>
+  - [` App Store`](https://apps.apple.com/app/folderframe/id6846177929) <a href='https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/library.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/show.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `iphone` 
 - [Grain](https://github.com/w3ltyyy/Grain): Cinema for iPhone, iPad and Mac: TMDB catalog, your own Jackett, Prowlarr, Torznab or Stremio sources, a built-in torrent engine and a VLCKit player
   - <a href=https://grained.space>`https://grained.space`</a>
   -  <a href='https://raw.githubusercontent.com/w3ltyyy/Grain/main/docs/images/cover-en.webp'>`Screenshot 1`</a> 
@@ -2966,10 +2974,6 @@ https://newsapi.org/ — [back to top](#readme)
   - <a href=https://eeman1113.github.io/MacRemote/>`https://eeman1113.github.io/MacRemote/`</a>
   -  <a href='https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/media.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/trackpad.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/keyboard.jpg'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/controls.jpg'>`Screenshot 4`</a> 
   - `swift` `swiftui` `macos` 
-- [Minder](https://github.com/Mattbusel/minder): Focus timer with a pair of animated eyes that watch you work (body doubling), with goals, streaks, a Live Activity and widgets
-  - [` App Store`](https://apps.apple.com/app/id6813451929) <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/01_iPhone.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/02_iPhone.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/03_iPhone.png'>`Screenshot 3`</a> 
-  -  `2026` `swift` `swiftui` 
-  -  ☆`4` 
 - [Off Grid AI Mobile](https://github.com/off-grid-ai/OGAM): Chat with local LLMs, ask about photos, transcribe speech with Whisper and generate images with Stable Diffusion on the phone, offline, no account
   - [` App Store`](https://apps.apple.com/us/app/off-grid-local-ai/id6759299882) <a href='https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/text-gen.gif'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/image-gen.gif'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/off-grid-ai/OGAM/main/demo-gifs/vision.gif'>`Screenshot 3`</a> 
   -  `2026` `react-native` `typescript` `llm` `ai` 
@@ -3004,6 +3008,10 @@ https://newsapi.org/ — [back to top](#readme)
   - <a href=https://solomd.app>`https://solomd.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6762498874) <a href='https://solomd.app/v5/en/phone-editor.webp'>`Screenshot 1`</a>  <a href='https://solomd.app/v5/en/ipad-portrait.webp'>`Screenshot 2`</a> 
   - `rust` `tauri` `markdown` `iphone` `ipad` 
+- [Starkmode](https://github.com/torreyleonard/starkmode): Stream your Mac desktop to your iPhone or display glasses and control it by voice with ChatGPT Skydive
+  - <a href=https://torreyleonard.github.io/starkmode/>`https://torreyleonard.github.io/starkmode/`</a>
+  -  <a href='https://raw.githubusercontent.com/torreyleonard/starkmode/main/docs/media/voice.png'>`Screenshot 1`</a> 
+  - `swift` 
 - [ThumbFree](https://github.com/kabrapratik28/ThumbFree): Keyboard that types what you say in any app; speech recognition runs on the phone, so it works offline
   - [` App Store`](https://apps.apple.com/app/id6817631006) <a href='https://raw.githubusercontent.com/kabrapratik28/ThumbFree/main/docs/brand/common/readme/iphone-1-listening.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/kabrapratik28/ThumbFree/main/docs/brand/common/readme/iphone-2-typed.png'>`Screenshot 2`</a> 
   -  `2026` `swift` `swiftui` `coreml` 
@@ -3442,6 +3450,10 @@ https://joinmastodon.org — [back to top](#readme)
 [back to top](#readme) 
  
 
+- [Gubernos](https://github.com/old-bozman/gubernos-ios): Personal operating system: today's plan with one #1, habits, tasks, projects and goals, a daily reflection and a weekly review, kept as plain Markdown files in your iCloud Drive. Apple Watch app, optional AI
+  - <a href=https://gubernos.app>`https://gubernos.app`</a>
+  - [` App Store`](https://apps.apple.com/app/gubernos/id6825759260) <a href='https://gubernos.app/shots/iphone-today.png'>`Screenshot 1`</a>  <a href='https://gubernos.app/shots/iphone-protocol.png'>`Screenshot 2`</a>  <a href='https://gubernos.app/shots/iphone-inbox.png'>`Screenshot 3`</a>  <a href='https://gubernos.app/shots/watch-protocol.png'>`Screenshot 4`</a> 
+  - `swift` `swiftui` `javascript` 
 - [Habitica](https://github.com/HabitRPG/habitica-ios): Habit building & productivity
   - <a href=https://habitica.com/static/home>`https://habitica.com/static/home`</a>
   - [` App Store`](https://apps.apple.com/app/id994882113) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/bf/34/34/bf343412-6b20-bb34-9e7f-36311bc5ec45/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/51/40/88/514088ab-8a5c-b2fd-275d-d4edb1ab584a/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/c1/97/fb/c197fba5-e41d-6d6d-fac3-a196ce9e126e/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/39/40/dc/3940dcb3-3d49-a328-2926-c03f40f12594/pr_source.png/460x0w.jpg'>`Screenshot 4`</a> 
@@ -3554,6 +3566,9 @@ https://joinmastodon.org — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/notesnook-keep-notes-private/id1544027013) <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/1.jpg?raw=true'>`Screenshot 1`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/2.jpg?raw=true'>`Screenshot 2`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/3.jpg?raw=true'>`Screenshot 3`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/4.jpg?raw=true'>`Screenshot 4`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/5.jpg?raw=true'>`Screenshot 5`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/6.jpg?raw=true'>`Screenshot 6`</a>  <a href='https://github.com/streetwriters/notesnook/blob/master/fastlane/metadata/android/en-US/images/phoneScreenshots/7.jpg?raw=true'>`Screenshot 7`</a> 
   -  `2026` `react-native` 
   -  ☆`14982` 
+- [OpenNotes](https://github.com/mathnotes-app/OpenNotes): Free, local-first handwritten notes and PDF markup app for iPad and iPhone with Apple Pencil support, vector PDF export, and iCloud Drive sync
+  - [` App Store`](https://apps.apple.com/app/id6771224004) <a href='https://raw.githubusercontent.com/mathnotes-app/OpenNotes/main/docs/assets/handwritten-notes.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/mathnotes-app/OpenNotes/main/docs/assets/pdf-annotation.png'>`Screenshot 2`</a> 
+  - `react-native` `ipad` 
 - [OwnNotes](https://github.com/nks-hub/ownnotes): Nextcloud notes client with offline support, storing notes as Markdown files and categories as folders on your server.
   - <a href=https://ownnotes.nks-hub.cz/en/>`https://ownnotes.nks-hub.cz/en/`</a>
   -  <a href='https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-notes.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-editor.png'>`Screenshot 2`</a> 
@@ -3598,10 +3613,6 @@ https://joinmastodon.org — [back to top](#readme)
   -  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/c5/97/bc/c597bc2d-339c-8463-e7e7-f47fe7f6f770/mzl.uhkigexq.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/08/a6/aa/08a6aa5a-6a45-fcb0-5e75-c78fc2a10d67/mzl.ckjxbwfu.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple128/v4/8e/72/69/8e72696d-fae0-0f81-4868-aa281ba30866/mzl.ucpnawyo.png/460x0w.jpg'>`Screenshot 3`</a> 
   -  `2020` `swift` 
   -  ☆`528` 
-- [Minder](https://github.com/Mattbusel/minder): Focus timer with a pair of animated eyes that watch you work (body doubling), with goals, streaks, a Live Activity and widgets
-  - [` App Store`](https://apps.apple.com/app/id6813451929) <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/01_iPhone.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/02_iPhone.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Mattbusel/minder/main/fastlane/screenshots/en-US/03_iPhone.png'>`Screenshot 3`</a> 
-  -  `2026` `swift` `swiftui` 
-  -  ☆`4` 
 - [Pomosh](https://github.com/stevenselcuk/Pomosh-iOS-watchOS): Pomodoro Technique assistant
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/ac2f2230-23ad-4f7c-9625-862b365565d3'>`Screenshot 1`</a> 
   -  `2021` `swift` `swiftui` 
