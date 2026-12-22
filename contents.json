@@ -38370,6 +38370,30 @@
       ],
       "date_added": "Dec 22 2026",
       "suggested_by": "@dhyabi2"
+    }, 
+    {
+      "title": "Gubernos",
+      "category-ids": [
+        "tasks"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "javascript"
+      ],
+      "description": "Personal operating system: today's plan with one #1, habits, tasks, projects and goals, a daily reflection and a weekly review, kept as plain Markdown files in your iCloud Drive. Apple Watch app, optional AI",
+      "source": "https://github.com/old-bozman/gubernos-ios",
+      "itunes": "https://apps.apple.com/app/gubernos/id6825759260",
+      "homepage": "https://gubernos.app",
+      "license": "mit",
+      "screenshots": [
+        "https://gubernos.app/shots/iphone-today.png",
+        "https://gubernos.app/shots/iphone-protocol.png",
+        "https://gubernos.app/shots/iphone-inbox.png",
+        "https://gubernos.app/shots/watch-protocol.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@old-bozman"
     }
   ]
 }
