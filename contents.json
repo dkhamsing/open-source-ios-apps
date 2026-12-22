@@ -38397,6 +38397,25 @@
       ],
       "date_added": "Dec 21 2026",
       "suggested_by": "@old-bozman"
+    },
+    {
+      "title": "Local Ring",
+      "category-ids": [
+        "health"
+      ],
+      "description": "Sleep, readiness and activity from an Oura Ring 4 over Bluetooth, stored on the iPhone, with widgets",
+      "source": "https://github.com/nickwells01/LocalRing",
+      "license": "agpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "healthkit"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/nickwells01/LocalRing/main/docs/screenshots/sample-day.png"
+      ],
+      "date_added": "Dec 22 2026",
+      "suggested_by": "@nickwells01"
     }
   ]
 }
