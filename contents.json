@@ -35613,7 +35613,8 @@
       ],
       "tags": [
         "swift",
-        "swiftui"
+        "swiftui",
+        "archive"
       ],
       "description": "Focus timer with a pair of animated eyes that watch you work (body doubling), with goals, streaks, a Live Activity and widgets",
       "source": "https://github.com/Mattbusel/minder",
