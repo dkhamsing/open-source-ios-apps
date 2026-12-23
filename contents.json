@@ -38495,6 +38495,27 @@
       ],
       "date_added": "Dec 23 2026",
       "suggested_by": "@xcolwell"
+    },
+    {
+      "title": "Sleeve Price",
+      "category-ids": [
+        "scan"
+      ],
+      "description": "Photograph a vinyl record's cover or barcode to see the lowest price on Discogs for each pressing",
+      "source": "https://github.com/andreagrandi/sleeve-price",
+      "homepage": "https://www.sleeveprice.app",
+      "itunes": "https://apps.apple.com/app/id6848826272",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/andreagrandi/sleeve-price/master/screenshots/edited/01-camera-low-tide-radio.png",
+        "https://raw.githubusercontent.com/andreagrandi/sleeve-price/master/screenshots/05-result.png"
+      ],
+      "date_added": "Dec 23 2026",
+      "suggested_by": "@andreagrandi"
     }
   ]
 }
