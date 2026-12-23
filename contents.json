@@ -38474,6 +38474,27 @@
       ],
       "date_added": "Dec 22 2026",
       "suggested_by": "@AshwinRaghavendra"
+    },
+    {
+      "title": "URnetwork",
+      "category-ids": [
+        "security"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Decentralized VPN whose traffic exits through members' devices",
+      "source": "https://github.com/urnetwork/apple",
+      "homepage": "https://ur.io",
+      "itunes": "https://apps.apple.com/app/id6741000606",
+      "license": "mpl-2.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/67/1f/e2671f19-f372-c6c4-6dc7-3bcec3027d8e/urnetwork-iphone-preview-01.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/8c/e5/e88ce599-ad30-047a-eff4-a75bbee24197/urnetwork-iphone-preview-02.jpg/392x696bb.jpg"
+      ],
+      "date_added": "Dec 23 2026",
+      "suggested_by": "@xcolwell"
     }
   ]
 }
