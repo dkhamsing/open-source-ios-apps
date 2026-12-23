@@ -38081,14 +38081,12 @@
     {
       "title": "Rybbit Mobile",
       "category-ids": [
-        "developer",
-        "flutter"
+        "developer"
       ],
       "tags": [
-        "flutter",
-        "dart"
+        "flutter"
       ],
-      "description": "Unofficial client for Rybbit web analytics: dashboards, sessions, goals, funnels and Core Web Vitals of a self-hosted or cloud instance; sends anonymous usage statistics unless turned off in Settings",
+      "description": "Unofficial Rybbit analytics client for monitoring traffic, sessions, goals, funnels, and Core Web Vitals",
       "source": "https://github.com/nks-hub/rybbit-app",
       "license": "gpl-3.0",
       "screenshots": [
