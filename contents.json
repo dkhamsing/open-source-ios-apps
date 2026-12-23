@@ -377,6 +377,27 @@
   ],
   "projects": [
     {
+      "title": "iTalk",
+      "category-ids": [
+        "productivity",
+        "swiftui"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ai"
+      ],
+      "description": "Native SwiftUI AI client with Liquid Glass, shared voice and text conversations, local model support, and a self-hosted gateway for OpenAI-compatible APIs",
+      "source": "https://github.com/Almurat123/italk",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Almurat123/italk/main/docs/product/images/voice.jpg",
+        "https://raw.githubusercontent.com/Almurat123/italk/main/docs/product/images/chat.jpg"
+      ],
+      "date_added": "Dec 22 2026",
+      "suggested_by": "@Almurat123"
+    },
+    {
       "title": "OpenNotes",
       "category-ids": [
         "notes"
