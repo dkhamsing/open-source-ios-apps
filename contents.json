@@ -38230,17 +38230,14 @@
     {
       "title": "SoloMD",
       "category-ids": [
-        "notes",
         "productivity"
       ],
       "tags": [
-        "rust",
         "tauri",
-        "markdown",
-        "iphone",
-        "ipad"
+        "rust",
+        "markdown"
       ],
-      "description": "Local-first Markdown editor and personal knowledge workspace with live preview, lossless whole-note mindmap view, Excalidraw/tldraw whiteboards, free E2EE multi-device sync, and Pandoc-free export",
+      "description": "Local-first Markdown editor and knowledge workspace with live preview, mindmaps, whiteboards, encrypted sync, and multi-format export",
       "source": "https://github.com/zhitongblog/solomd",
       "itunes": "https://apps.apple.com/app/id6762498874",
       "homepage": "https://solomd.app",
