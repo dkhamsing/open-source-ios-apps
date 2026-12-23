@@ -38495,6 +38495,29 @@
       ],
       "date_added": "Dec 23 2026",
       "suggested_by": "@xcolwell"
+    },
+    {
+      "title": "ket",
+      "category-ids": [
+        "developer"
+      ],
+      "tags": [
+        "react-native",
+        "expo",
+        "typescript",
+        "ipad"
+      ],
+      "description": "Companion to the ket Mac app: start coding-agent tasks on your Mac, answer their permission prompts and plans, read the diffs and merge from your phone",
+      "source": "https://github.com/ketapp/ket/tree/main/mobile/app",
+      "homepage": "https://ketapp.dev/phone/",
+      "itunes": "https://apps.apple.com/app/id6840452830",
+      "license": "mit",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/32/a4/2932a451-e0b9-2bb5-9fff-3903aa8e2a5c/iphone-1-worktrees.png/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/4f/a3/fb4fa3bd-d9a4-4b62-2d86-c035cff875bf/iphone-2-permission.png/392x696bb.jpg"
+      ],
+      "date_added": "Dec 23 2026",
+      "suggested_by": "@ketapp"
     }
   ]
 }
