@@ -38465,6 +38465,27 @@
       ],
       "date_added": "Dec 22 2026",
       "suggested_by": "@nickwells01"
+    },
+    {
+      "title": "Kritado",
+      "category-ids": [
+        "tasks"
+      ],
+      "description": "Offline task planner and journal that links tasks to entries and groups entries into books",
+      "source": "https://github.com/AshwinRaghavendra/kritado",
+      "homepage": "https://ashwinraghavendra.github.io/kritado/",
+      "itunes": "https://apps.apple.com/app/kritado/id6837053131",
+      "license": "mpl-2.0",
+      "tags": [
+        "swift",
+        "javascript"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/AshwinRaghavendra/kritado/main/docs/screenshots/today-mobile.png",
+        "https://raw.githubusercontent.com/AshwinRaghavendra/kritado/main/docs/screenshots/calendar-mobile.png"
+      ],
+      "date_added": "Dec 22 2026",
+      "suggested_by": "@AshwinRaghavendra"
     }
   ]
 }
