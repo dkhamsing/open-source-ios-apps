@@ -38319,19 +38319,14 @@
     {
       "title": "Velorki",
       "category-ids": [
-        "location",
-        "fitness",
-        "flutter",
-        "apple-watch"
+        "location"
       ],
       "tags": [
         "flutter",
-        "dart",
         "swift",
-        "maplibre",
         "openstreetmap"
       ],
-      "description": "Bike route planner and ride recorder on OpenStreetMap data: routing, turn-by-turn navigation, maps and place search run offline on the phone, with Bluetooth sensors and an Apple Watch app. Also on Android and the web",
+      "description": "Offline bike route planner with turn-by-turn navigation, ride recording, OpenStreetMap maps, and Bluetooth sensor support",
       "source": "https://github.com/orkitec/velorki",
       "homepage": "https://velorki.com",
       "itunes": "https://apps.apple.com/app/id6816790504",
