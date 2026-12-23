@@ -38347,8 +38347,7 @@
     {
       "title": "Starkmode",
       "category-ids": [
-        "productivity",
-        "duo"
+        "productivity"
       ],
       "tags": [
         "swift"
