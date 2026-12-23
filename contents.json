@@ -377,6 +377,18 @@
   ],
   "projects": [
     {
+      "title": "ente Photos",
+      "category-ids": ["photo"],
+      "description": "End-to-end encrypted photo and video storage with automatic backup and sharing",
+      "source": "https://github.com/ente/ente",
+      "homepage": "https://ente.com",
+      "license": "agpl-3.0",
+      "stars": 31300,
+      "tags": ["flutter"],
+      "date_added": "2026-12-23",
+      "suggested_by": "@Zacarias-thequimo"
+    },
+    {
       "title": "iTalk",
       "category-ids": [
         "productivity"
