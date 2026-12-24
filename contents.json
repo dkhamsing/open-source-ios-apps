@@ -38537,21 +38537,19 @@
       "suggested_by": "@ketapp"
     },
     {
-      "title": "MASHINA",
+      "title": "Mashina",
       "category-ids": [
         "finance"
       ],
       "tags": [
-        "swift",
-        "uikit",
-        "wkwebview"
+        "swift"
       ],
-      "description": "Record fuel purchases, repairs and running costs for each car on your own MASHINA server",
+      "description": "Self-hosted vehicle maintenance tracker for fuel, mileage, repairs, and expenses",
       "source": "https://github.com/kosavan/mashina/tree/main/mobile/ios",
       "homepage": "https://kosavan.github.io/mashina/",
       "license": "mit",
       "screenshots": [
-        "https://raw.githubusercontent.com/kosavan/mashina/03459cb19ceda3829fa3ba1e0683d26a695fad1b/docs/assets/en/mashina-1.22.1-iphone-first-launch-en.png"
+        "https://raw.githubusercontent.com/kosavan/mashina/main/docs/assets/mashina-overview.png"
       ],
       "date_added": "Dec 24 2026",
       "suggested_by": "@kosavan"
