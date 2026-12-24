@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1839-green.svg) ![](https://img.shields.io/badge/Updated-December%2023,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1845-green.svg) ![](https://img.shields.io/badge/Updated-December%2024,%202026-lightgrey.svg)
 
 Jump to
 
@@ -777,6 +777,10 @@ Jump to
   -  <a href='https://github.com/Jasonette/Instagram-UI-example/raw/master/images/instagram.gif'>`Screenshot 1`</a> 
   -  `2022` `json` `javascript` 
   -  ☆`5220` 
+- [Ket](https://github.com/ketapp/ket/tree/main/mobile/app): Companion for Ket Mac, enabling remote coding-agent management, permission approvals, code reviews, and merging
+  - <a href=https://ketapp.dev/phone/>`https://ketapp.dev/phone/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6840452830) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/32/a4/2932a451-e0b9-2bb5-9fff-3903aa8e2a5c/iphone-1-worktrees.png/392x696bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/4f/a3/fb4fa3bd-d9a4-4b62-2d86-c035cff875bf/iphone-2-permission.png/392x696bb.jpg'>`Screenshot 2`</a> 
+  - `react-native` `typescript` 
 - [Matomo](https://github.com/matomo-org/matomo-mobile-2): Access analytics on the go (formerly Piwik)
   - [` App Store`](https://apps.apple.com/app/id737216887) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple118/v4/74/06/aa/7406aaa2-1913-c66a-3896-b1bcc6f48f23/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/15/71/51/1571512a-a119-11e5-e5c5-7ddc15528ec9/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/1b/5f/7e/1b5f7e20-5478-6d36-a8e9-6353a37d94e9/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/a0/0b/99/a00b99a7-cb8c-2e54-802b-e828743e22bb/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/85/3b/b4/853bb4b2-3317-17b1-5ed5-7a12a5be6ca6/pr_source.png/460x0w.jpg'>`Screenshot 5`</a> 
   -  `2026` `objc` 
@@ -1386,6 +1390,10 @@ File Management — [back to top](#readme)
   -  <a href='https://github.com/ViniciusDeep/InvestIQ/assets/32227073/5baff10f-a1d4-4f10-a0f3-ec54aaab6055'>`Screenshot 1`</a> 
   -  `2024` `swift` 
   -  ☆`1` 
+- [Mashina](https://github.com/kosavan/mashina/tree/main/mobile/ios): Self-hosted vehicle maintenance tracker for fuel, mileage, repairs, and expenses
+  - <a href=https://kosavan.github.io/mashina/>`https://kosavan.github.io/mashina/`</a>
+  -  <a href='https://raw.githubusercontent.com/kosavan/mashina/main/docs/assets/mashina-overview.png'>`Screenshot 1`</a> 
+  - `swift` 
 - [MoneyMate](https://github.com/tt1k/money-mate): Help you record income and expense
   -  <a href='https://github.com/tt1k/money-mate/blob/master/images/main.jpg?raw=true'>`Screenshot 1`</a> 
   -  `2024` `swift` 
@@ -1676,7 +1684,7 @@ File Management — [back to top](#readme)
   -  ☆`275` 
 - [Simon Tatham's Portable Puzzle Collection](https://github.com/ghewgill/puzzles): 38 single-player puzzle games
   - <a href=https://hewgill.com/puzzles/>`https://hewgill.com/puzzles/`</a>
-  - [` App Store`](https://apps.apple.com/app/simon-tathams-portable-puzzle/id622220631) <a href='https://hewgill.com/puzzles/screenshot-iphone4-1-200.png'>`Screenshot 1`</a>  <a href='https://hewgill.com/puzzles/screenshot-iphone4-2-200.png'>`Screenshot 2`</a>  <a href='https://hewgill.com/puzzles/screenshot-iphone4-3-200.png'>`Screenshot 3`</a>  <a href='https://hewgill.com/puzzles/screenshot-iphone4-4-200.png'>`Screenshot 4`</a> 
+  - [` App Store`](https://apps.apple.com/app/simon-tathams-puzzles/id622220631) <a href='https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-3.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-4.png'>`Screenshot 4`</a> 
   -  `2024` `objc` 
   -  ☆`225` 
 - [Swune](https://github.com/nicklockwood/Swune): Reimplementation of the Dune II RTS game
@@ -1820,6 +1828,10 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6758935726)
   -  `2026` `swift` `swiftui` `ipad` `healthkit` `widgetkit` `watchos` `ai` 
   -  ☆`568` 
+- [Gaal Health](https://github.com/soma-intelligence/gaal-health): Wellness app that analyzes Apple Health data to calculate sleep, recovery, strain, stress, and energy scores
+  -  <a href='https://raw.githubusercontent.com/soma-intelligence/prism/main/docs/images/screens/today.png'>`Screenshot 1`</a> 
+  -  `2026` `swift` `swiftui` 
+  -  ☆`14` 
 - [Go Cycling Tracker](https://github.com/AnthonyH93/GoCycling)
   - [` App Store`](https://apps.apple.com/app/go-cycling/id1565861313) <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/3.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/5.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/AnthonyH93/GoCycling/main/Screenshots/AppStoreVersion1_2_0/6.png'>`Screenshot 4`</a> 
   -  `2026` `swift` `swiftui` `mapkit` `core-data` 
@@ -1832,10 +1844,6 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   -  <a href='https://raw.githubusercontent.com/megabyte0x/healthykit/main/docs/assets/healthsync-onboarding.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` `healthkit` 
   -  ☆`19` 
-- [Karla Health](https://github.com/soma-intelligence/karla-health): Reads Apple Health and works out daily sleep, recovery, strain, stress and energy scores on the device, with a journal, planners, widgets and full data export; no account needed
-  -  <a href='https://raw.githubusercontent.com/soma-intelligence/prism/main/docs/images/screens/today.png'>`Screenshot 1`</a> 
-  -  `2026` `swift` `swiftui` `healthkit` `widget` 
-  -  ☆`7` 
 - [KFinder](https://github.com/robertwtucker/kfinderapp-ios): Promotes consistent Vitamin K intake and regular blood testing for warfarin users
   - <a href=https://kfinderapp.com>`https://kfinderapp.com`</a>
   - [` App Store`](https://apps.apple.com/app/kfinder/id6738031531) <a href='https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/assets/screenshots/home.png'>`Screenshot 1`</a> 
@@ -2195,6 +2203,10 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/muvis-music-visualizer/id1582324352) <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/0cb6a163-5169-4427-b831-ae07ae5641d7'>`Screenshot 1`</a> 
   -  `2025` `swift` `swiftui` `metal` `audio` `music` 
   -  ☆`17` 
+- [PagePilot](https://github.com/doublewater777/PagePilot): Hands-free ebook reader with Apple Watch-controlled page turning
+  - <a href=https://pagepilot.doublewaterapps.com/>`https://pagepilot.doublewaterapps.com/`</a>
+  - [` App Store`](https://apps.apple.com/app/pagepilot/id6760964443) <a href='https://pagepilot.doublewaterapps.com/assets/hero-study.jpg'>`Screenshot 1`</a>  <a href='https://pagepilot.doublewaterapps.com/assets/card-desk.jpg'>`Screenshot 2`</a>  <a href='https://pagepilot.doublewaterapps.com/assets/card-bedside.jpg'>`Screenshot 3`</a> 
+  - `swift` 
 - [Pictograph](https://github.com/MrAdamBoyd/Pictograph): Hide messages in images with steganography
   -  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple127/v4/4f/99/3c/4f993c14-e215-1e9e-0277-34b02ec222aa/pr_source.png/460x0w.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple127/v4/10/79/88/107988e0-fb27-96bf-c9dd-14bf092de0af/pr_source.png/460x0w.png'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple117/v4/15/86/bf/1586bf11-90d6-61ff-ac3d-0deb855b0276/pr_source.png/460x0w.png'>`Screenshot 3`</a> 
   -  `2021` `swift` 
@@ -2414,6 +2426,9 @@ Image, video, audio, reading — [back to top](#readme)
   -  <a href='https://raw.githubusercontent.com/iAlexander/Homepok/master/Screenshots.jpg'>`Screenshot 1`</a> 
   -  `2020` `swift` 
   -  ☆`8` 
+- [iOS Eras](https://github.com/haplollc/ios-eras): Interactive visual history of iPhone home screens, icons, docks, and buttons from 2007 to 2026
+  -  <a href='https://raw.githubusercontent.com/haplollc/ios-eras/main/media/home-screen-eras.gif'>`Screenshot 1`</a> 
+  - `swift` `swiftui` 
 - [Kiwix](https://github.com/kiwix/kiwix-apple): An offline reader for Wikipedia (& many other websites)
   - <a href=https://wiki.kiwix.org/wiki/Main_Page>`https://wiki.kiwix.org/wiki/Main_Page`</a>
   - [` App Store`](https://apps.apple.com/app/id997079563) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/c9/62/b5/c962b556-d941-76a6-1bf9-365b817c8539/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/6e/0b/8f/6e0b8fb9-99ec-7490-b13b-48972561f4a4/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/bf/82/f8/bf82f8db-130e-c6bf-cd08-b273679747f1/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/3e/a8/e6/3ea8e6c4-ca6a-b609-552e-6b46e218a0a1/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple113/v4/58/b9/bf/58b9bf1a-6ae9-6336-a823-60479de91825/pr_source.png/460x0w.jpg'>`Screenshot 5`</a> 
@@ -2536,6 +2551,11 @@ Mostly using https://giphy.com/ — [back to top](#readme)
 - [CosmicDaily](https://github.com/emrepbu/CosmicDaily): Explore NASA astronomy picture of the day and explanations
   - <a href=https://emrepbu.github.io/CosmicDaily/>`https://emrepbu.github.io/CosmicDaily/`</a>
   -  `2025` `swiftui` 
+- [Ente](https://github.com/ente/ente): End-to-end encrypted photo storage, two-factor authentication, and secure document management across devices
+  - <a href=https://ente.com>`https://ente.com`</a>
+  -  <a href='https://raw.githubusercontent.com/ente/ente/main/.github/assets/photos.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/ente/ente/main/.github/assets/auth.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/ente/ente/main/.github/assets/locker.png'>`Screenshot 3`</a> 
+  - `flutter` 
+  -  ☆`31300` 
 - [Find](https://github.com/aheze/OpenFind): Text search for images
   - [` App Store`](https://apps.apple.com/app/id1506500202) <a href='https://open.getfind.app/assets/Find.jpg'>`Screenshot 1`</a> 
   -  `2023` `swift` `swiftui` `realm` `camera` 
@@ -2613,6 +2633,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/sprite-pencil/id1437835952)
   -  `2026` `swift` 
   -  ☆`28` 
+- [TidyByte](https://github.com/YORDINDIA/tidybyte): Photo library cleaner for finding duplicates, blurry photos, screenshots, and large videos
+  - <a href=https://tidybyte.site>`https://tidybyte.site`</a>
+  - [` App Store`](https://apps.apple.com/app/id6775769763) <a href='https://raw.githubusercontent.com/YORDINDIA/tidybyte/main/docs/images/ios-01.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` 
 - [WeAre](https://github.com/SherlockQi/HeavenMemoirs): Augmented reality album
   - [` App Store`](https://apps.apple.com/app/weare/id1304227680) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/39/ae/1a/39ae1aa9-e91a-3cac-15b1-c19ee9c55001/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/08/ed/70/08ed70e4-49fe-bf83-ca97-c118a8148fb8/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/cc/89/c0/cc89c006-3110-42a5-5eab-a9c04176e774/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/66/83/e2/6683e207-07ca-7d2c-290f-11c1f1d55d71/pr_source.png/460x0w.jpg'>`Screenshot 4`</a> 
   -  `2020` `swift` `arkit` 
