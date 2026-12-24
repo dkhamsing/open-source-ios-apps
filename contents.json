@@ -26278,17 +26278,17 @@
       "description": "38 single-player puzzle games",
       "source": "https://github.com/ghewgill/puzzles",
       "homepage": "https://hewgill.com/puzzles/",
-      "itunes": "https://apps.apple.com/app/simon-tathams-portable-puzzle/id622220631",
+      "itunes": "https://apps.apple.com/app/simon-tathams-puzzles/id622220631",
       "license": "mit",
       "stars": 225,
       "tags": [
         "objc"
       ],
       "screenshots": [
-        "https://hewgill.com/puzzles/screenshot-iphone4-1-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-2-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-3-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-4-200.png"
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-1.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-2.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-3.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-4.png"
       ],
       "date_added": "Dec 5 2020",
       "suggested_by": "@NLZ",
@@ -38537,12 +38537,59 @@
       "suggested_by": "@ketapp"
     },
     {
-      "title": "ios-eras",
-      "category-ids": ["sample", "swiftui"],
-      "description": "Drag a ruler from 2007 to 2026 and watch the iPhone rebuild itself. Every home screen, dock, notch and one button, redrawn in SwiftUI.",
+      "title": "Mashina",
+      "category-ids": [
+        "finance"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Self-hosted vehicle maintenance tracker for fuel, mileage, repairs, and expenses",
+      "source": "https://github.com/kosavan/mashina/tree/main/mobile/ios",
+      "homepage": "https://kosavan.github.io/mashina/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/kosavan/mashina/main/docs/assets/mashina-overview.png"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@kosavan"
+    },
+    {
+      "title": "PagePilot",
+      "category-ids": [
+        "media"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Hands-free ebook reader with Apple Watch-controlled page turning",
+      "license": "bsd-3-clause",
+      "source": "https://github.com/doublewater777/PagePilot",
+      "homepage": "https://pagepilot.doublewaterapps.com/",
+      "itunes": "https://apps.apple.com/app/pagepilot/id6760964443",
+      "screenshots": [
+        "https://pagepilot.doublewaterapps.com/assets/hero-study.jpg",
+        "https://pagepilot.doublewaterapps.com/assets/card-desk.jpg",
+        "https://pagepilot.doublewaterapps.com/assets/card-bedside.jpg"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@doublewater777"
+    },
+    {
+      "title": "iOS Eras",
+      "category-ids": [
+        "content"
+      ],
+      "description": "Interactive visual history of iPhone home screens, icons, docks, and buttons from 2007 to 2026",
       "source": "https://github.com/haplollc/ios-eras",
       "license": "mit",
-      "tags": ["swift", "swiftui"],
+      "tags": [
+        "swift", 
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/haplollc/ios-eras/main/media/home-screen-eras.gif"
+      ],
       "date_added": "Dec 24 2026",
       "suggested_by": "@jaredcassoutt"
     }
