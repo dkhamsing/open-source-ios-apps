@@ -26278,17 +26278,17 @@
       "description": "38 single-player puzzle games",
       "source": "https://github.com/ghewgill/puzzles",
       "homepage": "https://hewgill.com/puzzles/",
-      "itunes": "https://apps.apple.com/app/simon-tathams-portable-puzzle/id622220631",
+      "itunes": "https://apps.apple.com/app/simon-tathams-puzzles/id622220631",
       "license": "mit",
       "stars": 225,
       "tags": [
         "objc"
       ],
       "screenshots": [
-        "https://hewgill.com/puzzles/screenshot-iphone4-1-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-2-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-3-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-4-200.png"
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-1.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-2.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-3.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-4.png"
       ],
       "date_added": "Dec 5 2020",
       "suggested_by": "@NLZ",
