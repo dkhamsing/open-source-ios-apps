@@ -377,6 +377,90 @@
   ],
   "projects": [
     {
+      "title": "Ente",
+      "category-ids": [
+        "photo"
+      ],
+      "description": "End-to-end encrypted photo storage, two-factor authentication, and secure document management across devices",
+      "source": "https://github.com/ente/ente",
+      "homepage": "https://ente.com",
+      "license": "agpl-3.0",
+      "stars": 31300,
+      "tags": [
+        "flutter"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/ente/ente/main/.github/assets/photos.png",
+        "https://raw.githubusercontent.com/ente/ente/main/.github/assets/auth.png",
+        "https://raw.githubusercontent.com/ente/ente/main/.github/assets/locker.png"
+      ],
+      "date_added": "2026-12-23",
+      "suggested_by": "@Zacarias-thequimo"
+    },
+    {
+      "title": "iTalk",
+      "category-ids": [
+        "productivity"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ai"
+      ],
+      "description": "AI chat client built with SwiftUI, featuring voice and text conversations, local models, and OpenAI-compatible APIs",
+      "source": "https://github.com/Almurat123/italk",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Almurat123/italk/main/docs/product/images/voice.jpg",
+        "https://raw.githubusercontent.com/Almurat123/italk/main/docs/product/images/chat.jpg"
+      ],
+      "date_added": "Dec 22 2026",
+      "suggested_by": "@Almurat123"
+    },
+    {
+      "title": "OpenNotes",
+      "category-ids": [
+        "notes"
+      ],
+      "tags": [
+        "react-native",
+        "ipad"
+      ],
+      "description": "Free, local-first handwritten notes and PDF markup app for iPad and iPhone with Apple Pencil support, vector PDF export, and iCloud Drive sync",
+      "source": "https://github.com/mathnotes-app/OpenNotes",
+      "itunes": "https://apps.apple.com/app/id6771224004",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mathnotes-app/OpenNotes/main/docs/assets/handwritten-notes.png",
+        "https://raw.githubusercontent.com/mathnotes-app/OpenNotes/main/docs/assets/pdf-annotation.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@markm39"
+    },
+    {
+      "title": "MacRemote",
+      "category-ids": [
+        "productivity"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "macos"
+      ],
+      "description": "Control your Mac remotely with a touchpad, keyboard, media controls, volume and system shortcuts over your local network",
+      "source": "https://github.com/Eeman1113/MacRemote",
+      "homepage": "https://eeman1113.github.io/MacRemote/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/media.jpg",
+        "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/trackpad.jpg",
+        "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/keyboard.jpg",
+        "https://raw.githubusercontent.com/Eeman1113/MacRemote/main/docs/assets/screenshots/controls.jpg"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@Eeman1113"
+    },
+    {
       "title": "BitMatch",
       "category-ids": [
         "file",
@@ -392,7 +476,9 @@
       "homepage": "https://testflight.apple.com/join/eYvCADyn",
       "license": "mit",
       "screenshots": [
-        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/validation/2026-09-20/screenshots/iphone-setup.png"
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/iphone-copy.png",
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/ipad-copy.png",
+        "https://raw.githubusercontent.com/BitmatchApp/Bitmatch/main/docs/screenshots/ipad-cart.png"
       ],
       "date_added": "Dec 9 2026",
       "suggested_by": "@mikecerisano"
@@ -26192,17 +26278,17 @@
       "description": "38 single-player puzzle games",
       "source": "https://github.com/ghewgill/puzzles",
       "homepage": "https://hewgill.com/puzzles/",
-      "itunes": "https://apps.apple.com/app/simon-tathams-portable-puzzle/id622220631",
+      "itunes": "https://apps.apple.com/app/simon-tathams-puzzles/id622220631",
       "license": "mit",
       "stars": 225,
       "tags": [
         "objc"
       ],
       "screenshots": [
-        "https://hewgill.com/puzzles/screenshot-iphone4-1-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-2-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-3-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-4-200.png"
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-1.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-2.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-3.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-4.png"
       ],
       "date_added": "Dec 5 2020",
       "suggested_by": "@NLZ",
@@ -33092,7 +33178,7 @@
         "swiftui"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/assets/kfinder-home.png"
+        "https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/assets/screenshots/home.png"
       ],
       "date_added": "Dec 15 2024",
       "suggested_by": "@robertwtucker",
@@ -33380,7 +33466,7 @@
       "category-ids": [
         "calculator"
       ],
-      "description": "Designed to easily calculate tips and split bills with a simple, intuitive interface",
+      "description": "A simple, elegant way to calculate tips and split bills.",
       "source": "https://github.com/csprasad/Mr-Tip",
       "license": "mit",
       "lang": "eng",
@@ -33388,8 +33474,8 @@
         "swift"
       ],
       "screenshots": [
-        "https://github.com/csprasad/Mr-Tip/raw/main/Mr.%20Tip/screenshots/light.png",
-        "https://github.com/csprasad/Mr-Tip/raw/main/Mr.%20Tip/screenshots/dark.png"
+        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/tip.png",
+        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/split.png"
       ],
       "date_added": "Apr 14 2025",
       "suggested_by": "@csprasad",
@@ -35543,7 +35629,8 @@
       ],
       "tags": [
         "swift",
-        "swiftui"
+        "swiftui",
+        "archive"
       ],
       "description": "Workout log for lifting: sets, personal records, a rest timer, plates math and progress charts",
       "source": "https://github.com/Mattbusel/ironbook",
@@ -35567,7 +35654,8 @@
       ],
       "tags": [
         "swift",
-        "swiftui"
+        "swiftui",
+        "archive"
       ],
       "description": "Focus timer with a pair of animated eyes that watch you work (body doubling), with goals, streaks, a Live Activity and widgets",
       "source": "https://github.com/Mattbusel/minder",
@@ -35590,7 +35678,8 @@
       ],
       "tags": [
         "swift",
-        "swiftui"
+        "swiftui",
+        "archive"
       ],
       "description": "Habit tracker with interactive Home Screen widgets, a year quilt per habit, streak freezes, quit-habit counters and Apple Health auto-complete",
       "source": "https://github.com/Mattbusel/chain",
@@ -35626,25 +35715,23 @@
       "suggested_by": "@mgiuditta"
     },
     {
-      "title": "Karla Health",
-      "description": "Reads Apple Health and works out daily sleep, recovery, strain, stress and energy scores on the device, with a journal, planners, widgets and full data export; no account needed",
+      "title": "Gaal Health",
+      "description": "Wellness app that analyzes Apple Health data to calculate sleep, recovery, strain, stress, and energy scores",
       "category-ids": [
         "health"
       ],
       "tags": [
         "swift",
-        "swiftui",
-        "healthkit",
-        "widget"
+        "swiftui"
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/soma-intelligence/prism/main/docs/images/screens/today.png"
       ],
-      "source": "https://github.com/soma-intelligence/karla-health",
+      "source": "https://github.com/soma-intelligence/gaal-health",
       "license": "agpl-3.0",
       "date_added": "Oct 19 2026",
       "suggested_by": "@QuentinCar0n",
-      "stars": 7,
+      "stars": 14,
       "updated": "2026-11-29 04:03:54 UTC"
     },
     {
@@ -37157,7 +37244,7 @@
         "swift",
         "swiftui",
         "ai",
-        "claude-code"
+        "claude-code", "archive"
       ],
       "description": "Client for Claude Code and pi running in a Mac's tmux session, showing each tmux window as a chat with approval and question cards or as the real terminal, connected directly to a bridge on the Mac with no relay server",
       "source": "https://github.com/munggo/antenna",
@@ -37213,12 +37300,6 @@
         "watchos",
         "openstreetmap api",
         "gpx"
-      ],
-      "screenshots": [
-        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/03-nearby-trails.webp",
-        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/05-recording-a-hike.webp",
-        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/08-draw-your-own-trail.webp",
-        "https://raw.githubusercontent.com/ZsomborRajki/OpenHikes/main/docs/images/watch-04-recording-from-the-wrist.webp"
       ],
       "date_added": "Dec 1 2026",
       "suggested_by": "@ZsomborRajki"
@@ -37686,7 +37767,189 @@
       "suggested_by": "@EminBudak"
     },
     {
-      "title": "TidyByte",
+      "title": "Platterhead",
+      "category-ids": [
+        "audio",
+        "media"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "music",
+        "carplay",
+        "watchos"
+      ],
+      "description": "Privacy-first music player for local files and 12 remote libraries, including Plex, Navidrome/Jellyfin, WebDAV and cloud drives, with CarPlay, Apple Watch and on-device BPM/key analysis",
+      "source": "https://github.com/johnarleyburns/parso-tonearm",
+      "itunes": "https://apps.apple.com/app/platterhead/id6787837058",
+      "homepage": "https://johnarleyburns.github.io/parso-tonearm/",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp",
+        "https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp"
+      ],
+      "date_added": "Dec 12 2026",
+      "suggested_by": "@johnarleyburns"
+    },
+    {
+      "title": "Bare Sudoku",
+      "category-ids": [
+        "game",
+        "apple-tv"
+      ],
+      "tags": [
+        "objc",
+        "c",
+        "ipad",
+        "macos",
+        "tvos",
+        "visionos"
+      ],
+      "description": "Sudoku with hints that explain the logic and name the technique, five levels and a daily puzzle; no ads, no tracking, no dependencies",
+      "source": "https://github.com/alparslandev/baresudoku",
+      "homepage": "https://baresudoku.com",
+      "itunes": "https://apps.apple.com/app/id6817510508",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/1-board.png",
+        "https://raw.githubusercontent.com/alparslandev/baresudoku/main/ios/store/3-hint.png"
+      ],
+      "date_added": "Dec 13 2026",
+      "suggested_by": "@alparslandev"
+    },
+    {
+      "title": "Dictate",
+      "category-ids": [
+        "productivity",
+        "extension"
+      ],
+      "description": "Dictation app and keyboard that transcribes speech and cleans it up into a tidy message on the phone, with no server or account",
+      "source": "https://github.com/satviksinha/dictate",
+      "itunes": "https://apps.apple.com/app/id6843225770",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "mlx",
+        "llm",
+        "foundation-models"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/56/fe/0956fec0-4d33-e0fc-8198-f5823bd8f985/01-on-device.png/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/71/d7/6d71d7cc-e34f-0abf-2431-224bfe519528/02-any-app.png/600x1300bb.jpg"
+      ],
+      "date_added": "Dec 10 2026",
+      "suggested_by": "@satviksinha"
+    },
+    {
+      "title": "OpenAthlete",
+      "category-ids": [
+        "fitness"
+      ],
+      "description": "Training platform for endurance athletes and coaches: season planning, structured workouts sent to the watch, activity analysis and training load",
+      "source": "https://github.com/openathleteorg/openathlete",
+      "itunes": "https://apps.apple.com/app/id6756783342",
+      "homepage": "https://openathlete.org",
+      "license": "agpl-3.0",
+      "tags": [
+        "capacitor",
+        "react",
+        "typescript"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/76/f6/81/76f681f1-6de8-d45b-a0d8-365765bf894b/iphone-6.9-01-today.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/87/8b/25/878b255c-7095-471d-3bc2-1ffceb03ad6e/iphone-6.9-02-calendar.png/320x480bb.jpg"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@tristanblt"
+    },
+    {
+      "title": "Med Herb Lens",
+      "category-ids": [
+        "education"
+      ],
+      "tags": [
+        "kotlin",
+        "ipad"
+      ],
+      "description": "Offline plant identification with 4,799 medicinal plants, plus training your own plant identifier on the phone; built with Kotlin Multiplatform and Compose Multiplatform",
+      "source": "https://github.com/trientran/oriental-herb-lens",
+      "homepage": "https://medherblens.com",
+      "itunes": "https://apps.apple.com/app/id6819173768",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/trientran/oriental-herb-lens/master/play-store-screenshots/phone-1-identify.png",
+        "https://raw.githubusercontent.com/trientran/oriental-herb-lens/master/play-store-screenshots/phone-5-train.png"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@trientran"
+    },
+    {
+      "title": "Listenjar",
+      "category-ids": [
+        "audio",
+        "video",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "podcast"
+      ],
+      "description": "Podcast app that plays YouTube videos too: watch, or turn the picture off and just listen, with chapters, transcripts and a sleep timer",
+      "source": "https://github.com/listenjar/app",
+      "homepage": "https://testflight.apple.com/join/HHHDHV2a",
+      "license": "mpl-2.0",
+      "screenshots": [
+        "https://github.com/user-attachments/assets/85834d54-3fa1-4c66-9fbb-253002c73b28",
+        "https://github.com/user-attachments/assets/d7427fa1-7ac7-46b3-939f-f2a3f9a742b9"
+      ],
+      "date_added": "Dec 12 2026",
+      "suggested_by": "@meoyawn"
+    },
+    {
+  "title": "Dubu AI",
+  "category-ids": [
+    "productivity"
+  ],
+  "tags": [
+    "swift",
+    "swiftui"
+  ],
+  "lang": "kor",
+  "description": "Draft polite Korean replies on device, extract key sentences from notices and compare unit prices",
+  "source": "https://github.com/dudqks0319-cpu/Kanana-Local-Assistant",
+  "screenshots": [
+    "https://raw.githubusercontent.com/dudqks0319-cpu/Kanana-Local-Assistant/main/media/preview.jpg"
+  ],
+  "license": "mit",
+  "date_added": "Dec 17 2026",
+  "suggested_by": "@dudqks0319-cpu"
+},
+    {
+      "title": "OwnTalk",
+      "category-ids": [
+        "communication",
+        "flutter"
+      ],
+      "tags": [
+        "flutter",
+        "dart",
+        "nextcloud"
+      ],
+      "description": "Chat and video-calling client for Nextcloud Talk with several accounts and offline history",
+      "source": "https://github.com/nks-hub/nks-nextcloud-talk",
+      "itunes": "https://apps.apple.com/app/owntalk/id6805831712",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-conversations.png",
+        "https://raw.githubusercontent.com/nks-hub/nks-nextcloud-talk/main/docs/screenshots/phone-chat.png"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@lukyrys"
+    },
+    {
+      "title": "Hand-Me-Down Cameras",
       "category-ids": [
         "photo"
       ],
@@ -37695,7 +37958,651 @@
         "swiftui",
         "ipad"
       ],
-      "description": "Swipe through your photo library to keep or delete, then clear duplicates, blurry shots, screenshots and large videos; analysis stays on device",
+      "description": "Shoot with a 3D point-and-shoot, disposable or instant camera and sort the prints in a drawer. On iPhone Duo, open the phone to see your prints. Public TestFlight beta.",
+      "source": "https://github.com/mikecerisano/hand-me-down",
+      "homepage": "https://handmedown.camera/",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/pink-compact.jpg",
+        "https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/drawer.jpg",
+        "https://raw.githubusercontent.com/mikecerisano/hand-me-down/main/docs/screenshots/instant.jpg"
+      ],
+      "date_added": "Dec 15 2026",
+      "suggested_by": "@mikecerisano"
+    },
+    {
+      "title": "Hermes Conduit",
+      "category-ids": [
+        "developer",
+        "apple-watch",
+        "swiftui"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad",
+        "ai"
+      ],
+      "description": "Independent client for a self-hosted Hermes agent on iPhone, iPad and Apple Watch: chat with your bots, approve commands, talk to them live, and get a call when a job finishes",
+      "source": "https://github.com/kaishi00/hermes-conduit",
+      "homepage": "https://hermesconduit.app",
+      "itunes": "https://apps.apple.com/app/hermes-conduit/id6790977764",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/voice.webp",
+        "https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-speaking.webp",
+        "https://raw.githubusercontent.com/kaishi00/hermes-conduit/main/docs/media/watch-approval.webp"
+      ],
+      "date_added": "Dec 15 2026",
+      "suggested_by": "@kaishi00"
+    },
+    {
+  "title": "OpenHoop",
+  "category-ids": ["fitness"],
+  "description": "For WHOOP 5.0 and MG bands that reads the band over Bluetooth and works out sleep, readiness, training load and stress on the phone, with no account or server",
+  "source": "https://github.com/DarioDML/OpenHoop",
+  "license": "gpl-3.0",
+  "tags": ["react-native", "expo", "typescript", "bluetooth"],
+  "screenshots": ["https://raw.githubusercontent.com/DarioDML/OpenHoop/master/assets/screenshots/today.png"],
+  "date_added": "Dec 16 2026",
+  "suggested_by": "@DarioDML"
+},
+    {
+      "title": "Foldertone",
+      "category-ids": [
+        "audio"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "music"
+      ],
+      "description": "Turns a folder in Files or iCloud Drive into a playlist that follows changes, with MP3, FLAC and ALAC, shuffle, repeat and background playback",
+      "source": "https://github.com/wiltodelta/foldertone",
+      "homepage": "https://wiltodelta.com/projects/foldertone/",
+      "itunes": "https://apps.apple.com/app/id6835675011",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/library.png",
+        "https://raw.githubusercontent.com/wiltodelta/foldertone/main/screenshots/player.png"
+      ],
+      "date_added": "Dec 15 2026",
+      "suggested_by": "@wiltodelta"
+    },
+    {
+      "title": "P-Pass",
+      "category-ids": [
+        "photo"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "photokit",
+        "storekit2"
+      ],
+      "description": "Copies photos, 4K videos, and Live Photos straight to plain folders on your Mac or Windows computer over local Wi-Fi, with verified disk checks before freeing up phone storage",
+      "source": "https://github.com/hawkeye-xb/P-Pass",
+      "homepage": "https://p-pass.hawkeye-xb.com/",
+      "itunes": "https://apps.apple.com/app/id6822143047",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/hawkeye-xb/P-Pass/main/docs/images/mobile-timeline.png"
+      ],
+      "date_added": "Dec 17 2026",
+      "suggested_by": "@690591397"
+    },
+    {
+      "title": "Duality VPN",
+      "category-ids": [
+        "security"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "network-extension",
+        "xray"
+      ],
+      "description": "VPN client that can send traffic for your own country outside the tunnel, so local banking and government apps keep working",
+      "source": "https://github.com/dualityvpn/ios",
+      "homepage": "https://dualityvpn.io",
+      "itunes": "https://apps.apple.com/app/id6752567973",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/5a/c5/5f5ac518-51a4-8833-30fc-771e391bd1a8/01-en.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/13/c7/1313c731-8be9-776b-36e2-8edf74df2f4a/02-en.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/83/62/4083622b-4a83-5856-dd3e-1e6c79079ef6/03-en.jpg/392x696bb.jpg"
+      ],
+      "date_added": "Dec 17 2026",
+      "suggested_by": "@tbasics"
+    },
+    {
+      "title": "RunView",
+      "category-ids": [
+        "widget"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "widgetkit",
+        "healthkit"
+      ],
+      "description": "StandBy widget that shows today's running record from HealthKit next to tomorrow morning's weather",
+      "source": "https://github.com/MIINGIJANG/RunView",
+      "homepage": "https://miingijang.github.io/RunView/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/MIINGIJANG/RunView/main/docs/assets/demo-iphone.webp"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@MIINGIJANG"
+    },
+    {
+      "title": "Rybbit Mobile",
+      "category-ids": [
+        "developer"
+      ],
+      "tags": [
+        "flutter"
+      ],
+      "description": "Unofficial Rybbit analytics client for monitoring traffic, sessions, goals, funnels, and Core Web Vitals",
+      "source": "https://github.com/nks-hub/rybbit-app",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/dashboard_en.png",
+        "https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/analytics_en.png"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@lukyrys"
+    },
+    {
+      "title": "ShowUI",
+      "category-ids": [
+        "education"
+      ],
+      "description": "Learn SwiftUI through interactive lessons and hands-on demonstrations.",
+      "source": "https://github.com/csprasad/ShowUI",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "learning"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/csprasad/showui/main/gifs/home.gif",
+        "https://raw.githubusercontent.com/csprasad/showui/main/gifs/animation.gif",
+        "https://raw.githubusercontent.com/csprasad/showui/main/gifs/sfSymbol.gif"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@csprasad"
+    },
+    {
+      "title": "OwnNotes",
+      "category-ids": [
+        "notes"
+      ],
+      "tags": [
+        "flutter",
+        "nextcloud",
+        "markdown"
+      ],
+      "description": "Nextcloud notes client with offline support, storing notes as Markdown files and categories as folders on your server.",
+      "source": "https://github.com/nks-hub/ownnotes",
+      "homepage": "https://ownnotes.nks-hub.cz/en/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-notes.png",
+        "https://raw.githubusercontent.com/nks-hub/ownnotes/main/docs/screenshots/en/mobile-editor.png"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@lukyrys"
+    },
+    {
+      "title": "Superagent",
+      "category-ids": [
+        "developer"
+      ],
+      "description": "Follow, steer and answer the coding agents (Claude Code, Codex, Antigravity) running on your Mac, end-to-end encrypted through an open-source relay.",
+      "source": "https://github.com/pungme/superagent-ios",
+      "itunes": "https://apps.apple.com/app/id6806598776",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://superagent.computer/phone-app.png",
+        "https://superagent.computer/ipad-app.png"
+      ],
+      "date_added": "Dec 19 2026",
+      "suggested_by": "@pungme"
+    },
+    {
+      "title": "Pockterm",
+      "category-ids": [
+        "terminal"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ssh",
+        "sftp",
+        "mosh",
+        "ipad"
+      ],
+      "description": "SSH and mosh client with tmux reconnect, SFTP, port forwarding, Secure Enclave keys, and a full-screen terminal on video glasses or an external display; no account, no tracking",
+      "source": "https://github.com/jhancock1975/pockterm",
+      "itunes": "https://apps.apple.com/app/id6789968094",
+      "homepage": "https://pockterm.com",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/f3/53/4bf35335-7ec6-8a29-aae5-a62953e49e9c/shot-glasses-en-US.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/77/81/d27781d7-d22b-c85d-79a7-16112ae2b9c9/shot-en-1-live-theme-switch.png/320x480bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/d6/6f/d4d66f0f-1171-f4d4-e894-3f7ad0efb3c7/shot-en-2-terminal-theme.png/320x480bb.jpg"
+      ],
+      "date_added": "Dec 18 2026",
+      "suggested_by": "@jhancock1975"
+    },
+    {
+      "title": "Earnline",
+      "category-ids": [
+        "finance"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "swiftdata"
+      ],
+      "description": "Local-first income ledger for independent work, with amounts, clients, projects and payment status, and optional sync between your own devices",
+      "source": "https://github.com/Piwqust/earnline",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/Piwqust/earnline/main/docs/screenshots/readme/ios-ledger.png",
+        "https://raw.githubusercontent.com/Piwqust/earnline/main/docs/screenshots/readme/ios-composer.png"
+      ],
+      "date_added": "Dec 19 2026",
+      "suggested_by": "@Piwqust"
+    },
+    {
+      "title": "Gleeman",
+      "category-ids": [
+        "audio"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "iphone"
+      ],
+      "description": "Audiobook player for DRM-free files that keeps the sentence you just heard as a highlight, with read along and CarPlay",
+      "source": "https://github.com/gvdb-dev/gleeman",
+      "itunes": "https://apps.apple.com/app/gleeman/id6845535564",
+      "homepage": "https://gleemanapp.com",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://gleemanapp.com/img/1-player.jpg",
+        "https://gleemanapp.com/img/2-marks.jpg",
+        "https://gleemanapp.com/img/3-reading.jpg"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@gemglobalventures"
+    },
+    {
+      "title": "SoloMD",
+      "category-ids": [
+        "productivity"
+      ],
+      "tags": [
+        "tauri",
+        "rust",
+        "markdown"
+      ],
+      "description": "Local-first Markdown editor and knowledge workspace with live preview, mindmaps, whiteboards, encrypted sync, and multi-format export",
+      "source": "https://github.com/zhitongblog/solomd",
+      "itunes": "https://apps.apple.com/app/id6762498874",
+      "homepage": "https://solomd.app",
+      "license": "mit",
+      "screenshots": [
+        "https://solomd.app/v5/en/phone-editor.webp",
+        "https://solomd.app/v5/en/ipad-portrait.webp"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@zhitongblog"
+    },
+    {
+      "title": "Instagram-replica",
+      "category-ids": [
+        "clone"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Unofficial Instagram clone built with SwiftUI, featuring Stories, Reels, a floating tab bar, and offline local messaging",
+      "source": "https://github.com/MqMrMqR/Instagram-replica",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/MqMrMqR/Instagram-replica/main/Preview/Home.png",
+        "https://raw.githubusercontent.com/MqMrMqR/Instagram-replica/main/Preview/Inbox.png",
+        "https://raw.githubusercontent.com/MqMrMqR/Instagram-replica/main/Preview/Profile.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@MqMrMqR"
+    },
+    {
+      "title": "Keen for iOS",
+      "category-ids": [
+        "game"
+      ],
+      "tags": [
+        "cpp",
+        "objc"
+      ],
+      "description": "Unofficial iPhone and iPad port of Commander Genius, playing Commander Keen 1 to 6 and Keen Dreams, with touch controls. Needs the games' own files",
+      "source": "https://github.com/sithewok13-dev/Commander-Genius",
+      "homepage": "https://sithewok13-dev.github.io/keen/",
+      "license": "gpl-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen4-shadowlands.png",
+        "https://raw.githubusercontent.com/sithewok13-dev/Commander-Genius/ios/docs/ios/screenshots/keen6-action.png"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@sithewok13-dev"
+    },
+    {
+      "title": "Dark Forces for iOS",
+      "category-ids": [
+        "game"
+      ],
+      "tags": [
+        "c",
+        "cpp",
+        "objc"
+      ],
+      "description": "Unofficial iPhone and iPad port of The Force Engine, playing Star Wars: Dark Forces (the Remaster with its HD graphics, or the original), with touch controls. Needs your own copy of the game",
+      "source": "https://github.com/sithewok13-dev/TheForceEngine",
+      "homepage": "https://sithewok13-dev.github.io/dark-forces/",
+      "license": "gpl-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/dark-trooper.jpg",
+        "https://raw.githubusercontent.com/sithewok13-dev/TheForceEngine/ios/docs/ios/screenshots/talay-stormtroopers.jpg"
+      ],
+      "date_added": "Dec 9 2026",
+      "suggested_by": "@sithewok13-dev"
+    },
+    {
+      "title": "Velorki",
+      "category-ids": [
+        "location"
+      ],
+      "tags": [
+        "flutter",
+        "swift",
+        "openstreetmap"
+      ],
+      "description": "Offline bike route planner with turn-by-turn navigation, ride recording, OpenStreetMap maps, and Bluetooth sensor support",
+      "source": "https://github.com/orkitec/velorki",
+      "homepage": "https://velorki.com",
+      "itunes": "https://apps.apple.com/app/id6816790504",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://velorki.com/screenshots/en/light-volt/planner.webp",
+        "https://velorki.com/screenshots/en/light-volt/navigation.webp",
+        "https://velorki.com/screenshots/en/light-volt/cyclemap.webp"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@steffen-roemer"
+    },
+    {
+      "title": "Starkmode",
+      "category-ids": [
+        "productivity"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Stream your Mac desktop to your iPhone or display glasses and control it by voice with ChatGPT Skydive",
+      "source": "https://github.com/torreyleonard/starkmode",
+      "homepage": "https://torreyleonard.github.io/starkmode/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/torreyleonard/starkmode/main/docs/media/voice.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@torreyleonard"
+    },
+    {
+      "title": "Folderframe",
+      "category-ids": [
+        "video"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "iphone"
+      ],
+      "description": "Turns a folder in Files or iCloud Drive into a video library, groups episodes by season and resumes playback where you left off",
+      "source": "https://github.com/wiltodelta/folderframe",
+      "itunes": "https://apps.apple.com/app/folderframe/id6846177929",
+      "homepage": "https://wiltodelta.com/projects/folderframe/",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/library.png",
+        "https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/show.png"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@wiltodelta"
+    },
+    {
+      "title": "Outlayr",
+      "category-ids": [
+        "finance"
+      ],
+      "description": "Local-first expense tracker, budget app, and subscription tracker with natural-language, voice, and receipt logging across 165 currencies",
+      "source": "https://github.com/tryoutlayr/outlayr",
+      "itunes": "https://apps.apple.com/app/id6801652978",
+      "homepage": "https://tryoutlayr.com",
+      "tags": [
+        "react-native",
+        "expo",
+        "typescript"
+      ],
+      "license": "gpl-3.0",
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@danestves"
+    },
+    {
+      "title": "Natrium",
+      "category-ids": [
+        "cryptocurrency"
+      ],
+      "tags": [
+        "flutter",
+        "dart"
+      ],
+      "description": "Wallet for the Nano (XNO) cryptocurrency: feeless, near-instant transfers, biometric lock, contacts and representative changes",
+      "source": "https://github.com/appditto/natrium_wallet_flutter",
+      "itunes": "https://apps.apple.com/app/natrium/id1451425707",
+      "homepage": "https://natrium.io",
+      "license": "mit",
+      "screenshots": [
+        "https://natrium.io/assets/natrium-themes.jpg"
+      ],
+      "date_added": "Dec 22 2026",
+      "suggested_by": "@dhyabi2"
+    }, 
+    {
+      "title": "Gubernos",
+      "category-ids": [
+        "tasks"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "javascript"
+      ],
+      "description": "Personal operating system: today's plan with one #1, habits, tasks, projects and goals, a daily reflection and a weekly review, kept as plain Markdown files in your iCloud Drive. Apple Watch app, optional AI",
+      "source": "https://github.com/old-bozman/gubernos-ios",
+      "itunes": "https://apps.apple.com/app/gubernos/id6825759260",
+      "homepage": "https://gubernos.app",
+      "license": "mit",
+      "screenshots": [
+        "https://gubernos.app/shots/iphone-today.png",
+        "https://gubernos.app/shots/iphone-protocol.png",
+        "https://gubernos.app/shots/iphone-inbox.png",
+        "https://gubernos.app/shots/watch-protocol.png"
+      ],
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@old-bozman"
+    },
+    {
+      "title": "Local Ring",
+      "category-ids": [
+        "health"
+      ],
+      "description": "Sleep, readiness and activity from an Oura Ring 4 over Bluetooth, stored on the iPhone, with widgets",
+      "source": "https://github.com/nickwells01/LocalRing",
+      "license": "agpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "healthkit"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/nickwells01/LocalRing/main/docs/screenshots/sample-day.png"
+      ],
+      "date_added": "Dec 22 2026",
+      "suggested_by": "@nickwells01"
+    },
+    {
+      "title": "Kritado",
+      "category-ids": [
+        "tasks"
+      ],
+      "description": "Offline task planner and journal that links tasks to entries and groups entries into books",
+      "source": "https://github.com/AshwinRaghavendra/kritado",
+      "homepage": "https://ashwinraghavendra.github.io/kritado/",
+      "itunes": "https://apps.apple.com/app/kritado/id6837053131",
+      "license": "mpl-2.0",
+      "tags": [
+        "swift",
+        "javascript"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/AshwinRaghavendra/kritado/main/docs/screenshots/today-mobile.png",
+        "https://raw.githubusercontent.com/AshwinRaghavendra/kritado/main/docs/screenshots/calendar-mobile.png"
+      ],
+      "date_added": "Dec 22 2026",
+      "suggested_by": "@AshwinRaghavendra"
+    },
+    {
+      "title": "URnetwork",
+      "category-ids": [
+        "security"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Decentralized VPN whose traffic exits through members' devices",
+      "source": "https://github.com/urnetwork/apple",
+      "homepage": "https://ur.io",
+      "itunes": "https://apps.apple.com/app/id6741000606",
+      "license": "mpl-2.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e2/67/1f/e2671f19-f372-c6c4-6dc7-3bcec3027d8e/urnetwork-iphone-preview-01.jpg/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e8/8c/e5/e88ce599-ad30-047a-eff4-a75bbee24197/urnetwork-iphone-preview-02.jpg/392x696bb.jpg"
+      ],
+      "date_added": "Dec 23 2026",
+      "suggested_by": "@xcolwell"
+    },
+    {
+      "title": "Ket",
+      "category-ids": [
+        "developer"
+      ],
+      "tags": [
+        "react-native",
+        "typescript"
+      ],
+      "description": "Companion for Ket Mac, enabling remote coding-agent management, permission approvals, code reviews, and merging",
+      "source": "https://github.com/ketapp/ket/tree/main/mobile/app",
+      "homepage": "https://ketapp.dev/phone/",
+      "itunes": "https://apps.apple.com/app/id6840452830",
+      "license": "mit",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/32/a4/2932a451-e0b9-2bb5-9fff-3903aa8e2a5c/iphone-1-worktrees.png/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/4f/a3/fb4fa3bd-d9a4-4b62-2d86-c035cff875bf/iphone-2-permission.png/392x696bb.jpg"
+      ],
+      "date_added": "Dec 23 2026",
+      "suggested_by": "@ketapp"
+    },
+    {
+      "title": "Mashina",
+      "category-ids": [
+        "finance"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Self-hosted vehicle maintenance tracker for fuel, mileage, repairs, and expenses",
+      "source": "https://github.com/kosavan/mashina/tree/main/mobile/ios",
+      "homepage": "https://kosavan.github.io/mashina/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/kosavan/mashina/main/docs/assets/mashina-overview.png"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@kosavan"
+    },
+    {
+      "title": "PagePilot",
+      "category-ids": [
+        "media"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Hands-free ebook reader with Apple Watch-controlled page turning",
+      "license": "bsd-3-clause",
+      "source": "https://github.com/doublewater777/PagePilot",
+      "homepage": "https://pagepilot.doublewaterapps.com/",
+      "itunes": "https://apps.apple.com/app/pagepilot/id6760964443",
+      "screenshots": [
+        "https://pagepilot.doublewaterapps.com/assets/hero-study.jpg",
+        "https://pagepilot.doublewaterapps.com/assets/card-desk.jpg",
+        "https://pagepilot.doublewaterapps.com/assets/card-bedside.jpg"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@doublewater777"
+    },
+    {
+      "title": "iOS Eras",
+      "category-ids": [
+        "content"
+      ],
+      "description": "Interactive visual history of iPhone home screens, icons, docks, and buttons from 2007 to 2026",
+      "source": "https://github.com/haplollc/ios-eras",
+      "license": "mit",
+      "tags": [
+        "swift", 
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/haplollc/ios-eras/main/media/home-screen-eras.gif"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@jaredcassoutt"
+    },
+    {
+      "title": "TidyByte",
+       "category-ids": [
+        "photo"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Photo library cleaner for finding duplicates, blurry photos, screenshots, and large videos",
       "source": "https://github.com/YORDINDIA/tidybyte",
       "itunes": "https://apps.apple.com/app/id6775769763",
       "homepage": "https://tidybyte.site",
