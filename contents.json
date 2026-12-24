@@ -38574,6 +38574,24 @@
       ],
       "date_added": "Dec 24 2026",
       "suggested_by": "@doublewater777"
+    },
+    {
+      "title": "iOS Eras",
+      "category-ids": [
+        "content"
+      ],
+      "description": "Interactive visual history of iPhone home screens, icons, docks, and buttons from 2007 to 2026",
+      "source": "https://github.com/haplollc/ios-eras",
+      "license": "mit",
+      "tags": [
+        "swift", 
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/haplollc/ios-eras/main/media/home-screen-eras.gif"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@jaredcassoutt"
     }
   ]
 }
