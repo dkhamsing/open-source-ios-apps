@@ -38592,6 +38592,26 @@
       ],
       "date_added": "Dec 24 2026",
       "suggested_by": "@jaredcassoutt"
+    },
+    {
+      "title": "TidyByte",
+       "category-ids": [
+        "photo"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Photo library cleaner for finding duplicates, blurry photos, screenshots, and large videos",
+      "source": "https://github.com/YORDINDIA/tidybyte",
+      "itunes": "https://apps.apple.com/app/id6775769763",
+      "homepage": "https://tidybyte.site",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/YORDINDIA/tidybyte/main/docs/images/ios-01.png"
+      ],
+      "date_added": "Dec 13 2026",
+      "suggested_by": "@saksham1991999"
     }
   ]
 }
