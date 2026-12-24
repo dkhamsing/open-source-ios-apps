@@ -38535,6 +38535,29 @@
       ],
       "date_added": "Dec 23 2026",
       "suggested_by": "@ketapp"
+    },
+    {
+      "title": "PagePilot",
+      "category-ids": [
+        "media"
+      ],
+      "tags": [
+        "swift",
+        "iphone",
+        "ipad"
+      ],
+      "description": "Hands-free ebook reader — turn pages with Apple Watch on iPhone, iPad, and Mac",
+      "license": "bsd-3",
+      "source": "https://github.com/doublewater777/PagePilot",
+      "homepage": "https://pagepilot.doublewaterapps.com/",
+      "itunes": "https://apps.apple.com/app/pagepilot/id6760964443",
+      "screenshots": [
+        "https://pagepilot.doublewaterapps.com/assets/hero-study.jpg",
+        "https://pagepilot.doublewaterapps.com/assets/card-desk.jpg",
+        "https://pagepilot.doublewaterapps.com/assets/card-bedside.jpg"
+      ],
+      "date_added": "Wed Dec 24 12:10:00 2026 +0000",
+      "suggested_by": "@doublewater777"
     }
   ]
 }
