@@ -38535,6 +38535,16 @@
       ],
       "date_added": "Dec 23 2026",
       "suggested_by": "@ketapp"
+    },
+    {
+      "title": "ios-eras",
+      "category-ids": ["sample", "swiftui"],
+      "description": "Drag a ruler from 2007 to 2026 and watch the iPhone rebuild itself. Every home screen, dock, notch and one button, redrawn in SwiftUI.",
+      "source": "https://github.com/haplollc/ios-eras",
+      "license": "mit",
+      "tags": ["swift", "swiftui"],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@jaredcassoutt"
     }
   ]
 }
