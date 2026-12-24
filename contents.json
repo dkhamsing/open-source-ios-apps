@@ -377,14 +377,23 @@
   ],
   "projects": [
     {
-      "title": "ente Photos",
-      "category-ids": ["photo"],
-      "description": "End-to-end encrypted photo and video storage with automatic backup and sharing",
+      "title": "Ente",
+      "category-ids": [
+        "photo"
+      ],
+      "description": "End-to-end encrypted photo storage, two-factor authentication, and secure document management across devices",
       "source": "https://github.com/ente/ente",
       "homepage": "https://ente.com",
       "license": "agpl-3.0",
       "stars": 31300,
-      "tags": ["flutter"],
+      "tags": [
+        "flutter"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/ente/ente/main/.github/assets/photos.png",
+        "https://raw.githubusercontent.com/ente/ente/main/.github/assets/auth.png",
+        "https://raw.githubusercontent.com/ente/ente/main/.github/assets/locker.png"
+      ],
       "date_added": "2026-12-23",
       "suggested_by": "@Zacarias-thequimo"
     },
