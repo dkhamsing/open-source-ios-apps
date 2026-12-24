@@ -377,6 +377,27 @@
   ],
   "projects": [
     {
+      "title": "Ente",
+      "category-ids": [
+        "photo"
+      ],
+      "description": "End-to-end encrypted photo storage, two-factor authentication, and secure document management across devices",
+      "source": "https://github.com/ente/ente",
+      "homepage": "https://ente.com",
+      "license": "agpl-3.0",
+      "stars": 31300,
+      "tags": [
+        "flutter"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/ente/ente/main/.github/assets/photos.png",
+        "https://raw.githubusercontent.com/ente/ente/main/.github/assets/auth.png",
+        "https://raw.githubusercontent.com/ente/ente/main/.github/assets/locker.png"
+      ],
+      "date_added": "2026-12-23",
+      "suggested_by": "@Zacarias-thequimo"
+    },
+    {
       "title": "iTalk",
       "category-ids": [
         "productivity"
@@ -26257,17 +26278,17 @@
       "description": "38 single-player puzzle games",
       "source": "https://github.com/ghewgill/puzzles",
       "homepage": "https://hewgill.com/puzzles/",
-      "itunes": "https://apps.apple.com/app/simon-tathams-portable-puzzle/id622220631",
+      "itunes": "https://apps.apple.com/app/simon-tathams-puzzles/id622220631",
       "license": "mit",
       "stars": 225,
       "tags": [
         "objc"
       ],
       "screenshots": [
-        "https://hewgill.com/puzzles/screenshot-iphone4-1-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-2-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-3-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-4-200.png"
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-1.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-2.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-3.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-4.png"
       ],
       "date_added": "Dec 5 2020",
       "suggested_by": "@NLZ",
@@ -35694,25 +35715,23 @@
       "suggested_by": "@mgiuditta"
     },
     {
-      "title": "Karla Health",
-      "description": "Reads Apple Health and works out daily sleep, recovery, strain, stress and energy scores on the device, with a journal, planners, widgets and full data export; no account needed",
+      "title": "Gaal Health",
+      "description": "Wellness app that analyzes Apple Health data to calculate sleep, recovery, strain, stress, and energy scores",
       "category-ids": [
         "health"
       ],
       "tags": [
         "swift",
-        "swiftui",
-        "healthkit",
-        "widget"
+        "swiftui"
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/soma-intelligence/prism/main/docs/images/screens/today.png"
       ],
-      "source": "https://github.com/soma-intelligence/karla-health",
+      "source": "https://github.com/soma-intelligence/gaal-health",
       "license": "agpl-3.0",
       "date_added": "Oct 19 2026",
       "suggested_by": "@QuentinCar0n",
-      "stars": 7,
+      "stars": 14,
       "updated": "2026-11-29 04:03:54 UTC"
     },
     {
@@ -38495,6 +38514,104 @@
       ],
       "date_added": "Dec 23 2026",
       "suggested_by": "@xcolwell"
+    },
+    {
+      "title": "Ket",
+      "category-ids": [
+        "developer"
+      ],
+      "tags": [
+        "react-native",
+        "typescript"
+      ],
+      "description": "Companion for Ket Mac, enabling remote coding-agent management, permission approvals, code reviews, and merging",
+      "source": "https://github.com/ketapp/ket/tree/main/mobile/app",
+      "homepage": "https://ketapp.dev/phone/",
+      "itunes": "https://apps.apple.com/app/id6840452830",
+      "license": "mit",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/32/a4/2932a451-e0b9-2bb5-9fff-3903aa8e2a5c/iphone-1-worktrees.png/392x696bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/4f/a3/fb4fa3bd-d9a4-4b62-2d86-c035cff875bf/iphone-2-permission.png/392x696bb.jpg"
+      ],
+      "date_added": "Dec 23 2026",
+      "suggested_by": "@ketapp"
+    },
+    {
+      "title": "Mashina",
+      "category-ids": [
+        "finance"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Self-hosted vehicle maintenance tracker for fuel, mileage, repairs, and expenses",
+      "source": "https://github.com/kosavan/mashina/tree/main/mobile/ios",
+      "homepage": "https://kosavan.github.io/mashina/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/kosavan/mashina/main/docs/assets/mashina-overview.png"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@kosavan"
+    },
+    {
+      "title": "PagePilot",
+      "category-ids": [
+        "media"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Hands-free ebook reader with Apple Watch-controlled page turning",
+      "license": "bsd-3-clause",
+      "source": "https://github.com/doublewater777/PagePilot",
+      "homepage": "https://pagepilot.doublewaterapps.com/",
+      "itunes": "https://apps.apple.com/app/pagepilot/id6760964443",
+      "screenshots": [
+        "https://pagepilot.doublewaterapps.com/assets/hero-study.jpg",
+        "https://pagepilot.doublewaterapps.com/assets/card-desk.jpg",
+        "https://pagepilot.doublewaterapps.com/assets/card-bedside.jpg"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@doublewater777"
+    },
+    {
+      "title": "iOS Eras",
+      "category-ids": [
+        "content"
+      ],
+      "description": "Interactive visual history of iPhone home screens, icons, docks, and buttons from 2007 to 2026",
+      "source": "https://github.com/haplollc/ios-eras",
+      "license": "mit",
+      "tags": [
+        "swift", 
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/haplollc/ios-eras/main/media/home-screen-eras.gif"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@jaredcassoutt"
+    },
+    {
+      "title": "TidyByte",
+       "category-ids": [
+        "photo"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Photo library cleaner for finding duplicates, blurry photos, screenshots, and large videos",
+      "source": "https://github.com/YORDINDIA/tidybyte",
+      "itunes": "https://apps.apple.com/app/id6775769763",
+      "homepage": "https://tidybyte.site",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/YORDINDIA/tidybyte/main/docs/images/ios-01.png"
+      ],
+      "date_added": "Dec 13 2026",
+      "suggested_by": "@saksham1991999"
     },
     {
       "title": "Sleeve Price",
