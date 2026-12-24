@@ -38509,17 +38509,15 @@
       "suggested_by": "@xcolwell"
     },
     {
-      "title": "ket",
+      "title": "Ket",
       "category-ids": [
         "developer"
       ],
       "tags": [
         "react-native",
-        "expo",
-        "typescript",
-        "ipad"
+        "typescript"
       ],
-      "description": "Companion to the ket Mac app: start coding-agent tasks on your Mac, answer their permission prompts and plans, read the diffs and merge from your phone",
+      "description": "Companion for Ket Mac, enabling remote coding-agent management, permission approvals, code reviews, and merging",
       "source": "https://github.com/ketapp/ket/tree/main/mobile/app",
       "homepage": "https://ketapp.dev/phone/",
       "itunes": "https://apps.apple.com/app/id6840452830",
