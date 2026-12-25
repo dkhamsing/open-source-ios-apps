@@ -38712,6 +38712,28 @@
       ],
       "date_added": "Dec 25 2026",
       "suggested_by": "@zwsn"
+    },
+    {
+      "title": "Quiet Grid",
+      "category-ids": [
+        "game"
+      ],
+      "description": "Calm logic and word puzzles, including Sudoku, Nonogram, Minesweeper and Word Search, playable offline with no ads, account or tracking",
+      "source": "https://github.com/lendl/quiet-grid",
+      "itunes": "https://apps.apple.com/app/id6838225931",
+      "license": "gpl-3.0",
+      "tags": [
+        "kotlin",
+        "kotlin-multiplatform",
+        "compose-multiplatform",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/screenshots/ios/en-US/iphone-02-games.png",
+        "https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/screenshots/ios/en-US/iphone-03-sudoku-play.png"
+      ],
+      "date_added": "Dec 25 2026",
+      "suggested_by": "@lendl"
     }
   ]
 }
