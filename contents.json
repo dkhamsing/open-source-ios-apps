@@ -38633,6 +38633,28 @@
       ],
       "date_added": "Dec 23 2026",
       "suggested_by": "@andreagrandi"
+    },
+    {
+      "title": "PulsHealth",
+      "category-ids": [
+        "health"
+      ],
+      "description": "Export Apple Health data to CSV or JSON, or sync it to your own PostgreSQL database",
+      "source": "https://github.com/PulsHealth/pulshealth",
+      "homepage": "https://pulshealth.com",
+      "itunes": "https://apps.apple.com/app/id6757657354",
+      "license": "apache-2.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "healthkit"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/PulsHealth/pulshealth/main/docs/images/app/explore.png",
+        "https://raw.githubusercontent.com/PulsHealth/pulshealth/main/docs/images/app/export.png"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@smwade"
     }
   ]
 }
