@@ -38751,6 +38751,11 @@
         "swift",
         "swiftui"
       ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/78/09/6378095b-f91e-a0d6-b042-712bcb6f0e89/iPhone_17_Pro_Max-01Meetings.png/230x499bb.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/50/fd/f950fd67-311a-4cb6-d9c3-7a965cd6327c/iPhone_17_Pro_Max-03Transcript.png/230x499bb.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/8b/34/6f8b3405-dec2-fe72-8fe3-f58b05ef2636/iPhone_17_Pro_Max-04Summary.png/230x499bb.webp"
+      ],
       "date_added": "Dec 25 2026",
       "suggested_by": "@carlosmazzei"
     }
