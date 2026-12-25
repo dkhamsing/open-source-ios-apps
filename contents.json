@@ -38735,6 +38735,24 @@
       ],
       "date_added": "Dec 25 2026",
       "suggested_by": "@lendl"
+    },
+    {
+      "title": "Kurn",
+      "category-ids": [
+        "productivity",
+        "notes",
+        "apple-watch"
+      ],
+      "description": "Record meetings, transcribe audio, identify speakers and generate summaries with on-device processing options",
+      "source": "https://github.com/carlosmazzei/Kurn",
+      "itunes": "https://apps.apple.com/app/id6804278920",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "date_added": "Dec 25 2026",
+      "suggested_by": "@carlosmazzei"
     }
   ]
 }
