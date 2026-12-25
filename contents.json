@@ -25786,14 +25786,15 @@
       "updated": "2026-10-22 14:08:52 UTC"
     },
     {
-      "title": "Alfresco secure content management",
+      "title": "Alfresco",
       "category-ids": [
         "misc"
       ],
       "tags": [
         "objc",
-        "ipad"
+        "archive"
       ],
+      "description": "Accesses, uploads, synchronizes, and shares corporate documents through content management servers, including offline access",
       "screenshots": [
         "https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/2ecea54f-5b91-44e3-945a-cd47d0c34334"
       ],
