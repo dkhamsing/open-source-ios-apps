@@ -38655,6 +38655,24 @@
       ],
       "date_added": "Dec 24 2026",
       "suggested_by": "@smwade"
+    },
+    {
+      "title": "Rotblock",
+      "category-ids": [
+        "productivity"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Screen time limits and focus blocks built on Apple's Screen Time APIs, with no account required",
+      "source": "https://github.com/n1mroozi/rotblock",
+      "itunes": "https://apps.apple.com/us/app/rotblock-focus-better/id6761025524",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/60/c6/e660c675-5039-3cd7-05bf-3b23d97a8646/sim1.png/460x996bb-60.jpg"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@n1mroozi"
     }
   ]
 }
