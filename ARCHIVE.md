@@ -30,6 +30,7 @@ This is an archive of the [main list](https://github.com/dkhamsing/open-source-i
 - [Alarm](https://github.com/ChrisChares/swift-alarm)
 - [AlarmClock](https://github.com/robbiehanson/AlarmClock)
 - [AlcatrazTour](https://github.com/haranicle/AlcatrazTour)
+- [Alfresco](https://github.com/Alfresco/alfresco-ios-app)
 - [Alien Blue](https://github.com/alienblue/AlienBlue)
 - [Alienblast](https://github.com/etamity/AlienBlast)
 - [AlohaGIF](https://github.com/michaello/Aloha)

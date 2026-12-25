@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1845-green.svg) ![](https://img.shields.io/badge/Updated-December%2024,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1851-green.svg) ![](https://img.shields.io/badge/Updated-December%2025,%202026-lightgrey.svg)
 
 Jump to
 
@@ -822,6 +822,10 @@ Jump to
 - [Rybbit Mobile](https://github.com/nks-hub/rybbit-app): Unofficial Rybbit analytics client for monitoring traffic, sessions, goals, funnels, and Core Web Vitals
   -  <a href='https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/dashboard_en.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/nks-hub/rybbit-app/master/screenshots/analytics_en.png'>`Screenshot 2`</a> 
   - `flutter` 
+- [Signa](https://github.com/zwsn/Signa): On-device iOS IPA signer built with SwiftUI and zsign, with local loopback OTA install, AltStore v2 sources, and EN/ZH/AR RTL support
+  - <a href=https://udidsign.com/guides/signa-ios-open-source-ipa-signer-guide>`https://udidsign.com/guides/signa-ios-open-source-ipa-signer-guide`</a>
+  -  <a href='https://raw.githubusercontent.com/zwsn/Signa/main/.github/assets/showcase-light.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` 
 - [StackConnect](https://github.com/r1b2ns/stack-connect): Manage App Store Connect, Firebase, GitHub, GitLab and Azure DevOps from iPhone and iPad: versions and App Review submissions, TestFlight, customer reviews, Remote Config, pull request reviews, CI/CD pipelines and 2FA codes, with keys kept in the Keychain and no server in between
   - <a href=https://r1b2ns.github.io/stack-connect/>`https://r1b2ns.github.io/stack-connect/`</a>
   - [` App Store`](https://apps.apple.com/app/id6761390987) <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/r1b2ns/stack-connect/master/fastlane/screenshots/en-US/iPhone_6.5_6.png'>`Screenshot 3`</a> 
@@ -1664,6 +1668,9 @@ File Management — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/quadrim/id6804034367) <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/01-main.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/02-bramble.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/04-cube.png'>`Screenshot 3`</a> 
   -  `2026` `flutter` `dart` 
   -  ☆`3` 
+- [Quiet Grid](https://github.com/lendl/quiet-grid): Calm logic and word puzzles, including Sudoku, Nonogram, Minesweeper and Word Search, playable offline with no ads, account or tracking
+  - [` App Store`](https://apps.apple.com/app/id6838225931) <a href='https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/screenshots/ios/en-US/iphone-02-games.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/screenshots/ios/en-US/iphone-03-sudoku-play.png'>`Screenshot 2`</a> 
+  - `kotlin` `kotlin-multiplatform` `compose-multiplatform` `ipad` 
 - [Raze for iOS](https://github.com/sithewok13-dev/Raze-iOS-): Unofficial iPhone and iPad port of Raze, playing Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and PowerSlave, with touch controls. Needs your own copies of the games
   - <a href=https://sithewok13-dev.github.io/raze/>`https://sithewok13-dev.github.io/raze/`</a>
   -  <a href='https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/duke-classic-hud.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/blood-tommygun.jpg'>`Screenshot 2`</a> 
@@ -1818,6 +1825,10 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   -  <a href='https://user-images.githubusercontent.com/4723115/154331528-8cf655bc-dac4-433d-a521-9179324f9188.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` `tca` `combine` 
   -  ☆`124` 
+- [FitKiku](https://github.com/kiku-jw/fitkiku): Review daily step counts and sleep summaries from Apple Health and choose whether to share them with a compatible agent
+  - <a href=https://kikuai.dev/fitkiku/>`https://kikuai.dev/fitkiku/`</a>
+  - [` App Store`](https://apps.apple.com/us/app/fitkiku/id6801516904) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/fa/0d/44fa0d61-c5b2-a7d6-ec7e-ede9c6a86bfe/01-health-bridge.jpg/320x480bb.jpg'>`Screenshot 1`</a> 
+  - `swift` `swiftui` 
 - [FoodVisionAI (NadY Diet)](https://github.com/UniversalSDK/FoodVisionAI-iOS): AI food vision & calorie tracker with Bento UI, intermittent fasting timer, and Apple HealthKit integration
   - <a href=https://nady.iqtest.pp.ua>`https://nady.iqtest.pp.ua`</a>
   - [` App Store`](https://apps.apple.com/app/id6740164035) <a href='https://raw.githubusercontent.com/UniversalSDK/FoodVisionAI-iOS/main/Assets/nady_demo.jpg'>`Screenshot 1`</a> 
@@ -1849,8 +1860,8 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/kfinder/id6738031531) <a href='https://raw.githubusercontent.com/robertwtucker/kfinderapp-ios/master/assets/screenshots/home.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`4` 
-- [Local Ring](https://github.com/nickwells01/LocalRing): Sleep, readiness and activity from an Oura Ring 4 over Bluetooth, stored on the iPhone, with widgets
-  -  <a href='https://raw.githubusercontent.com/nickwells01/LocalRing/main/docs/screenshots/sample-day.png'>`Screenshot 1`</a> 
+- [Local Ring](https://github.com/localringapp/LocalRing): Sleep, readiness and activity from an Oura Ring 4 over Bluetooth, stored on the iPhone, with widgets
+  -  <a href='https://raw.githubusercontent.com/localringapp/LocalRing/main/docs/screenshots/sample-day.png'>`Screenshot 1`</a> 
   - `swift` `swiftui` `healthkit` 
 - [Migraine Log](https://gitlab.com/mglog/org.zerodogg.migraineLog): A headache diary that respects your privacy
   - <a href=https://migrainelog.zerodogg.org>`https://migrainelog.zerodogg.org`</a>
@@ -1901,6 +1912,10 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/pulse-your-micro-journal/id6759242390)
   -  `2026` `swift` `swiftdata` `cloudkit` 
   -  ☆`16` 
+- [PulsHealth](https://github.com/PulsHealth/pulshealth): Export Apple Health data to CSV or JSON, or sync it to your own PostgreSQL database
+  - <a href=https://pulshealth.com>`https://pulshealth.com`</a>
+  - [` App Store`](https://apps.apple.com/app/id6757657354) <a href='https://raw.githubusercontent.com/PulsHealth/pulshealth/main/docs/images/app/explore.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/PulsHealth/pulshealth/main/docs/images/app/export.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `healthkit` 
 - [Rise — Sleep Companion](https://github.com/VladimirBrejcha/Rise): Smart Personal Sleep Schedule App. Reimagine your mornings with Rise, your personal smart sleep companion! Tailor your own sleep schedule, wake up serenely to gentle nature sounds, and track your progress seamlessly.
   - <a href=https://rise.vladimirbrejcha.com/>`https://rise.vladimirbrejcha.com/`</a>
   - [` App Store`](https://apps.apple.com/app/rise-sleep-companion/id6451386327) <a href='https://github.com/VladimirBrejcha/Rise/assets/44097057/f680e08c-2c2b-4293-a1cd-2bd342f284b0'>`Screenshot 1`</a> 
@@ -3025,6 +3040,9 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/posato/id6812237585) <a href='https://raw.githubusercontent.com/dees91/posato/main/.github/assets/step-websites.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `kotlin` `kotlin-multiplatform` `compose-multiplatform` `cloudkit` 
   -  ☆`6` 
+- [Rotblock](https://github.com/n1mroozi/rotblock): Screen time limits and focus blocks built on Apple's Screen Time APIs, with no account required
+  - [` App Store`](https://apps.apple.com/us/app/rotblock-focus-better/id6761025524) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/60/c6/e660c675-5039-3cd7-05bf-3b23d97a8646/sim1.png/460x996bb-60.jpg'>`Screenshot 1`</a> 
+  - `swift` 
 - [Rushi](https://github.com/hooosberg/Rushi): Buddhist toolkit — Diamond/Heart Sutra reader (9 languages), 108-bead mala counter, sutra calligraphy. Scriptures CC0 public domain.
   - [` App Store`](https://apps.apple.com/us/app/rushi-sutra-mala-meditation/id6766074713) <a href='https://raw.githubusercontent.com/hooosberg/Rushi/main/posters/sheet-en.webp'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` `swiftdata` `ipad` `multilingual` 
@@ -3228,6 +3246,10 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/scan-now/id1660940489)
   -  `2026` `swift` `swiftui` `visionkit` `pdf` `productivity` `ipad` 
   -  ☆`65` 
+- [Sleeve Price](https://github.com/andreagrandi/sleeve-price): Photograph a vinyl record's cover or barcode to see the lowest price on Discogs for each pressing
+  - <a href=https://www.sleeveprice.app>`https://www.sleeveprice.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6848826272) <a href='https://raw.githubusercontent.com/andreagrandi/sleeve-price/master/screenshots/edited/01-camera-low-tide-radio.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/andreagrandi/sleeve-price/master/screenshots/05-result.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
 - [ZBar Barcode Reader](https://sourceforge.net/projects/zbar/): A comprehensive barcode reader
   - `objc` 
 ## Security 
@@ -3744,10 +3766,6 @@ https://joinmastodon.org — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/5-calls/id1202558609) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple128/v4/82/86/9a/82869afe-dccb-3e52-b00b-91ba0f19e614/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/bc/47/35/bc473541-4b25-9efb-157b-e45af89e6888/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple128/v4/fa/4b/32/fa4b326d-188d-2bae-63e5-72c10647b241/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/01/b0/9c/01b09cf3-32b2-6ea5-eebb-bcf30dcead43/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/9e/f2/1e/9ef21e03-3269-dae2-3f02-25950320e786/pr_source.png/460x0w.jpg'>`Screenshot 5`</a> 
   -  `2026` `swift` `pantry` 
   -  ☆`168` 
-- [Alfresco secure content management](https://github.com/Alfresco/alfresco-ios-app)
-  -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/2ecea54f-5b91-44e3-945a-cd47d0c34334'>`Screenshot 1`</a> 
-  -  `2024` `objc` `ipad` 
-  -  ☆`47` 
 - [AltStore](https://github.com/altstoreio/AltStore): An alternate App Store, no jailbreak required
   - <a href=https://altstore.io>`https://altstore.io`</a>
   -  <a href='https://user-images.githubusercontent.com/4723115/206248971-116cb695-f580-45db-be46-e3a908d6b776.jpeg'>`Screenshot 1`</a> 
