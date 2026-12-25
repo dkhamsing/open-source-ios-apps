@@ -38673,6 +38673,25 @@
       ],
       "date_added": "Dec 20 2026",
       "suggested_by": "@n1mroozi"
+    },
+    {
+      "title": "Signa",
+      "category-ids": [
+        "developer"
+      ],
+      "description": "On-device iOS IPA signer built with SwiftUI and zsign, with local loopback OTA install, AltStore v2 sources, and EN/ZH/AR RTL support",
+      "source": "https://github.com/zwsn/Signa",
+      "homepage": "https://udidsign.com/guides/signa-ios-open-source-ipa-signer-guide",
+      "license": "gpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/zwsn/Signa/main/.github/assets/showcase-light.png"
+      ],
+      "date_added": "Dec 25 2026",
+      "suggested_by": "@zwsn"
     }
   ]
 }
