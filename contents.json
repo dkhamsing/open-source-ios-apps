@@ -26278,17 +26278,17 @@
       "description": "38 single-player puzzle games",
       "source": "https://github.com/ghewgill/puzzles",
       "homepage": "https://hewgill.com/puzzles/",
-      "itunes": "https://apps.apple.com/app/simon-tathams-portable-puzzle/id622220631",
+      "itunes": "https://apps.apple.com/app/simon-tathams-puzzles/id622220631",
       "license": "mit",
       "stars": 225,
       "tags": [
         "objc"
       ],
       "screenshots": [
-        "https://hewgill.com/puzzles/screenshot-iphone4-1-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-2-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-3-200.png",
-        "https://hewgill.com/puzzles/screenshot-iphone4-4-200.png"
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-1.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-2.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-3.png",
+        "https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-4.png"
       ],
       "date_added": "Dec 5 2020",
       "suggested_by": "@NLZ",
@@ -38535,6 +38535,144 @@
       ],
       "date_added": "Dec 23 2026",
       "suggested_by": "@ketapp"
+    },
+    {
+      "title": "Mashina",
+      "category-ids": [
+        "finance"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Self-hosted vehicle maintenance tracker for fuel, mileage, repairs, and expenses",
+      "source": "https://github.com/kosavan/mashina/tree/main/mobile/ios",
+      "homepage": "https://kosavan.github.io/mashina/",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/kosavan/mashina/main/docs/assets/mashina-overview.png"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@kosavan"
+    },
+    {
+      "title": "PagePilot",
+      "category-ids": [
+        "media"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Hands-free ebook reader with Apple Watch-controlled page turning",
+      "license": "bsd-3-clause",
+      "source": "https://github.com/doublewater777/PagePilot",
+      "homepage": "https://pagepilot.doublewaterapps.com/",
+      "itunes": "https://apps.apple.com/app/pagepilot/id6760964443",
+      "screenshots": [
+        "https://pagepilot.doublewaterapps.com/assets/hero-study.jpg",
+        "https://pagepilot.doublewaterapps.com/assets/card-desk.jpg",
+        "https://pagepilot.doublewaterapps.com/assets/card-bedside.jpg"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@doublewater777"
+    },
+    {
+      "title": "iOS Eras",
+      "category-ids": [
+        "content"
+      ],
+      "description": "Interactive visual history of iPhone home screens, icons, docks, and buttons from 2007 to 2026",
+      "source": "https://github.com/haplollc/ios-eras",
+      "license": "mit",
+      "tags": [
+        "swift", 
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/haplollc/ios-eras/main/media/home-screen-eras.gif"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@jaredcassoutt"
+    },
+    {
+      "title": "TidyByte",
+       "category-ids": [
+        "photo"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Photo library cleaner for finding duplicates, blurry photos, screenshots, and large videos",
+      "source": "https://github.com/YORDINDIA/tidybyte",
+      "itunes": "https://apps.apple.com/app/id6775769763",
+      "homepage": "https://tidybyte.site",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/YORDINDIA/tidybyte/main/docs/images/ios-01.png"
+      ],
+      "date_added": "Dec 13 2026",
+      "suggested_by": "@saksham1991999"
+    },
+    {
+      "title": "Sleeve Price",
+      "category-ids": [
+        "scan"
+      ],
+      "description": "Photograph a vinyl record's cover or barcode to see the lowest price on Discogs for each pressing",
+      "source": "https://github.com/andreagrandi/sleeve-price",
+      "homepage": "https://www.sleeveprice.app",
+      "itunes": "https://apps.apple.com/app/id6848826272",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/andreagrandi/sleeve-price/master/screenshots/edited/01-camera-low-tide-radio.png",
+        "https://raw.githubusercontent.com/andreagrandi/sleeve-price/master/screenshots/05-result.png"
+      ],
+      "date_added": "Dec 23 2026",
+      "suggested_by": "@andreagrandi"
+    },
+    {
+      "title": "PulsHealth",
+      "category-ids": [
+        "health"
+      ],
+      "description": "Export Apple Health data to CSV or JSON, or sync it to your own PostgreSQL database",
+      "source": "https://github.com/PulsHealth/pulshealth",
+      "homepage": "https://pulshealth.com",
+      "itunes": "https://apps.apple.com/app/id6757657354",
+      "license": "apache-2.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "healthkit"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/PulsHealth/pulshealth/main/docs/images/app/explore.png",
+        "https://raw.githubusercontent.com/PulsHealth/pulshealth/main/docs/images/app/export.png"
+      ],
+      "date_added": "Dec 24 2026",
+      "suggested_by": "@smwade"
+    },
+    {
+      "title": "Rotblock",
+      "category-ids": [
+        "productivity"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Screen time limits and focus blocks built on Apple's Screen Time APIs, with no account required",
+      "source": "https://github.com/n1mroozi/rotblock",
+      "itunes": "https://apps.apple.com/us/app/rotblock-focus-better/id6761025524",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e6/60/c6/e660c675-5039-3cd7-05bf-3b23d97a8646/sim1.png/460x996bb-60.jpg"
+      ],
+      "date_added": "Dec 20 2026",
+      "suggested_by": "@n1mroozi"
     },
     {
       "title": "Signa",

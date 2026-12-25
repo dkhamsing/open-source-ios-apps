@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **397** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **400** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -429,6 +429,10 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/ivim/id1266544660) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple118/v4/6c/f0/84/6cf08431-01bb-aacb-27f2-bcc769a8511e/pr_source.png/230x0w.jpg'>`Screenshot 1`</a> 
   -  `2020` `c` `vim-script` 
   -  ☆`646` 
+- [Ket](https://github.com/ketapp/ket/tree/main/mobile/app): Companion for Ket Mac, enabling remote coding-agent management, permission approvals, code reviews, and merging
+  - <a href=https://ketapp.dev/phone/>`https://ketapp.dev/phone/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6840452830) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/32/a4/2932a451-e0b9-2bb5-9fff-3903aa8e2a5c/iphone-1-worktrees.png/392x696bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/fb/4f/a3/fb4fa3bd-d9a4-4b62-2d86-c035cff875bf/iphone-2-permission.png/392x696bb.jpg'>`Screenshot 2`</a> 
+  - `react-native` `typescript` 
 - [Matomo](https://github.com/matomo-org/matomo-mobile-2): Access analytics on the go (formerly Piwik)
   - [` App Store`](https://apps.apple.com/app/id737216887) <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple118/v4/74/06/aa/7406aaa2-1913-c66a-3896-b1bcc6f48f23/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/15/71/51/1571512a-a119-11e5-e5c5-7ddc15528ec9/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple128/v4/1b/5f/7e/1b5f7e20-5478-6d36-a8e9-6353a37d94e9/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/a0/0b/99/a00b99a7-cb8c-2e54-802b-e828743e22bb/pr_source.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/85/3b/b4/853bb4b2-3317-17b1-5ed5-7a12a5be6ca6/pr_source.png/460x0w.jpg'>`Screenshot 5`</a> 
   -  `2026` `objc` 
@@ -939,7 +943,7 @@ File Management — [back to top](#readme)
   -  ☆`275` 
 - [Simon Tatham's Portable Puzzle Collection](https://github.com/ghewgill/puzzles): 38 single-player puzzle games
   - <a href=https://hewgill.com/puzzles/>`https://hewgill.com/puzzles/`</a>
-  - [` App Store`](https://apps.apple.com/app/simon-tathams-portable-puzzle/id622220631) <a href='https://hewgill.com/puzzles/screenshot-iphone4-1-200.png'>`Screenshot 1`</a>  <a href='https://hewgill.com/puzzles/screenshot-iphone4-2-200.png'>`Screenshot 2`</a>  <a href='https://hewgill.com/puzzles/screenshot-iphone4-3-200.png'>`Screenshot 3`</a>  <a href='https://hewgill.com/puzzles/screenshot-iphone4-4-200.png'>`Screenshot 4`</a> 
+  - [` App Store`](https://apps.apple.com/app/simon-tathams-puzzles/id622220631) <a href='https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-3.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/ghewgill/puzzles/master/screenshot-iphone6.5-4.png'>`Screenshot 4`</a> 
   -  `2024` `objc` 
   -  ☆`225` 
 - [Wolfenstein 3D](https://github.com/id-Software/Wolf3D-iOS): Wolfenstein 3D
@@ -1269,6 +1273,10 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/muvis-music-visualizer/id1582324352) <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/0cb6a163-5169-4427-b831-ae07ae5641d7'>`Screenshot 1`</a> 
   -  `2025` `swift` `swiftui` `metal` `audio` `music` 
   -  ☆`17` 
+- [PagePilot](https://github.com/doublewater777/PagePilot): Hands-free ebook reader with Apple Watch-controlled page turning
+  - <a href=https://pagepilot.doublewaterapps.com/>`https://pagepilot.doublewaterapps.com/`</a>
+  - [` App Store`](https://apps.apple.com/app/pagepilot/id6760964443) <a href='https://pagepilot.doublewaterapps.com/assets/hero-study.jpg'>`Screenshot 1`</a>  <a href='https://pagepilot.doublewaterapps.com/assets/card-desk.jpg'>`Screenshot 2`</a>  <a href='https://pagepilot.doublewaterapps.com/assets/card-bedside.jpg'>`Screenshot 3`</a> 
+  - `swift` 
 - [Piecelet for NeoDB](https://github.com/Piecelet/neodb-app)
   - [` App Store`](https://apps.apple.com/app/piecelet-for-neodb/id6739444863) <a href='https://raw.githubusercontent.com/lcandy2/neodb-app/refs/heads/main/Images/Featured.png'>`Screenshot 1`</a> 
   -  `2025` `swift` 
@@ -1470,6 +1478,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/sprite-pencil/id1437835952)
   -  `2026` `swift` 
   -  ☆`28` 
+- [TidyByte](https://github.com/YORDINDIA/tidybyte): Photo library cleaner for finding duplicates, blurry photos, screenshots, and large videos
+  - <a href=https://tidybyte.site>`https://tidybyte.site`</a>
+  - [` App Store`](https://apps.apple.com/app/id6775769763) <a href='https://raw.githubusercontent.com/YORDINDIA/tidybyte/main/docs/images/ios-01.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` 
 - [WeAre](https://github.com/SherlockQi/HeavenMemoirs): Augmented reality album
   - [` App Store`](https://apps.apple.com/app/weare/id1304227680) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/39/ae/1a/39ae1aa9-e91a-3cac-15b1-c19ee9c55001/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/08/ed/70/08ed70e4-49fe-bf83-ca97-c118a8148fb8/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/cc/89/c0/cc89c006-3110-42a5-5eab-a9c04176e774/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple118/v4/66/83/e2/6683e207-07ca-7d2c-290f-11c1f1d55d71/pr_source.png/460x0w.jpg'>`Screenshot 4`</a> 
   -  `2020` `swift` `arkit` 
