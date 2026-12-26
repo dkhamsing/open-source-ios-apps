@@ -33475,8 +33475,10 @@
         "swift"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/tip.png",
-        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/split.png"
+        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/.github/screenshots/tip.png",
+        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/.github/screenshots/split.png",
+        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/.github/screenshots/activity.png",
+        "https://raw.githubusercontent.com/csprasad/Mr-Tip/main/.github/screenshots/split.png"
       ],
       "date_added": "Apr 14 2025",
       "suggested_by": "@csprasad",
