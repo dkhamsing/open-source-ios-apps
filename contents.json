@@ -38782,6 +38782,18 @@
       ],
       "date_added": "Dec 25 2026",
       "suggested_by": "@whoisaldo"
+    },
+    {
+      "title": "CodeNomad",
+      "category-ids": ["developer"],
+      "description": "Native Rust workspace client for OpenCode V2 with multi-project sessions, live Missions graphs, encrypted phone pairing, and voice input",
+      "source": "https://github.com/NeuralNomadsAI/CodeNomad",
+      "homepage": "https://codenomad.neuralnomadsai.org/",
+      "license": "mit",
+      "tags": ["rust", "ai", "opencode"],
+      "screenshots": ["https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/docs/screenshots/codenomad-tour-poster.jpg"],
+      "date_added": "Dec 25 2026",
+      "suggested_by": "@pascalandr"
     }
   ]
 }
