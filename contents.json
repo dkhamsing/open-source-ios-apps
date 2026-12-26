@@ -32423,7 +32423,8 @@
         "sample"
       ],
       "tags": [
-        "swift"
+        "swift",
+        "archive"
       ],
       "source": "https://github.com/ivan-magda/ios-demo",
       "license": "other",
