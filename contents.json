@@ -38793,6 +38793,30 @@
       "screenshots": ["https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/docs/screenshots/codenomad-tour-poster.jpg"],
       "date_added": "Dec 25 2026",
       "suggested_by": "@pascalandr"
-    }
+    },
+    {
+      "title": "Queuecumber",
+      "category-ids": [
+        "audio"
+      ],
+      "tags": [
+        "swift", 
+        "swiftui", 
+        "ipad", 
+        "carplay"
+      ],
+      "description": "Podcast player that sorts Up Next for you from what you finish and skip and the topics you keep coming back to, all on your device, with CarPlay and optional iCloud sync",
+      "source": "https://github.com/tn8or/QueueCumber",
+      "itunes": "https://apps.apple.com/app/id6842800112",
+      "homepage": "https://queuecumber.dk",
+      "license": "mpl-2.0",
+      "screenshots": [
+        "https://queuecumber.dk/assets/shots/iphone-01-up-next.jpg",
+        "https://queuecumber.dk/assets/shots/iphone-02-topics.jpg",
+        "https://queuecumber.dk/assets/shots/iphone-03-now-playing.jpg"
+      ],
+      "date_added": "Dec 26 2026",
+      "suggested_by": "@tn8or"
+  }
   ]
 }
