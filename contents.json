@@ -38793,6 +38793,22 @@
       "screenshots": ["https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/docs/screenshots/codenomad-tour-poster.jpg"],
       "date_added": "Dec 25 2026",
       "suggested_by": "@pascalandr"
+    },
+    {
+      "title": "Daypost",
+      "category-ids": ["notes", "location"],
+      "description": "Journal that puts the photos, places and route of a day beside your words, with entries as Markdown files in your own iCloud Drive or a local folder",
+      "source": "https://github.com/Jason101616/daypost",
+      "homepage": "https://jason101616.github.io/daypost-support/",
+      "license": "gpl-3.0",
+      "tags": ["swift", "swiftui", "mapkit", "macos"],
+      "screenshots": [
+        "https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/journal.png",
+        "https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/entry.png",
+        "https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/footprint-day.png"
+      ],
+      "date_added": "Dec 26 2026",
+      "suggested_by": "@Jason101616"
     }
   ]
 }
