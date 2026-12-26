@@ -38685,7 +38685,7 @@
       "description": "Review daily step counts and sleep summaries from Apple Health and choose whether to share them with a compatible agent",
       "source": "https://github.com/kiku-jw/fitkiku",
       "homepage": "https://kikuai.dev/fitkiku/",
-      "itunes": "https://apps.apple.com/us/app/fitkiku/id6801516904",
+      "itunes": "https://apps.apple.com/app/fitkiku/id6801516904",
       "license": "mpl-2.0",
       "tags": [
         "swift",
