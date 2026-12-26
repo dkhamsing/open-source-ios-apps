@@ -38793,6 +38793,32 @@
       "screenshots": ["https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/docs/screenshots/codenomad-tour-poster.jpg"],
       "date_added": "Dec 25 2026",
       "suggested_by": "@pascalandr"
+    },
+    {
+      "title": "EasySeal",
+      "category-ids": [
+        "productivity",
+        "file",
+        "swiftui"
+      ],
+      "description": "Offline electronic seal studio, physical stamp cutout tool, and PDF stamper with PencilKit handwritten signatures and cross-page seals",
+      "source": "https://github.com/youyinian288/EasySeal-ios-opensource",
+      "homepage": "https://seal.oncebench.com/",
+      "itunes": "https://apps.apple.com/app/id1539241240",
+      "license": "gpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/01-home.png",
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/02-templates.png",
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/03-editor.png",
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/05-signed.png"
+      ],
+      "date_added": "Dec 26 2026",
+      "suggested_by": "@youyinian288"
     }
   ]
 }
