@@ -38721,15 +38721,12 @@
       "category-ids": [
         "game"
       ],
-      "description": "Calm logic and word puzzles, including Sudoku, Nonogram, Minesweeper and Word Search, playable offline with no ads, account or tracking",
+      "description": "A collection of offline, calming puzzle games featuring logic challenges, no account",
       "source": "https://github.com/lendl/quiet-grid",
       "itunes": "https://apps.apple.com/app/id6838225931",
       "license": "gpl-3.0",
       "tags": [
-        "kotlin",
-        "kotlin-multiplatform",
-        "compose-multiplatform",
-        "ipad"
+        "kotlin-multiplatform"
       ],
       "screenshots": [
         "https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/screenshots/ios/en-US/iphone-02-games.png",
