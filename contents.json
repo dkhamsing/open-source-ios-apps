@@ -38739,9 +38739,7 @@
     {
       "title": "Kurn",
       "category-ids": [
-        "productivity",
-        "notes",
-        "apple-watch"
+        "productivity"
       ],
       "description": "Record meetings, transcribe audio, identify speakers and generate summaries with on-device processing options",
       "source": "https://github.com/carlosmazzei/Kurn",
