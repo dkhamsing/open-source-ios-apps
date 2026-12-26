@@ -38758,6 +38758,30 @@
       ],
       "date_added": "Dec 25 2026",
       "suggested_by": "@carlosmazzei"
+    },
+    {
+      "title": "EternalMonitor",
+      "category-ids": [
+        "productivity",
+        "duo"
+      ],
+      "description": "Use an iPad or iPhone as a second monitor for Windows and Mac over Wi-Fi or USB, with touch, Apple Pencil and shortcut buttons",
+      "source": "https://github.com/sidebandstudio/EternalMonitor",
+      "homepage": "https://eternalmonitor.dev",
+      "itunes": "https://apps.apple.com/app/id6774838098",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/second-screen.webp",
+        "https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/drawing.webp",
+        "https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/deck.webp"
+      ],
+      "date_added": "Dec 25 2026",
+      "suggested_by": "@whoisaldo"
     }
   ]
 }
