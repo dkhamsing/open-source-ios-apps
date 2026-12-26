@@ -38793,6 +38793,18 @@
       "screenshots": ["https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/docs/screenshots/codenomad-tour-poster.jpg"],
       "date_added": "Dec 25 2026",
       "suggested_by": "@pascalandr"
+    },
+    {
+      "title": "Cryptomator",
+      "category-ids": ["security"],
+      "description": "Client-side encryption for your cloud files, compatible with Dropbox, Google Drive, OneDrive and other cloud storage services",
+      "source": "https://github.com/cryptomator/ios",
+      "homepage": "https://cryptomator.org",
+      "itunes": "https://apps.apple.com/app/id1560822163",
+      "license": "gpl-3.0",
+      "tags": ["swift", "swiftui"],
+          "date_added": "Dec 26 2026",
+      "suggested_by": "@Lucastrombini567"
     }
   ]
 }
