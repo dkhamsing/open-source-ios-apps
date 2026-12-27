@@ -38839,6 +38839,25 @@
       ],
       "date_added": "Dec 26 2026",
       "suggested_by": "@MarshallARoss"
+    },
+    {
+      "title": "MicDrop Audio",
+      "category-ids": [
+        "audio"
+      ],
+      "description": "Listen to PC audio over Wi-Fi on up to four phones and use an iPhone as a wireless PC microphone",
+      "source": "https://github.com/maskarauder/MicDrop",
+      "homepage": "https://maskarauder.com/micdrop/",
+      "itunes": "https://apps.apple.com/app/id6834570593",
+      "license": "mpl-2.0",
+      "tags": [
+        "swift"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/wblakeseymour/MicDrop/834651871d0d7346a23e9007c239a953c4a243df/public/assets/micdrop-share/iphone.png"
+      ],
+      "date_added": "Dec 27 2026",
+      "suggested_by": "@wblakeseymour"
     }
   ]
 }
