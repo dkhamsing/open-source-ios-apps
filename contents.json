@@ -38816,6 +38816,28 @@
       ],
       "date_added": "Dec 26 2026",
       "suggested_by": "@Jason101616"
+    },
+    {
+      "title": "Cloudfull",
+      "category-ids": [
+        "photo",
+        "video"
+      ],
+      "description": "Triage your camera roll in a vertical feed: keep, share, shrink or delete",
+      "source": "https://github.com/MarshallARoss/cloudfull",
+      "homepage": "https://cloudfull.app",
+      "itunes": "https://apps.apple.com/app/id6816547769",
+      "license": "gpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/fa/83/ecfa83ee-7750-01ef-0686-83ca46029352/01.png/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/1c/1b/291c1b6c-c3bd-8e02-2e6c-c8f7752a9ac7/02.png/600x1300bb.jpg"
+      ],
+      "date_added": "Dec 26 2026",
+      "suggested_by": "@MarshallARoss"
     }
   ]
 }
