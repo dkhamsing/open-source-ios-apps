@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1851-green.svg) ![](https://img.shields.io/badge/Updated-December%2025,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1855-green.svg) ![](https://img.shields.io/badge/Updated-December%2026,%202026-lightgrey.svg)
 
 Jump to
 
@@ -387,7 +387,7 @@ Jump to
   -  `2026` `swift` `core-data` 
   -  ☆`59` 
 - [Mr.Tip](https://github.com/csprasad/Mr-Tip): A simple, elegant way to calculate tips and split bills.
-  -  <a href='https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/tip.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/csprasad/Mr-Tip/main/Mr.%20Tip/screenshots/split.png'>`Screenshot 2`</a> 
+  -  <a href='https://raw.githubusercontent.com/csprasad/Mr-Tip/main/.github/screenshots/tip.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/csprasad/Mr-Tip/main/.github/screenshots/split.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/csprasad/Mr-Tip/main/.github/screenshots/activity.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/csprasad/Mr-Tip/main/.github/screenshots/more.png'>`Screenshot 4`</a> 
   -  `2025` `swift` 
   -  ☆`4` 
 - [NeuCalc](https://github.com/YusuFKaan48/NeuCalc): Embraces the neumorphism design language to deliver a modern, soft and intuitive user experience
@@ -628,7 +628,7 @@ Jump to
   - `firebase` 
 - [Scowld](https://github.com/apoorvdarshan/scowld): AI voice companion with animated characters, voice and text chat, local conversation history, optional camera context, and bring-your-own AI and speech providers
   - <a href=https://scowld.xyz>`https://scowld.xyz`</a>
-  - [` App Store`](https://apps.apple.com/app/id6760672848) <a href='https://github.com/apoorvdarshan/scowld/blob/main/assets/avatars.png?raw=true'>`Screenshot 1`</a> 
+  - [` App Store`](https://apps.apple.com/app/id6760672848) <a href='https://raw.githubusercontent.com/apoorvdarshan/scowld/main/store/screenshots/iphone/01-bella.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` `ipad` 
   -  ☆`38` 
 - [Signal](https://github.com/signalapp/Signal-iOS): Free, world-wide, private messaging & phone calls
@@ -702,6 +702,10 @@ Jump to
   -  <a href='https://raw.githubusercontent.com/eugenepyvovarov/CodeAgentsMobile/refs/heads/main/screenshots/screenshot_1.png?raw=true'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/eugenepyvovarov/CodeAgentsMobile/refs/heads/main/screenshots/screenshot_2.png?raw=true'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/eugenepyvovarov/CodeAgentsMobile/refs/heads/main/screenshots/screenshot_3.png?raw=true'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/eugenepyvovarov/CodeAgentsMobile/refs/heads/main/screenshots/screenshot_4.png?raw=true'>`Screenshot 4`</a> 
   -  `2026` `ai` `claude-code` 
   -  ☆`160` 
+- [CodeNomad](https://github.com/NeuralNomadsAI/CodeNomad): Native Rust workspace client for OpenCode V2 with multi-project sessions, live Missions graphs, encrypted phone pairing, and voice input
+  - <a href=https://codenomad.neuralnomadsai.org/>`https://codenomad.neuralnomadsai.org/`</a>
+  -  <a href='https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/docs/screenshots/codenomad-tour-poster.jpg'>`Screenshot 1`</a> 
+  - `rust` `ai` `opencode` 
 - [Codync](https://github.com/leepokai/Codync): Message the coding agents on your computer (Claude Code, Codex, Gemini and more) as persistent bots, with approvals, push notifications, remote screen and voice calls
   - <a href=https://www.codync.dev>`https://www.codync.dev`</a>
   - [` App Store`](https://apps.apple.com/app/codync/id6760984418) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/92/a2/4092a244-6d5f-52f2-f161-98f5a0c41fdd/01-hero.png/392x696bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/42/b6/5e42b681-fc15-2d72-a2df-2f16a9dac4fd/02-device-top.png/392x696bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/d6/55/3cd655cd-aad7-e5b9-4c0b-fe8907c70b5b/03-device-bottom.png/392x696bb.jpg'>`Screenshot 3`</a> 
@@ -954,6 +958,10 @@ Jump to
 [back to top](#readme) 
  
 
+- [EternalMonitor](https://github.com/sidebandstudio/EternalMonitor): Use an iPad or iPhone as a second monitor for Windows and Mac over Wi-Fi or USB, with touch, Apple Pencil and shortcut buttons
+  - <a href=https://eternalmonitor.dev>`https://eternalmonitor.dev`</a>
+  - [` App Store`](https://apps.apple.com/app/id6774838098) <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/second-screen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/drawing.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/deck.webp'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` 
 - [Ice Cubes](https://github.com/Dimillian/IceCubesApp)
   -  <a href='https://raw.githubusercontent.com/Dimillian/IceCubesApp/main/Images/promo.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` 
@@ -1668,9 +1676,9 @@ File Management — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/quadrim/id6804034367) <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/01-main.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/02-bramble.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/04-cube.png'>`Screenshot 3`</a> 
   -  `2026` `flutter` `dart` 
   -  ☆`3` 
-- [Quiet Grid](https://github.com/lendl/quiet-grid): Calm logic and word puzzles, including Sudoku, Nonogram, Minesweeper and Word Search, playable offline with no ads, account or tracking
+- [Quiet Grid](https://github.com/lendl/quiet-grid): A collection of offline, calming puzzle games featuring logic challenges, no account
   - [` App Store`](https://apps.apple.com/app/id6838225931) <a href='https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/screenshots/ios/en-US/iphone-02-games.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/screenshots/ios/en-US/iphone-03-sudoku-play.png'>`Screenshot 2`</a> 
-  - `kotlin` `kotlin-multiplatform` `compose-multiplatform` `ipad` 
+  - `kotlin-multiplatform` 
 - [Raze for iOS](https://github.com/sithewok13-dev/Raze-iOS-): Unofficial iPhone and iPad port of Raze, playing Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and PowerSlave, with touch controls. Needs your own copies of the games
   - <a href=https://sithewok13-dev.github.io/raze/>`https://sithewok13-dev.github.io/raze/`</a>
   -  <a href='https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/duke-classic-hud.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sithewok13-dev/Raze-iOS-/ios/docs/ios/screenshots/blood-tommygun.jpg'>`Screenshot 2`</a> 
@@ -1827,7 +1835,7 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   -  ☆`124` 
 - [FitKiku](https://github.com/kiku-jw/fitkiku): Review daily step counts and sleep summaries from Apple Health and choose whether to share them with a compatible agent
   - <a href=https://kikuai.dev/fitkiku/>`https://kikuai.dev/fitkiku/`</a>
-  - [` App Store`](https://apps.apple.com/us/app/fitkiku/id6801516904) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/fa/0d/44fa0d61-c5b2-a7d6-ec7e-ede9c6a86bfe/01-health-bridge.jpg/320x480bb.jpg'>`Screenshot 1`</a> 
+  - [` App Store`](https://apps.apple.com/app/fitkiku/id6801516904) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/fa/0d/44fa0d61-c5b2-a7d6-ec7e-ede9c6a86bfe/01-health-bridge.jpg/320x480bb.jpg'>`Screenshot 1`</a> 
   - `swift` `swiftui` 
 - [FoodVisionAI (NadY Diet)](https://github.com/UniversalSDK/FoodVisionAI-iOS): AI food vision & calorie tracker with Bento UI, intermittent fasting timer, and Apple HealthKit integration
   - <a href=https://nady.iqtest.pp.ua>`https://nady.iqtest.pp.ua`</a>
@@ -2994,6 +3002,10 @@ https://newsapi.org/ — [back to top](#readme)
 - [Dubu AI](https://github.com/dudqks0319-cpu/Kanana-Local-Assistant): Draft polite Korean replies on device, extract key sentences from notices and compare unit prices
   -  <a href='https://raw.githubusercontent.com/dudqks0319-cpu/Kanana-Local-Assistant/main/media/preview.jpg'>`Screenshot 1`</a> 
   - `swift` `swiftui` 
+- [EternalMonitor](https://github.com/sidebandstudio/EternalMonitor): Use an iPad or iPhone as a second monitor for Windows and Mac over Wi-Fi or USB, with touch, Apple Pencil and shortcut buttons
+  - <a href=https://eternalmonitor.dev>`https://eternalmonitor.dev`</a>
+  - [` App Store`](https://apps.apple.com/app/id6774838098) <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/second-screen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/drawing.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/deck.webp'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` 
 - [Foqos](https://github.com/foqos-community/foqos): Block distractions, lock apps behind the tap of a NFC tag
   - [` App Store`](https://apps.apple.com/app/foqos/id6736793117) <a href='https://www.foqos.app/assets/screenshot.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` 
@@ -3009,6 +3021,9 @@ https://newsapi.org/ — [back to top](#readme)
   -  <a href='https://raw.githubusercontent.com/joexk1/JoeBro-Mobile/main/README_assets/phone-agent.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`4` 
+- [Kurn](https://github.com/carlosmazzei/Kurn): Record meetings, transcribe audio, identify speakers and generate summaries with on-device processing options
+  - [` App Store`](https://apps.apple.com/app/id6804278920) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/78/09/6378095b-f91e-a0d6-b042-712bcb6f0e89/iPhone_17_Pro_Max-01Meetings.png/230x499bb.webp'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/50/fd/f950fd67-311a-4cb6-d9c3-7a965cd6327c/iPhone_17_Pro_Max-03Transcript.png/230x499bb.webp'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/8b/34/6f8b3405-dec2-fe72-8fe3-f58b05ef2636/iPhone_17_Pro_Max-04Summary.png/230x499bb.webp'>`Screenshot 3`</a> 
+  - `swift` `swiftui` 
 - [LibreOffice Remote for Impress](https://git.libreoffice.org/impress_remote/): Interact with [LibreOffice](https://www.libreoffice.org/) slideshows remotely
   - [` App Store`](https://apps.apple.com/app/id806879890) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple4/v4/db/30/13/db301357-71d6-46b1-1eb1-153076a3dcde/mzl.lgwcughc.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple6/v4/d9/80/ba/d980ba2c-ee74-912d-ed69-31e6ee8e4a13/mzl.aheiwncb.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple/v4/be/3c/db/be3cdbb6-2a30-2d5f-898f-4d7f71112c9b/mzl.ctjthyav.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple4/v4/d5/a5/d8/d5a5d8fd-7d20-129d-c1a2-6aa46943bd6c/mzl.xqnovjbn.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple/v4/3b/f0/0b/3bf00b84-d0f5-f502-d00a-f624d4f58f89/mzl.sdjokgxw.png/460x0w.jpg'>`Screenshot 5`</a> 
   - `objc` 
@@ -3105,9 +3120,6 @@ https://newsapi.org/ — [back to top](#readme)
 - [Dart-Realtime](https://github.com/wiroai/Dart-Realtime): Realtime voice AI example for Flutter: a live two-way voice conversation you can interrupt, live speech-to-text from the microphone and streaming text-to-speech, over the Wiro AI API (needs a Wiro AI API key)
   -  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/conversation.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/transcription.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/speech.png'>`Screenshot 3`</a> 
   - `flutter` `dart` 
-- [Demo](https://github.com/ivan-magda/ios-demo)
-  -  `2020` `swift` 
-  -  ☆`1` 
 - [Distributed Model Training](https://github.com/denissimon/distributed-model-training): Distributed training of an ML model (server/device training)
   -  <a href='https://raw.githubusercontent.com/denissimon/distributed-model-training/master/Images/iOS-app-screenshot.png'>`Screenshot 1`</a> 
   -  `2025` `swift` 
@@ -3582,6 +3594,10 @@ https://joinmastodon.org — [back to top](#readme)
   - <a href=https://dashnote.io>`https://dashnote.io`</a>
   - [` App Store`](https://apps.apple.com/app/id6766192836) <a href='https://raw.githubusercontent.com/Efesop/rich-text-editor/main/docs/screenshots/dash-iphone-list.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Efesop/rich-text-editor/main/docs/screenshots/dash-iphone-note.png'>`Screenshot 2`</a> 
   -  `2026` `javascript` `capacitor` 
+- [Daypost](https://github.com/Jason101616/daypost): Journal that puts the photos, places and route of a day beside your words, with entries as Markdown files in your own iCloud Drive or a local folder
+  - <a href=https://jason101616.github.io/daypost-support/>`https://jason101616.github.io/daypost-support/`</a>
+  - [` App Store`](https://apps.apple.com/app/daypost/id6786974821) <a href='https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/journal.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/entry.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/footprint-day.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `mapkit` `macos` 
 - [Earnote](https://github.com/louiskl/Earnote): Record lectures, meetings or voice memos and get a structured note with tasks, flashcards and a PDF study sheet; transcription runs on-device with Whisper
   - <a href=https://earnote.dev>`https://earnote.dev`</a>
   - [` App Store`](https://apps.apple.com/app/earnote/id6815681807) <a href='https://raw.githubusercontent.com/louiskl/Earnote/main/docs/assets/iphone-rec-en.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/louiskl/Earnote/main/docs/assets/iphone-note-en.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/louiskl/Earnote/main/docs/assets/iphone-cards-en.jpg'>`Screenshot 3`</a> 

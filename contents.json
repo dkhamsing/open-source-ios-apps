@@ -20283,7 +20283,8 @@
       "license": "agpl-3.0",
       "stars": 634,
       "tags": [
-        "swift"
+        "swift",
+        "archive"
       ],
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/Purple113/v4/28/bc/b1/28bcb153-cf24-d26d-86cf-4d8c45e0584d/pr_source.png/460x0w.png",
@@ -32423,7 +32424,8 @@
         "sample"
       ],
       "tags": [
-        "swift"
+        "swift",
+        "archive"
       ],
       "source": "https://github.com/ivan-magda/ios-demo",
       "license": "other",
@@ -34845,7 +34847,7 @@
       "itunes": "https://apps.apple.com/app/id6760672848",
       "license": "mit",
       "screenshots": [
-        "https://github.com/apoorvdarshan/scowld/blob/main/assets/avatars.png?raw=true"
+        "https://raw.githubusercontent.com/apoorvdarshan/scowld/main/store/screenshots/iphone/01-bella.png"
       ],
       "date_added": "Aug 7 2026",
       "suggested_by": "@apoorvdarshan",
@@ -38738,9 +38740,7 @@
     {
       "title": "Kurn",
       "category-ids": [
-        "productivity",
-        "notes",
-        "apple-watch"
+        "productivity"
       ],
       "description": "Record meetings, transcribe audio, identify speakers and generate summaries with on-device processing options",
       "source": "https://github.com/carlosmazzei/Kurn",
@@ -38817,6 +38817,156 @@
       ],
       "date_added": "Dec 26 2026",
       "suggested_by": "@tn8or"
-  }
+    },
+    {
+      "title": "Cryptomator",
+      "category-ids": [
+        "security"
+      ],
+      "description": "Client-side encryption for your cloud files, compatible with Dropbox, Google Drive, OneDrive and other cloud storage services",
+      "source": "https://github.com/cryptomator/ios",
+      "homepage": "https://cryptomator.org",
+      "itunes": "https://apps.apple.com/app/id1560822163",
+      "license": "gpl-3.0",
+      "tags": [
+        "swift", 
+        "swiftui"
+      ],
+      "date_added": "Dec 26 2026",
+      "suggested_by": "@Lucastrombini567"
+    },
+    {
+      "title": "EasySeal",
+      "category-ids": [
+        "productivity"
+      ],
+      "description": "Offline electronic seal studio, physical stamp cutout tool, and PDF stamper with PencilKit handwritten signatures and cross-page seals",
+      "source": "https://github.com/youyinian288/EasySeal-ios-opensource",
+      "homepage": "https://seal.oncebench.com/",
+      "itunes": "https://apps.apple.com/app/id1539241240",
+      "license": "gpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/01-home.png",
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/02-templates.png",
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/03-editor.png",
+        "https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/05-signed.png"
+      ],
+      "date_added": "Dec 26 2026",
+      "suggested_by": "@youyinian288"
+    },
+    {
+      "title": "Daypost",
+      "category-ids": [
+        "notes"
+      ],
+      "description": "Journal that puts the photos, places and route of a day beside your words, with entries as Markdown files in your own iCloud Drive or a local folder",
+      "source": "https://github.com/Jason101616/daypost",
+      "homepage": "https://jason101616.github.io/daypost-support/",
+      "itunes": "https://apps.apple.com/app/daypost/id6786974821",
+      "license": "gpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "mapkit",
+        "macos"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/journal.png",
+        "https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/entry.png",
+        "https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/footprint-day.png"
+      ],
+      "date_added": "Dec 26 2026",
+      "suggested_by": "@Jason101616"
+    },
+    {
+      "title": "Cloudfull",
+      "category-ids": [
+        "photo",
+        "video"
+      ],
+      "description": "Triage your camera roll in a vertical feed: keep, share, shrink or delete",
+      "source": "https://github.com/MarshallARoss/cloudfull",
+      "homepage": "https://cloudfull.app",
+      "itunes": "https://apps.apple.com/app/id6816547769",
+      "license": "gpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/fa/83/ecfa83ee-7750-01ef-0686-83ca46029352/01.png/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/1c/1b/291c1b6c-c3bd-8e02-2e6c-c8f7752a9ac7/02.png/600x1300bb.jpg"
+      ],
+      "date_added": "Dec 26 2026",
+      "suggested_by": "@MarshallARoss"
+    },
+    {
+      "title": "MicDrop Audio",
+      "category-ids": [
+        "audio"
+      ],
+      "description": "Listen to PC audio over Wi-Fi on up to four phones and use an iPhone as a wireless PC microphone",
+      "source": "https://github.com/maskarauder/MicDrop",
+      "homepage": "https://maskarauder.com/micdrop/",
+      "itunes": "https://apps.apple.com/app/id6834570593",
+      "license": "mpl-2.0",
+      "tags": [
+        "swift"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/wblakeseymour/MicDrop/834651871d0d7346a23e9007c239a953c4a243df/public/assets/micdrop-share/iphone.png"
+      ],
+      "date_added": "Dec 27 2026",
+      "suggested_by": "@wblakeseymour"
+    },
+    {
+      "title": "Helio Hub",
+      "category-ids": [
+        "health"
+      ],
+      "description": "Local-first health lab for Amazfit Helio Strap and Apple Health with evolving pixel beasts, 3D workout replays, and 1Hz signal inspection",
+      "source": "https://github.com/BuccKyy/HelioHub",
+      "homepage": "https://bucckyy.github.io/HelioHub/",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "scenekit",
+        "widgetkit",
+        "healthkit"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/BuccKyy/HelioHub/main/docs/images/home.jpg"
+      ],
+      "date_added": "Dec 28 2026",
+      "suggested_by": "@BuccKyy"
+    },
+    {
+      "title": "Torto",
+      "category-ids": [
+        "media"
+      ],
+      "description": "Read ebooks one passage at a time with surrounding text dimmed and footnotes close at hand",
+      "source": "https://github.com/TortoTech/torto",
+      "homepage": "https://tortotech.github.io/en/",
+      "itunes": "https://apps.apple.com/app/torto/id6840539891",
+      "license": "agpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "rust"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/af/a8/e1afa84d-c5ac-943e-6157-03a909743872/medium.jpg/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/0c/df/f00cdf70-0c38-5ac6-2699-0c9342a55241/pad.jpg/900x1200bb.jpg"
+      ],
+      "date_added": "Dec 27 2026",
+      "suggested_by": "@L-Chris"
+    }
   ]
 }

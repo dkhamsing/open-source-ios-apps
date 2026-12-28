@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **405** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **408** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -326,7 +326,7 @@ Jump to
   -  ☆`1631` 
 - [Scowld](https://github.com/apoorvdarshan/scowld): AI voice companion with animated characters, voice and text chat, local conversation history, optional camera context, and bring-your-own AI and speech providers
   - <a href=https://scowld.xyz>`https://scowld.xyz`</a>
-  - [` App Store`](https://apps.apple.com/app/id6760672848) <a href='https://github.com/apoorvdarshan/scowld/blob/main/assets/avatars.png?raw=true'>`Screenshot 1`</a> 
+  - [` App Store`](https://apps.apple.com/app/id6760672848) <a href='https://raw.githubusercontent.com/apoorvdarshan/scowld/main/store/screenshots/iphone/01-bella.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` `ipad` 
   -  ☆`38` 
 - [Signal](https://github.com/signalapp/Signal-iOS): Free, world-wide, private messaging & phone calls
@@ -534,6 +534,10 @@ Jump to
 [back to top](#readme) 
  
 
+- [EternalMonitor](https://github.com/sidebandstudio/EternalMonitor): Use an iPad or iPhone as a second monitor for Windows and Mac over Wi-Fi or USB, with touch, Apple Pencil and shortcut buttons
+  - <a href=https://eternalmonitor.dev>`https://eternalmonitor.dev`</a>
+  - [` App Store`](https://apps.apple.com/app/id6774838098) <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/second-screen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/drawing.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/deck.webp'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` 
 - [Sill](https://github.com/Saffsanity/sill): Shows any window from your Mac on your iPhone or iPad and lets you use it with touch, Apple Pencil, a trackpad and keys
   - <a href=https://getsill.app>`https://getsill.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6816359860) <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-1.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-3.jpg'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-4.jpg'>`Screenshot 4`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-5.jpg'>`Screenshot 5`</a>  <a href='https://raw.githubusercontent.com/Saffsanity/sill/main/design/screenshots/ipad-6.jpg'>`Screenshot 6`</a> 
@@ -936,9 +940,9 @@ File Management — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/quadrim/id6804034367) <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/01-main.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/02-bramble.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/evermeer/Quadrim/main/doc/screenshots/04-cube.png'>`Screenshot 3`</a> 
   -  `2026` `flutter` `dart` 
   -  ☆`3` 
-- [Quiet Grid](https://github.com/lendl/quiet-grid): Calm logic and word puzzles, including Sudoku, Nonogram, Minesweeper and Word Search, playable offline with no ads, account or tracking
+- [Quiet Grid](https://github.com/lendl/quiet-grid): A collection of offline, calming puzzle games featuring logic challenges, no account
   - [` App Store`](https://apps.apple.com/app/id6838225931) <a href='https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/screenshots/ios/en-US/iphone-02-games.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/lendl/quiet-grid/main/fastlane/screenshots/ios/en-US/iphone-03-sudoku-play.png'>`Screenshot 2`</a> 
-  - `kotlin` `kotlin-multiplatform` `compose-multiplatform` `ipad` 
+  - `kotlin-multiplatform` 
 - [SHMUP](https://github.com/fabiensanglard/Shmup): 3D multiplatform game written primarily in C
   - <a href=https://fabiensanglard.net/shmup/>`https://fabiensanglard.net/shmup/`</a>
   - [` App Store`](https://apps.apple.com/app/shmup/id337663605) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple117/v4/40/3a/21/403a21ac-9841-ab2b-4353-ce1f72a2c753/pr_source.png/460x0w.png'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple127/v4/2b/f4/8f/2bf48f1f-70fd-33d3-3198-c18ee88e2414/pr_source.png/460x0w.png'>`Screenshot 2`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple117/v4/c3/97/7e/c3977e1f-48c9-e4b6-5f94-a4a988a53567/pr_source.png/460x0w.png'>`Screenshot 3`</a> 
@@ -988,7 +992,7 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   -  ☆`24` 
 - [FitKiku](https://github.com/kiku-jw/fitkiku): Review daily step counts and sleep summaries from Apple Health and choose whether to share them with a compatible agent
   - <a href=https://kikuai.dev/fitkiku/>`https://kikuai.dev/fitkiku/`</a>
-  - [` App Store`](https://apps.apple.com/us/app/fitkiku/id6801516904) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/fa/0d/44fa0d61-c5b2-a7d6-ec7e-ede9c6a86bfe/01-health-bridge.jpg/320x480bb.jpg'>`Screenshot 1`</a> 
+  - [` App Store`](https://apps.apple.com/app/fitkiku/id6801516904) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/44/fa/0d/44fa0d61-c5b2-a7d6-ec7e-ede9c6a86bfe/01-health-bridge.jpg/320x480bb.jpg'>`Screenshot 1`</a> 
   - `swift` `swiftui` 
 - [FoodVisionAI (NadY Diet)](https://github.com/UniversalSDK/FoodVisionAI-iOS): AI food vision & calorie tracker with Bento UI, intermittent fasting timer, and Apple HealthKit integration
   - <a href=https://nady.iqtest.pp.ua>`https://nady.iqtest.pp.ua`</a>
@@ -1690,6 +1694,10 @@ https://newsapi.org/ — [back to top](#readme)
 - [Dictate](https://github.com/satviksinha/dictate): Dictation app and keyboard that transcribes speech and cleans it up into a tidy message on the phone, with no server or account
   - [` App Store`](https://apps.apple.com/app/id6843225770) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/56/fe/0956fec0-4d33-e0fc-8198-f5823bd8f985/01-on-device.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/71/d7/6d71d7cc-e34f-0abf-2431-224bfe519528/02-any-app.png/600x1300bb.jpg'>`Screenshot 2`</a> 
   - `swift` `swiftui` `mlx` `llm` `foundation-models` 
+- [EternalMonitor](https://github.com/sidebandstudio/EternalMonitor): Use an iPad or iPhone as a second monitor for Windows and Mac over Wi-Fi or USB, with touch, Apple Pencil and shortcut buttons
+  - <a href=https://eternalmonitor.dev>`https://eternalmonitor.dev`</a>
+  - [` App Store`](https://apps.apple.com/app/id6774838098) <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/second-screen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/drawing.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/deck.webp'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` 
 - [Foqos](https://github.com/foqos-community/foqos): Block distractions, lock apps behind the tap of a NFC tag
   - [` App Store`](https://apps.apple.com/app/foqos/id6736793117) <a href='https://www.foqos.app/assets/screenshot.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` 
@@ -1698,6 +1706,9 @@ https://newsapi.org/ — [back to top](#readme)
   - <a href=https://generatortracker.yuri-val.dev>`https://generatortracker.yuri-val.dev`</a>
   - [` App Store`](https://apps.apple.com/app/id6819560707) <a href='https://raw.githubusercontent.com/yuri-val/GeneratorTracker/main/marketing/article/images/ios-en-home.jpg'>`Screenshot 1`</a> 
   -  `2026` `react-native` `expo` `typescript` `firebase` 
+- [Kurn](https://github.com/carlosmazzei/Kurn): Record meetings, transcribe audio, identify speakers and generate summaries with on-device processing options
+  - [` App Store`](https://apps.apple.com/app/id6804278920) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/63/78/09/6378095b-f91e-a0d6-b042-712bcb6f0e89/iPhone_17_Pro_Max-01Meetings.png/230x499bb.webp'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f9/50/fd/f950fd67-311a-4cb6-d9c3-7a965cd6327c/iPhone_17_Pro_Max-03Transcript.png/230x499bb.webp'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6f/8b/34/6f8b3405-dec2-fe72-8fe3-f58b05ef2636/iPhone_17_Pro_Max-04Summary.png/230x499bb.webp'>`Screenshot 3`</a> 
+  - `swift` `swiftui` 
 - [LibreOffice Remote for Impress](https://git.libreoffice.org/impress_remote/): Interact with [LibreOffice](https://www.libreoffice.org/) slideshows remotely
   - [` App Store`](https://apps.apple.com/app/id806879890) <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple4/v4/db/30/13/db301357-71d6-46b1-1eb1-153076a3dcde/mzl.lgwcughc.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple6/v4/d9/80/ba/d980ba2c-ee74-912d-ed69-31e6ee8e4a13/mzl.aheiwncb.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple/v4/be/3c/db/be3cdbb6-2a30-2d5f-898f-4d7f71112c9b/mzl.ctjthyav.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple4/v4/d5/a5/d8/d5a5d8fd-7d20-129d-c1a2-6aa46943bd6c/mzl.xqnovjbn.png/460x0w.jpg'>`Screenshot 4`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple/v4/3b/f0/0b/3bf00b84-d0f5-f502-d00a-f624d4f58f89/mzl.sdjokgxw.png/460x0w.jpg'>`Screenshot 5`</a> 
   - `objc` 
@@ -2049,6 +2060,10 @@ https://joinmastodon.org — [back to top](#readme)
   - <a href=https://dashnote.io>`https://dashnote.io`</a>
   - [` App Store`](https://apps.apple.com/app/id6766192836) <a href='https://raw.githubusercontent.com/Efesop/rich-text-editor/main/docs/screenshots/dash-iphone-list.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Efesop/rich-text-editor/main/docs/screenshots/dash-iphone-note.png'>`Screenshot 2`</a> 
   -  `2026` `javascript` `capacitor` 
+- [Daypost](https://github.com/Jason101616/daypost): Journal that puts the photos, places and route of a day beside your words, with entries as Markdown files in your own iCloud Drive or a local folder
+  - <a href=https://jason101616.github.io/daypost-support/>`https://jason101616.github.io/daypost-support/`</a>
+  - [` App Store`](https://apps.apple.com/app/daypost/id6786974821) <a href='https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/journal.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/entry.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Jason101616/daypost/main/docs/screenshots/footprint-day.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `mapkit` `macos` 
 - [Earnote](https://github.com/louiskl/Earnote): Record lectures, meetings or voice memos and get a structured note with tasks, flashcards and a PDF study sheet; transcription runs on-device with Whisper
   - <a href=https://earnote.dev>`https://earnote.dev`</a>
   - [` App Store`](https://apps.apple.com/app/earnote/id6815681807) <a href='https://raw.githubusercontent.com/louiskl/Earnote/main/docs/assets/iphone-rec-en.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/louiskl/Earnote/main/docs/assets/iphone-note-en.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/louiskl/Earnote/main/docs/assets/iphone-cards-en.jpg'>`Screenshot 3`</a> 
