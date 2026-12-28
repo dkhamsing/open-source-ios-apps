@@ -112,6 +112,10 @@
       "id": "finance"
     },
     {
+      "title": "Food",
+      "id": "food"
+    },
+    {
       "title": "Cryptocurrency",
       "id": "cryptocurrency",
       "parent": "finance"
