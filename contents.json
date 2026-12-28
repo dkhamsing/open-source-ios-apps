@@ -38848,7 +38848,7 @@
       "description": "Read ebooks one passage at a time with surrounding text dimmed and footnotes close at hand",
       "source": "https://github.com/TortoTech/torto",
       "homepage": "https://tortotech.github.io/en/",
-      "itunes": "https://apps.apple.com/us/app/torto/id6840539891",
+      "itunes": "https://apps.apple.com/app/torto/id6840539891",
       "license": "agpl-3.0",
       "tags": [
         "swift",
