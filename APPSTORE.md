@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **408** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **414** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -1317,6 +1317,10 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6759187873) <a href='https://raw.githubusercontent.com/abdeen-labs/rapid-serial-visual-presentation/main/AppStore/Screenshots/iPhone%206.9-inch/01-one-word.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/abdeen-labs/rapid-serial-visual-presentation/main/AppStore/Screenshots/iPhone%206.9-inch/03-hold-to-read.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/abdeen-labs/rapid-serial-visual-presentation/main/AppStore/Screenshots/iPhone%206.9-inch/08-full-text.png'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` `swiftdata` `ipad` `macos` 
   -  ☆`15` 
+- [Torto](https://github.com/TortoTech/torto): Read ebooks one passage at a time with surrounding text dimmed and footnotes close at hand
+  - <a href=https://tortotech.github.io/en/>`https://tortotech.github.io/en/`</a>
+  - [` App Store`](https://apps.apple.com/app/torto/id6840539891) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/af/a8/e1afa84d-c5ac-943e-6157-03a909743872/medium.jpg/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/0c/df/f00cdf70-0c38-5ac6-2699-0c9342a55241/pad.jpg/900x1200bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `rust` 
 ### Animoji 
  
 [back to top](#readme) 
@@ -1366,6 +1370,10 @@ Image, video, audio, reading — [back to top](#readme)
 - [Metro Mate](https://github.com/alexfriedl/metro-mate-ios): Metronome for drummers with sample-accurate click, accents, subdivisions and groove learning, no ads, no tracking
   - [` App Store`](https://apps.apple.com/app/id6747667519) <a href='https://raw.githubusercontent.com/alexfriedl/metro-mate-ios/main/docs/store/screenshots/01-feel-every-beat.png'>`Screenshot 1`</a> 
   - `swift` `swiftui` `ipad` 
+- [MicDrop Audio](https://github.com/maskarauder/MicDrop): Listen to PC audio over Wi-Fi on up to four phones and use an iPhone as a wireless PC microphone
+  - <a href=https://maskarauder.com/micdrop/>`https://maskarauder.com/micdrop/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6834570593) <a href='https://raw.githubusercontent.com/wblakeseymour/MicDrop/834651871d0d7346a23e9007c239a953c4a243df/public/assets/micdrop-share/iphone.png'>`Screenshot 1`</a> 
+  - `swift` 
 - [Platterhead](https://github.com/johnarleyburns/parso-tonearm): Privacy-first music player for local files and 12 remote libraries, including Plex, Navidrome/Jellyfin, WebDAV and cloud drives, with CarPlay, Apple Watch and on-device BPM/key analysis
   - <a href=https://johnarleyburns.github.io/parso-tonearm/>`https://johnarleyburns.github.io/parso-tonearm/`</a>
   - [` App Store`](https://apps.apple.com/app/platterhead/id6787837058) <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-listen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/johnarleyburns/parso-tonearm/gh-pages/assets/iphone-light-my-music.webp'>`Screenshot 2`</a> 
@@ -1375,6 +1383,10 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/podverse/id1390888454) <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/b7d0b732-f756-4d80-b1a5-8578ea71b817'>`Screenshot 1`</a> 
   -  `2026` `react-native` 
   -  ☆`287` 
+- [Queuecumber](https://github.com/tn8or/QueueCumber): Podcast player that sorts Up Next for you from what you finish and skip and the topics you keep coming back to, all on your device, with CarPlay and optional iCloud sync
+  - <a href=https://queuecumber.dk>`https://queuecumber.dk`</a>
+  - [` App Store`](https://apps.apple.com/app/id6842800112) <a href='https://queuecumber.dk/assets/shots/iphone-01-up-next.jpg'>`Screenshot 1`</a>  <a href='https://queuecumber.dk/assets/shots/iphone-02-topics.jpg'>`Screenshot 2`</a>  <a href='https://queuecumber.dk/assets/shots/iphone-03-now-playing.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `ipad` `carplay` 
 - [Vibe](https://github.com/cmicali/vibe): Minimal player for your music files, with waveform seeking, DJ FX, CUE sheets, and Dropbox playback.
   - <a href=https://vibeplayer.app>`https://vibeplayer.app`</a>
   - [` App Store`](https://apps.apple.com/app/vibe-music-player/id1582482361) <a href='https://github.com/cmicali/vibe/blob/main/Assets/app-store/screenshots/en/ios/iphone/01-player.png?raw=true'>`Screenshot 1`</a> 
@@ -1436,6 +1448,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/blear-create-blurry-wallpapers/id994182280) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple123/v4/92/6f/a4/926fa4b0-7002-a610-2d29-aa5d0598ffaf/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/4c/af/9b/4caf9b23-c3a5-8177-c7cd-f02e4e3d7ba2/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/52/fb/46/52fb4604-c9fb-1799-ba61-3c1523986e03/pr_source.png/460x0w.jpg'>`Screenshot 3`</a> 
   -  `2026` `objc` 
   -  ☆`574` 
+- [Cloudfull](https://github.com/MarshallARoss/cloudfull): Triage your camera roll in a vertical feed: keep, share, shrink or delete
+  - <a href=https://cloudfull.app>`https://cloudfull.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6816547769) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/fa/83/ecfa83ee-7750-01ef-0686-83ca46029352/01.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/1c/1b/291c1b6c-c3bd-8e02-2e6c-c8f7752a9ac7/02.png/600x1300bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
 - [Cloudroll](https://github.com/keasbeexd/cloudroll): Native client for Memories, the Nextcloud photo app: your iPhone's photos and your Nextcloud library in one timeline, upload, a native viewer with Live Photos, editing, Face ID lock and several accounts
   - <a href=https://keasbeexd.github.io/cloudroll/>`https://keasbeexd.github.io/cloudroll/`</a>
   - [` App Store`](https://apps.apple.com/app/id6834525872)
@@ -1506,6 +1522,10 @@ Mostly using https://giphy.com/ — [back to top](#readme)
 [back to top](#readme) 
  
 
+- [Cloudfull](https://github.com/MarshallARoss/cloudfull): Triage your camera roll in a vertical feed: keep, share, shrink or delete
+  - <a href=https://cloudfull.app>`https://cloudfull.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6816547769) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ec/fa/83/ecfa83ee-7750-01ef-0686-83ca46029352/01.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/1c/1b/291c1b6c-c3bd-8e02-2e6c-c8f7752a9ac7/02.png/600x1300bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
 - [Folderframe](https://github.com/wiltodelta/folderframe): Turns a folder in Files or iCloud Drive into a video library, groups episodes by season and resumes playback where you left off
   - <a href=https://wiltodelta.com/projects/folderframe/>`https://wiltodelta.com/projects/folderframe/`</a>
   - [` App Store`](https://apps.apple.com/app/folderframe/id6846177929) <a href='https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/library.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiltodelta/folderframe/main/screenshots/show.png'>`Screenshot 2`</a> 
@@ -1694,6 +1714,10 @@ https://newsapi.org/ — [back to top](#readme)
 - [Dictate](https://github.com/satviksinha/dictate): Dictation app and keyboard that transcribes speech and cleans it up into a tidy message on the phone, with no server or account
   - [` App Store`](https://apps.apple.com/app/id6843225770) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/09/56/fe/0956fec0-4d33-e0fc-8198-f5823bd8f985/01-on-device.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/6d/71/d7/6d71d7cc-e34f-0abf-2431-224bfe519528/02-any-app.png/600x1300bb.jpg'>`Screenshot 2`</a> 
   - `swift` `swiftui` `mlx` `llm` `foundation-models` 
+- [EasySeal](https://github.com/youyinian288/EasySeal-ios-opensource): Offline electronic seal studio, physical stamp cutout tool, and PDF stamper with PencilKit handwritten signatures and cross-page seals
+  - <a href=https://seal.oncebench.com/>`https://seal.oncebench.com/`</a>
+  - [` App Store`](https://apps.apple.com/app/id1539241240) <a href='https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/01-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/02-templates.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/03-editor.png'>`Screenshot 3`</a>  <a href='https://raw.githubusercontent.com/youyinian288/EasySeal-ios-opensource/main/docs/screenshots/en-US/05-signed.png'>`Screenshot 4`</a> 
+  - `swift` `swiftui` `ipad` 
 - [EternalMonitor](https://github.com/sidebandstudio/EternalMonitor): Use an iPad or iPhone as a second monitor for Windows and Mac over Wi-Fi or USB, with touch, Apple Pencil and shortcut buttons
   - <a href=https://eternalmonitor.dev>`https://eternalmonitor.dev`</a>
   - [` App Store`](https://apps.apple.com/app/id6774838098) <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/second-screen.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/drawing.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/sidebandstudio/EternalMonitor/main/docs/assets/readme/deck.webp'>`Screenshot 3`</a> 
@@ -1807,6 +1831,10 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6756290503) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/9c/20/40/9c2040af-58f8-6f25-319f-499f5a8c0030/01-photo-en.png/320x480bb.jpg'>`Screenshot 1`</a> 
   -  `2026` 
   -  ☆`1` 
+- [Cryptomator](https://github.com/cryptomator/ios): Client-side encryption for your cloud files, compatible with Dropbox, Google Drive, OneDrive and other cloud storage services
+  - <a href=https://cryptomator.org>`https://cryptomator.org`</a>
+  - [` App Store`](https://apps.apple.com/app/id1560822163)
+  - `swift` `swiftui` 
 - [Duality VPN](https://github.com/dualityvpn/ios): VPN client that can send traffic for your own country outside the tunnel, so local banking and government apps keep working
   - <a href=https://dualityvpn.io>`https://dualityvpn.io`</a>
   - [` App Store`](https://apps.apple.com/app/id6752567973) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5f/5a/c5/5f5ac518-51a4-8833-30fc-771e391bd1a8/01-en.jpg/392x696bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/13/c7/1313c731-8be9-776b-36e2-8edf74df2f4a/02-en.jpg/392x696bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/40/83/62/4083622b-4a83-5856-dd3e-1e6c79079ef6/03-en.jpg/392x696bb.jpg'>`Screenshot 3`</a> 

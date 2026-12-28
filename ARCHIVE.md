@@ -35,6 +35,7 @@ This is an archive of the [main list](https://github.com/dkhamsing/open-source-i
 - [Alienblast](https://github.com/etamity/AlienBlast)
 - [AlohaGIF](https://github.com/michaello/Aloha)
 - [Alphabet-Blocks](https://github.com/insurgentgames/Alphabet-Blocks)
+- [AlphaWallet ETH Wallet](https://github.com/AlphaWallet/alpha-wallet-ios)
 - [AlzPrevent](https://github.com/BBBInc/AlzPrevent-ios)
 - [Amaroq](https://github.com/ReticentJohn/Amaroq)
 - [American Chronicle](https://github.com/opensourceios/AmericanChronicle)
