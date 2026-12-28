@@ -38839,6 +38839,29 @@
       ],
       "date_added": "Dec 26 2026",
       "suggested_by": "@MarshallARoss"
+    },
+    {
+      "title": "Helio Hub",
+      "category-ids": [
+        "health",
+        "fitness"
+      ],
+      "description": "Local-first health lab for Amazfit Helio Strap and Apple Health with evolving pixel beasts, 3D workout replays, and 1Hz signal inspection",
+      "source": "https://github.com/BuccKyy/HelioHub",
+      "homepage": "https://bucckyy.github.io/HelioHub/",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "scenekit",
+        "widgetkit",
+        "healthkit"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/BuccKyy/HelioHub/main/docs/images/home.jpg"
+      ],
+      "date_added": "Dec 28 2026",
+      "suggested_by": "@BuccKyy"
     }
   ]
 }
