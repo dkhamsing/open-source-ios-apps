@@ -38858,6 +38858,50 @@
       ],
       "date_added": "Dec 27 2026",
       "suggested_by": "@wblakeseymour"
+    },
+    {
+      "title": "Helio Hub",
+      "category-ids": [
+        "health"
+      ],
+      "description": "Local-first health lab for Amazfit Helio Strap and Apple Health with evolving pixel beasts, 3D workout replays, and 1Hz signal inspection",
+      "source": "https://github.com/BuccKyy/HelioHub",
+      "homepage": "https://bucckyy.github.io/HelioHub/",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "scenekit",
+        "widgetkit",
+        "healthkit"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/BuccKyy/HelioHub/main/docs/images/home.jpg"
+      ],
+      "date_added": "Dec 28 2026",
+      "suggested_by": "@BuccKyy"
+    },
+    {
+      "title": "Torto",
+      "category-ids": [
+        "media"
+      ],
+      "description": "Read ebooks one passage at a time with surrounding text dimmed and footnotes close at hand",
+      "source": "https://github.com/TortoTech/torto",
+      "homepage": "https://tortotech.github.io/en/",
+      "itunes": "https://apps.apple.com/app/torto/id6840539891",
+      "license": "agpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "rust"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e1/af/a8/e1afa84d-c5ac-943e-6157-03a909743872/medium.jpg/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/f0/0c/df/f00cdf70-0c38-5ac6-2699-0c9342a55241/pad.jpg/900x1200bb.jpg"
+      ],
+      "date_added": "Dec 27 2026",
+      "suggested_by": "@L-Chris"
     }
   ]
 }
