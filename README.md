@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1863-green.svg) ![](https://img.shields.io/badge/Updated-December%2029,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1865-green.svg) ![](https://img.shields.io/badge/Updated-December%2029,%202026-lightgrey.svg)
 
 Jump to
 
@@ -2773,6 +2773,9 @@ Mostly using https://giphy.com/ — [back to top](#readme)
   -  <a href='https://github.com/jeffreybergier/Hipstapaper/raw/main/readme-screenshot.png'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` `core-data` 
   -  ☆`95` 
+- [News on Air](https://github.com/hulutu1987/News-on-Air): Compare coverage of the same event across languages and switch between translated stories and the originals
+  -  <a href='https://raw.githubusercontent.com/hulutu1987/News-on-Air/v1.3.2/docs/screenshots/iphone-reader-132.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` 
 - [NYTimes-iOS](https://github.com/TheCodeMonks/NYTimes-iOS): NYTimes web scraping
   -  <a href='https://raw.githubusercontent.com/TheCodeMonks/NYTimes-iOS/master/NYTimes%20Screenshots/Banner%400.25x.png'>`Screenshot 1`</a> 
   -  `2023` `swift` `swiftui` `combine` `swiftsoup` 
@@ -3503,6 +3506,9 @@ https://newsapi.org/ — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/bluesky-social/id6444370199) <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/8a73b9fb-4708-4ce5-b241-bb8da41feebd'>`Screenshot 1`</a> 
   -  `2026` `typescript` `react-native` 
   -  ☆`18421` 
+- [cats&dogs](https://github.com/hulutu1987/cats-and-dogs): Share short posts and essays, follow topics, reply by voice and react with a cat or a dog
+  -  <a href='https://raw.githubusercontent.com/hulutu1987/cats-and-dogs/main/docs/screenshots/ios-feed.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/hulutu1987/cats-and-dogs/main/docs/screenshots/ios-trends.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/hulutu1987/cats-and-dogs/main/docs/screenshots/ios-stickers.png'>`Screenshot 3`</a> 
+  - `swift` 
 - [Critical Maps](https://github.com/criticalmaps/criticalmaps-ios): Organise the monthly critical mass movement around the world
   - <a href=https://www.criticalmaps.net>`https://www.criticalmaps.net`</a>
   - [` App Store`](https://apps.apple.com/app/critical-maps/id918669647) <a href='https://github.com/user-attachments/assets/714ed171-9871-4ca3-8db9-45740fc55972'>`Screenshot 1`</a> 
