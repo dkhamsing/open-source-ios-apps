@@ -938,6 +938,26 @@
       "updated": "2019-06-11 13:20:05 UTC"
     },
     {
+      "title": "cats&dogs",
+      "category-ids": [
+        "social"
+      ],
+      "description": "Share short posts and essays, follow topics, reply by voice and react with a cat or a dog",
+      "source": "https://github.com/hulutu1987/cats-and-dogs",
+      "license": "mit",
+      "lang": "zho",
+      "tags": [
+        "swift"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/hulutu1987/cats-and-dogs/main/docs/screenshots/ios-feed.png",
+        "https://raw.githubusercontent.com/hulutu1987/cats-and-dogs/main/docs/screenshots/ios-trends.png",
+        "https://raw.githubusercontent.com/hulutu1987/cats-and-dogs/main/docs/screenshots/ios-stickers.png"
+      ],
+      "date_added": "Dec 28 2026",
+      "suggested_by": "@hulutu1987"
+    },
+    {
       "title": "Done",
       "category-ids": [
         "apple-watch",
