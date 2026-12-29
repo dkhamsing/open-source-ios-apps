@@ -34,8 +34,8 @@ Jump to
   - [Widget](#widget) 
 - [File](#file) 
 - [Finance](#finance) 
-- [Food](#food) 
   - [Cryptocurrency](#cryptocurrency) 
+- [Food](#food) 
 - [Game](#game) 
   - [Cocos2d](#cocos2d) 
   - [SpriteKit](#spritekit) 
@@ -1453,11 +1453,6 @@ File Management — [back to top](#readme)
   -  <a href='https://d33wubrfki0l68.cloudfront.net/da80c0431a6808c8303d250ee79a08ffb4f33f8b/3aa2c/assets/images/ssos_1.gif'>`Screenshot 1`</a> 
   -  `2023` `swift` `fmdb` `iglistkit` `masonry` `snapkit` `swiftcsv` 
   -  ☆`214` 
-## Food 
- 
-[back to top](#readme) 
- 
-
 ### Cryptocurrency 
  
 [back to top](#readme) 
@@ -1501,6 +1496,11 @@ File Management — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/bank-bitcoin-wallet/id1447619907)
   -  `2026` `swift` 
   -  ☆`916` 
+## Food 
+ 
+[back to top](#readme) 
+ 
+
 ## Game 
  
 [back to top](#readme) 
