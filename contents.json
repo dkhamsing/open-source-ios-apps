@@ -39029,6 +39029,26 @@
       ],
       "date_added": "Dec 27 2026",
       "suggested_by": "@L-Chris"
+    },
+    {
+      "title": "Simmer: Cooking Timer",
+      "category-ids": [
+        "food"
+      ],
+      "tags": [
+        "flutter"
+      ],
+      "description": "Free cooking timer and meal planner that works backwards from the serving time to schedule prep, oven preheating, cooking and resting across several dishes",
+      "source": "https://github.com/madmax755/cooking-scheduler",
+      "homepage": "https://simmer.maxkendall.com",
+      "itunes": "https://apps.apple.com/app/id6852441808",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/madmax755/cooking-scheduler/main/docs/screenshots/01-timeline.webp",
+        "https://raw.githubusercontent.com/madmax755/cooking-scheduler/main/docs/screenshots/02-dishes.webp"
+      ],
+      "date_added": "Dec 29 2026",
+      "suggested_by": "@madmax755"
     }
   ]
 }
