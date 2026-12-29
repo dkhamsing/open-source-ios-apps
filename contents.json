@@ -381,6 +381,27 @@
   ],
   "projects": [
     {
+      "title": "Pocketfire",
+      "category-ids": [
+        "productivity"
+      ],
+      "description": "Private, offline AI chat that runs language models on-device and reads documents and photos",
+      "source": "https://github.com/swaraj-khan/pocketfire",
+      "homepage": "https://swaraj-khan.github.io/pocketfire/",
+      "license": "agpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ai",
+        "mlx"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/swaraj-khan/pocketfire/main/docs/assets/screens-light.png"
+      ],
+      "date_added": "Dec 29 2026",
+      "suggested_by": "@swaraj-khan"
+    },
+    {
       "title": "Ente",
       "category-ids": [
         "photo"
