@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1862-green.svg) ![](https://img.shields.io/badge/Updated-December%2028,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1863-green.svg) ![](https://img.shields.io/badge/Updated-December%2029,%202026-lightgrey.svg)
 
 Jump to
 
@@ -34,6 +34,7 @@ Jump to
   - [Widget](#widget) 
 - [File](#file) 
 - [Finance](#finance) 
+- [Food](#food) 
   - [Cryptocurrency](#cryptocurrency) 
 - [Game](#game) 
   - [Cocos2d](#cocos2d) 
@@ -809,6 +810,10 @@ Jump to
   - <a href=https://orchestrator.inc>`https://orchestrator.inc`</a>
   - [` App Store`](https://apps.apple.com/app/id6792552173) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/19/0f/f2/190ff2b0-df38-44c3-80a6-dccac515e4d2/01-hero.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/30/48/9b/30489bec-43ca-31d6-3ec5-2bb810d0176c/02-two-devices.png/320x480bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/9b/a6/89/9ba689c1-0273-4868-c29b-6d7bca13354e/03-device-top.png/320x480bb.jpg'>`Screenshot 3`</a> 
   - `react-native` `expo` `typescript` 
+- [Ordewell](https://github.com/ordewell/ordewell): Talk to one planner that runs coding agents such as Claude Code, Codex and OpenCode on your own computer, and answer their questions while you are away, over an end-to-end encrypted relay
+  - <a href=https://ordewell.ai/iphone>`https://ordewell.ai/iphone`</a>
+  - [` App Store`](https://apps.apple.com/app/id6852482132) <a href='https://ordewell.ai/assets/iphone/plan.webp'>`Screenshot 1`</a>  <a href='https://ordewell.ai/assets/iphone/question.webp'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `ipad` 
 - [Ovenlight](https://github.com/snowy-ghost/ovenlight): Brings the web apps you run on your own computer, like the ones your coding agent builds, to your phone and the phones of the people you share them with, without putting them on the public internet
   - <a href=https://ovenlight.app>`https://ovenlight.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6817561066) <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/launcher-960.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/house-guide-960.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/snowy-ghost/ovenlight/master/site/images/join-960.jpg'>`Screenshot 3`</a> 
@@ -1448,6 +1453,11 @@ File Management — [back to top](#readme)
   -  <a href='https://d33wubrfki0l68.cloudfront.net/da80c0431a6808c8303d250ee79a08ffb4f33f8b/3aa2c/assets/images/ssos_1.gif'>`Screenshot 1`</a> 
   -  `2023` `swift` `fmdb` `iglistkit` `masonry` `snapkit` `swiftcsv` 
   -  ☆`214` 
+## Food 
+ 
+[back to top](#readme) 
+ 
+
 ### Cryptocurrency 
  
 [back to top](#readme) 
