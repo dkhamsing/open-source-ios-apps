@@ -34161,6 +34161,28 @@
       "updated": "2026-11-26 16:14:32 UTC"
     },
     {
+      "title": "Ordewell",
+      "category-ids": [
+        "developer"
+      ],
+      "description": "Talk to one planner that runs coding agents such as Claude Code, Codex and OpenCode on your own computer, and answer their questions while you are away, over an end-to-end encrypted relay",
+      "source": "https://github.com/ordewell/ordewell",
+      "homepage": "https://ordewell.ai/iphone",
+      "itunes": "https://apps.apple.com/app/id6852482132",
+      "license": "apache-2.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://ordewell.ai/assets/iphone/plan.webp",
+        "https://ordewell.ai/assets/iphone/question.webp"
+      ],
+      "date_added": "Dec 28 2026",
+      "suggested_by": "@ac-ciano"
+    },
+    {
       "title": "OSS Weather",
       "category-ids": [
         "weather"
