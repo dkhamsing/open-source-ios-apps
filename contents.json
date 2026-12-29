@@ -38993,6 +38993,33 @@
       ],
       "date_added": "Dec 27 2026",
       "suggested_by": "@L-Chris"
+    },
+    {
+      "title": "Fogón",
+      "category-ids": [
+        "food"
+      ],
+      "description": "Fogón is a private, native recipe library for iOS and macOS, a personal tool for storing, organizing, and cooking recipes you have refined over time",
+      "source": "https://gitlab.com/mezger/fogon",
+      "homepage": "https://gitlab.com/mezger/fogon",
+      "itunes": "https://apps.apple.com/us/app/fog%C3%B3n/id6762530017",
+      "license": "mpl2.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "macos",
+        "cloudkit",
+        "privacy",
+        "ipad",
+        "2026"
+      ],
+      "screenshots": [
+        "https://gitlab.com/mezger/fogon/-/raw/main/Assets/readme/recipe.jpg",
+        "https://gitlab.com/mezger/fogon/-/raw/main/Assets/readme/cooking.jpg".
+        "https://gitlab.com/mezger/fogon/-/raw/main/Assets/readme/library.jpg"
+      ],
+      "date_added": "Dec 29 2026",
+      "suggested_by": "@otmezger"
     }
   ]
 }
