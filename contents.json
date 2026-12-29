@@ -12508,6 +12508,22 @@
       "updated": "2026-09-24 11:39:02 UTC"
     },
     {
+      "title": "News on Air",
+      "category-ids": [
+        "news"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Compare coverage of the same event across languages and switch between translated stories and the originals",
+      "source": "https://github.com/hulutu1987/News-on-Air",
+      "screenshots": ["https://raw.githubusercontent.com/hulutu1987/News-on-Air/v1.3.2/docs/screenshots/iphone-reader-132.png"],
+      "license": "mit",
+      "date_added": "Dec 28 2026",
+      "suggested_by": "@hulutu1987"
+    },
+    {
       "title": "Element X",
       "category-ids": [
         "communication"
