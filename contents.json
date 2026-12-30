@@ -39077,6 +39077,26 @@
       ],
       "date_added": "Dec 27 2026",
       "suggested_by": "@L-Chris"
+    },
+    {
+      "title": "Fall Line: Ski Tracker",
+      "category-ids": [
+        "fitness"
+      ],
+      "tags": [
+        "flutter"
+      ],
+      "description": "Free ski and snowboard tracker that records the day by GPS, splits it into runs and lifts, shows offline piste maps and lets friends see each other on the mountain",
+      "source": "https://github.com/madmax755/fall-line",
+      "homepage": "https://falllineapp.co.uk",
+      "itunes": "https://apps.apple.com/app/id6847429282",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/madmax755/fall-line/main/site/assets/img/track-360.webp",
+        "https://raw.githubusercontent.com/madmax755/fall-line/main/site/assets/img/map-360.webp"
+      ],
+      "date_added": "Dec 29 2026",
+      "suggested_by": "@madmax755"
     }
   ]
 }
