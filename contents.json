@@ -381,6 +381,48 @@
   ],
   "projects": [
     {
+      "title": "Merum",
+      "category-ids": [
+        "notes"
+      ],
+      "description": "Plain-text notes synced through iCloud with a Mac app; anything pasted becomes text",
+      "source": "https://github.com/geragarazagh/merum",
+      "homepage": "https://geragaraza.com/apps/merum/",
+      "itunes": "https://apps.apple.com/app/id6839201907",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/f3/bb/49f3bb94-0ebc-a16b-25ba-d71aaf8f9926/1-book.png/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/af/aa/95afaabd-769d-3a22-b111-bf30ff1c5a40/2-list.png/600x1300bb.jpg"
+      ],
+      "date_added": "Dec 30 2026",
+      "suggested_by": "@geragarazagh"
+    },
+    {
+      "title": "Pocketfire",
+      "category-ids": [
+        "productivity"
+      ],
+      "description": "Private, offline AI chat that runs language models on-device and reads documents and photos",
+      "source": "https://github.com/swaraj-khan/pocketfire",
+      "homepage": "https://swaraj-khan.github.io/pocketfire/",
+      "license": "agpl-3.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ai",
+        "mlx"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/swaraj-khan/pocketfire/main/docs/assets/screens-light.png"
+      ],
+      "date_added": "Dec 29 2026",
+      "suggested_by": "@swaraj-khan"
+    },
+    {
       "title": "Ente",
       "category-ids": [
         "photo"
@@ -9781,6 +9823,26 @@
       "updated": "2026-11-30 01:17:01 UTC"
     },
     {
+      "title": "Madeira",
+      "category-ids": [
+        "emulator"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Runs Windows PC games on iPhone and iPad, no jailbreak needed",
+      "source": "https://github.com/willfaust/Madeira",
+      "homepage": "https://getmadeira.dev",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/library.png",
+        "https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/game-page.png",
+        "https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/store.png"
+      ],
+      "date_added": "Dec 29 2026",
+      "suggested_by": "@camhoc"
+    },
+    {
       "title": "MAME4iOS",
       "category-ids": [
         "emulator"
@@ -10288,6 +10350,33 @@
         "https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/10/fb/5b/10fb5be5-23e8-7788-eb83-1168e3b2585d/mzl.oukftvjn.jpg/460x0w.jpg"
       ],
       "updated": "2022-10-05 00:36:11 UTC"
+    },
+    {
+      "title": "Mapsake",
+      "category-ids": [
+        "travel",
+        "location",
+        "apple-watch"
+      ],
+      "description": "Build a private travel map from Apple Photos, Immich and flight logs, track visited countries, cities and airports, and replay trips on a 3D globe",
+      "source": "https://github.com/swiftyspiffy/Mapsake",
+      "homepage": "https://mapsake.app",
+      "itunes": "https://apps.apple.com/app/id6775122085",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "swiftdata",
+        "mapkit",
+        "watchos"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/atlas.png",
+        "https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/passport.png",
+        "https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/rewind.png"
+      ],
+      "date_added": "Dec 29 2026",
+      "suggested_by": "@swiftyspiffy"
     },
     {
       "title": "Molecules",
@@ -32804,7 +32893,7 @@
         "sample"
       ],
       "description": "Distributed training of an ML model (server/device training)",
-      "source": "https://github.com/denissimon/distributed-model-training",
+      "source": "https://github.com/denissimon/hybrid-collab-ml",
       "license": "mit",
       "stars": 11,
       "tags": [
@@ -39029,6 +39118,26 @@
       ],
       "date_added": "Dec 27 2026",
       "suggested_by": "@L-Chris"
+    },
+    {
+      "title": "Fall Line: Ski Tracker",
+      "category-ids": [
+        "fitness"
+      ],
+      "tags": [
+        "flutter"
+      ],
+      "description": "Free ski and snowboard tracker that records the day by GPS, splits it into runs and lifts, shows offline piste maps and lets friends see each other on the mountain",
+      "source": "https://github.com/madmax755/fall-line",
+      "homepage": "https://falllineapp.co.uk",
+      "itunes": "https://apps.apple.com/app/id6847429282",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/madmax755/fall-line/main/site/assets/img/track-360.webp",
+        "https://raw.githubusercontent.com/madmax755/fall-line/main/site/assets/img/map-360.webp"
+      ],
+      "date_added": "Dec 29 2026",
+      "suggested_by": "@madmax755"
     },
     {
       "title": "Simmer: Cooking Timer",
