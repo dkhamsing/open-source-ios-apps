@@ -39050,6 +39050,29 @@
       ],
       "date_added": "Dec 27 2026",
       "suggested_by": "@L-Chris"
+    },
+    {
+      "title": "FolderSync",
+      "category-ids": [
+        "file"
+      ],
+      "description": "Sync folders and back up photos directly between phones and computers, without an account or cloud storage",
+      "source": "https://github.com/maxwelllin-kingkey/foldersync",
+      "homepage": "https://streaming-cdn.ewin888.com/products/foldersync",
+      "itunes": "https://apps.apple.com/app/id6843937914",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "go",
+        "webrtc"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/99/18/c39918cc-bb01-a393-0122-d6cb333689bf/iphone-1.png/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/4c/d0/784cd085-cbae-d1cf-1502-f3d17e723f2d/iphone-2.png/600x1300bb.jpg"
+      ],
+      "date_added": "Dec 30 2026",
+      "suggested_by": "@maxwelllin-kingkey"
     }
   ]
 }
