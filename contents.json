@@ -10311,6 +10311,33 @@
       "updated": "2022-10-05 00:36:11 UTC"
     },
     {
+      "title": "Mapsake",
+      "category-ids": [
+        "travel",
+        "location",
+        "apple-watch"
+      ],
+      "description": "Build a private travel map from Apple Photos, Immich and flight logs, track visited countries, cities and airports, and replay trips on a 3D globe",
+      "source": "https://github.com/swiftyspiffy/Mapsake",
+      "homepage": "https://mapsake.app",
+      "itunes": "https://apps.apple.com/app/id6775122085",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "swiftdata",
+        "mapkit",
+        "watchos"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/atlas.png",
+        "https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/passport.png",
+        "https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/rewind.png"
+      ],
+      "date_added": "Dec 29 2026",
+      "suggested_by": "@swiftyspiffy"
+    },
+    {
       "title": "Molecules",
       "category-ids": [
         "content"
