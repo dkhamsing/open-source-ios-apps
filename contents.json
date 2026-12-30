@@ -39181,6 +39181,26 @@
       ],
       "date_added": "Dec 29 2026",
       "suggested_by": "@madmax755"
+    },
+    {
+      "title": "Humming",
+      "category-ids": [
+        "productivity"
+      ],
+      "tags": [
+        "swift",
+        "ipad"
+      ],
+      "description": "Offline voice typing keyboard and dictation app using Apple's on-device speech recognition with Avro Bangla support",
+      "source": "https://github.com/muhib-karim/humming-keyboard",
+      "homepage": "https://muhib-karim.github.io/humming-keyboard/",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/muhib-karim/humming-keyboard/main/docs/screenshots/ios_dictate.png",
+        "https://raw.githubusercontent.com/muhib-karim/humming-keyboard/main/docs/screenshots/ios_keyboard.png"
+      ],
+      "date_added": "Dec 30 2026",
+      "suggested_by": "@muhib-karim"
     }
   ]
 }
