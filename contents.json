@@ -381,6 +381,30 @@
   ],
   "projects": [
     {
+      "title": "SpeedRead",
+      "category-ids": [
+        "media",
+        "apple-watch"
+      ],
+      "description": "E-reader that plays EPUB and PDF books one word at a time (RSVP) at 100 to 1,500 words per minute, starting from any word you tap, with an Apple Watch app and OPDS library browsing",
+      "source": "https://github.com/legitimate-apps/SpeedRead",
+      "homepage": "https://legitimateapps.com/speedread",
+      "itunes": "https://apps.apple.com/app/id6771221242",
+      "license": "apache-2.0",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad",
+        "watchos"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/22/8d/a8228d77-1c34-27e4-d9f1-3dc01e31e6d3/01.png/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/63/92/13639289-ff5d-67ec-b23e-fc53f6165110/02.png/600x1300bb.jpg"
+      ],
+      "date_added": "Dec 30 2026",
+      "suggested_by": "@legitimate-apps"
+    },
+    {
       "title": "Merum",
       "category-ids": [
         "notes"
