@@ -30887,6 +30887,27 @@
       "updated": "2024-10-12 04:56:33 UTC"
     },
     {
+      "title": "BGM",
+      "category-ids": [
+        "github"
+      ],
+      "description": "Unofficial GitHub client with pull request reviews, Actions, repository settings, insights and widgets",
+      "source": "https://github.com/Kuucheen/BGM",
+      "license": "mit",
+      "tags": [
+        "kotlin",
+        "swift",
+        "kmp"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/Kuucheen/BGM/main/docs/screenshots/repository.webp",
+        "https://raw.githubusercontent.com/Kuucheen/BGM/main/docs/screenshots/review.webp",
+        "https://raw.githubusercontent.com/Kuucheen/BGM/main/docs/screenshots/actions.webp"
+      ],
+      "date_added": "Dec 30 2026",
+      "suggested_by": "@Kuucheen"
+    },
+    {
       "title": "Motivator",
       "description": "Countdown for how much more you can make today",
       "category-ids": [
