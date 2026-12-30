@@ -9802,6 +9802,26 @@
       "updated": "2026-11-30 01:17:01 UTC"
     },
     {
+      "title": "Madeira",
+      "category-ids": [
+        "emulator"
+      ],
+      "tags": [
+        "swift"
+      ],
+      "description": "Runs Windows PC games on iPhone and iPad, no jailbreak needed",
+      "source": "https://github.com/willfaust/Madeira",
+      "homepage": "https://getmadeira.dev",
+      "license": "gpl-3.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/library.png",
+        "https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/game-page.png",
+        "https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/store.png"
+      ],
+      "date_added": "Dec 29 2026",
+      "suggested_by": "@camhoc"
+    },
+    {
       "title": "MAME4iOS",
       "category-ids": [
         "emulator"
