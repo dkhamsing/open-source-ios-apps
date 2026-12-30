@@ -381,6 +381,27 @@
   ],
   "projects": [
     {
+      "title": "Merum",
+      "category-ids": [
+        "notes"
+      ],
+      "description": "Plain-text notes synced through iCloud with a Mac app; anything pasted becomes text",
+      "source": "https://github.com/geragarazagh/merum",
+      "homepage": "https://geragaraza.com/apps/merum/",
+      "itunes": "https://apps.apple.com/app/id6839201907",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/f3/bb/49f3bb94-0ebc-a16b-25ba-d71aaf8f9926/1-book.png/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/af/aa/95afaabd-769d-3a22-b111-bf30ff1c5a40/2-list.png/600x1300bb.jpg"
+      ],
+      "date_added": "Dec 30 2026",
+      "suggested_by": "@geragarazagh"
+    },
+    {
       "title": "Pocketfire",
       "category-ids": [
         "productivity"
