@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1865-green.svg) ![](https://img.shields.io/badge/Updated-December%2029,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1872-green.svg) ![](https://img.shields.io/badge/Updated-December%2030,%202026-lightgrey.svg)
 
 Jump to
 
@@ -270,6 +270,10 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/khabit/id1533656718) <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_3.png'>`Screenshot 3`</a> 
   -  `2023` `swift` `swiftui` 
   -  ☆`67` 
+- [Mapsake](https://github.com/swiftyspiffy/Mapsake): Build a private travel map from Apple Photos, Immich and flight logs, track visited countries, cities and airports, and replay trips on a 3D globe
+  - <a href=https://mapsake.app>`https://mapsake.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6775122085) <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/atlas.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/passport.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/rewind.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `swiftdata` `mapkit` `watchos` 
 - [Nano Buddha](https://github.com/knorthfield/nano-buddha): Meditation timer with no clock: a singing bowl rings after a slightly random time, and each completed sit quietly grows 15 seconds longer. iPhone, iPad, Watch, TV and Mac; logs Mindful Minutes to Health
   - [` App Store`](https://apps.apple.com/app/id6824602807) <a href='https://raw.githubusercontent.com/knorthfield/nano-buddha/main/AppStore/screenshots/iphone/1-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/knorthfield/nano-buddha/main/AppStore/screenshots/iphone/2-sit.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/knorthfield/nano-buddha/main/AppStore/screenshots/watch/2-sit.png'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` 
@@ -1120,6 +1124,10 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/ish-shell/id1436902243) <a href='https://raw.githubusercontent.com/PseudonymPatel/images/master/E0617EC4-E004-4DD0-B642-52BA4A189468.jpeg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/PseudonymPatel/images/master/13DA476F-FF82-45F9-8820-710D34711ADC.jpeg'>`Screenshot 2`</a> 
   -  `2026` `c` `obj-c` 
   -  ☆`20815` 
+- [Madeira](https://github.com/willfaust/Madeira): Runs Windows PC games on iPhone and iPad, no jailbreak needed
+  - <a href=https://getmadeira.dev>`https://getmadeira.dev`</a>
+  -  <a href='https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/library.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/game-page.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/willfaust/Madeira/main/docs/assets/screenshots/store.png'>`Screenshot 3`</a> 
+  - `swift` 
 - [MAME4iOS](https://github.com/yoshisuga/MAME4iOS): MAME frontend
   -  <a href='https://i.ytimg.com/vi/Gj5LQN5iing/hqdefault.jpg'>`Screenshot 1`</a> 
   -  `2026` `objc` 
@@ -1338,6 +1346,10 @@ File Management — [back to top](#readme)
   -  <a href='https://raw.githubusercontent.com/Augustyniak/FileExplorer/master/Resources/General.gif'>`Screenshot 1`</a> 
   -  `2021` `swift` 
   -  ☆`752` 
+- [FolderSync](https://github.com/maxwelllin-kingkey/foldersync): Sync folders and back up photos directly between phones and computers, without an account or cloud storage
+  - <a href=https://streaming-cdn.ewin888.com/products/foldersync>`https://streaming-cdn.ewin888.com/products/foldersync`</a>
+  - [` App Store`](https://apps.apple.com/app/id6843937914) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c3/99/18/c39918cc-bb01-a393-0122-d6cb333689bf/iphone-1.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/78/4c/d0/784cd085-cbae-d1cf-1502-f3d17e723f2d/iphone-2.png/600x1300bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `go` `webrtc` 
 - [kDrive](https://github.com/Infomaniak/ios-kDrive): Secure cloud to collaborate online, access your documents and files on all your devices
   - <a href=https://www.infomaniak.com/en/kdrive>`https://www.infomaniak.com/en/kdrive`</a>
   - [` App Store`](https://apps.apple.com/app/infomaniak-kdrive/id1482778676) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple115/v4/fd/5e/eb/fd5eeb3a-6bef-a79f-b3f6-f6dacd824b8e/2da2a5e3-f988-4215-931a-58f58c9b9a66_mobile-6.5-1.png/600x0w.png'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple125/v4/8e/a7/72/8ea772cc-81d0-112f-ee4b-c475a92501bc/0c9b7def-a516-4116-92b4-7fa131519ac3_mobile-6.5-2.png/600x0w.png'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple125/v4/c5/ca/17/c5ca17ff-2950-0ec1-ab91-4e02f8d0947f/1391ef65-23e7-44b7-9c64-62bb35d84f80_mobile-6.5-3.png/600x0w.png'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple125/v4/d7/de/85/d7de854f-c3b4-269d-9777-0252d4933666/9eef055e-3d6b-4bf0-9ab4-a0d6d9b9055b_mobile-6.5-4.png/600x0w.png'>`Screenshot 4`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple115/v4/1a/cd/2a/1acd2a04-49eb-94f5-fca3-6fc9c1e4ada5/df89351c-147d-457f-ba48-e6765e6a24c2_mobile-6.5-5.png/600x0w.png'>`Screenshot 5`</a> 
@@ -1501,6 +1513,10 @@ File Management — [back to top](#readme)
 [back to top](#readme) 
  
 
+- [Simmer: Cooking Timer](https://github.com/madmax755/cooking-scheduler): Free cooking timer and meal planner that works backwards from the serving time to schedule prep, oven preheating, cooking and resting across several dishes
+  - <a href=https://simmer.maxkendall.com>`https://simmer.maxkendall.com`</a>
+  - [` App Store`](https://apps.apple.com/app/id6852441808) <a href='https://raw.githubusercontent.com/madmax755/cooking-scheduler/main/docs/screenshots/01-timeline.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/madmax755/cooking-scheduler/main/docs/screenshots/02-dishes.webp'>`Screenshot 2`</a> 
+  - `flutter` 
 ## Game 
  
 [back to top](#readme) 
@@ -2032,6 +2048,10 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/id6791739610) <a href='https://github.com/dredfort42/dredfit/blob/develop/store/appstore/screenshots/en/s1.png?raw=true'>`Screenshot 1`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`4` 
+- [Fall Line: Ski Tracker](https://github.com/madmax755/fall-line): Free ski and snowboard tracker that records the day by GPS, splits it into runs and lifts, shows offline piste maps and lets friends see each other on the mountain
+  - <a href=https://falllineapp.co.uk>`https://falllineapp.co.uk`</a>
+  - [` App Store`](https://apps.apple.com/app/id6847429282) <a href='https://raw.githubusercontent.com/madmax755/fall-line/main/site/assets/img/track-360.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/madmax755/fall-line/main/site/assets/img/map-360.webp'>`Screenshot 2`</a> 
+  - `flutter` 
 - [Gym Routine Tracker](https://github.com/open-trackers/Gym-Routine-Tracker-Watch-App): Minimalist workout tracker
   - [` App Store`](https://apps.apple.com/app/gym-routine-tracker/id6444747204) <a href='https://raw.githubusercontent.com/gym-routine-tracker/gym-routine-tracker.github.io/gh-pages/assets/images/exercise-run-display.png'>`Screenshot 1`</a> 
   -  `2023` `swift` `swiftui` 
@@ -2148,6 +2168,10 @@ https://www.apple.com/researchkit/ — [back to top](#readme)
 - [Landmarks](https://developer.apple.com/tutorials/swiftui/creating-and-combining-views): Discover and share places you love
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/b86fb1dd-b11d-4254-bed7-cd6a81545710'>`Screenshot 1`</a> 
   - `swift` `swiftui` `mapkit` 
+- [Mapsake](https://github.com/swiftyspiffy/Mapsake): Build a private travel map from Apple Photos, Immich and flight logs, track visited countries, cities and airports, and replay trips on a 3D globe
+  - <a href=https://mapsake.app>`https://mapsake.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6775122085) <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/atlas.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/passport.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/rewind.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `swiftdata` `mapkit` `watchos` 
 - [Miataru](https://github.com/miataru/miataru-ios-client): Location tracking where data can be shared over public or private servers
   - <a href=https://miataru.com/ios/>`https://miataru.com/ios/`</a>
   - [` App Store`](https://apps.apple.com/app/id717539389) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple118/v4/6a/b0/f6/6ab0f684-a286-16d9-199d-89b4307590ac/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/64/49/47/64494743-7090-202f-344d-4d1750755ac4/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/1d/31/e6/1d31e607-ebbc-8dda-7b48-d4361667e152/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/85/f6/a1/85f6a122-2962-a4be-126e-f2c97804caaf/pr_source.png/460x0w.jpg'>`Screenshot 4`</a> 
@@ -3082,6 +3106,10 @@ https://newsapi.org/ — [back to top](#readme)
 - [Oralo](https://github.com/CH563/oralo): AI teleprompter that follows your voice on-device, waits when you pause, and helps you find your place after going off script
   - [` App Store`](https://apps.apple.com/us/app/oralo-ai-teleprompter/id6835449605) <a href='https://raw.githubusercontent.com/CH563/oralo/main/docs/assets/screenshots-en.webp'>`Screenshot 1`</a> 
   - `swift` `swiftui` `ai` 
+- [Pocketfire](https://github.com/swaraj-khan/pocketfire): Private, offline AI chat that runs language models on-device and reads documents and photos
+  - <a href=https://swaraj-khan.github.io/pocketfire/>`https://swaraj-khan.github.io/pocketfire/`</a>
+  -  <a href='https://raw.githubusercontent.com/swaraj-khan/pocketfire/main/docs/assets/screens-light.png'>`Screenshot 1`</a> 
+  - `swift` `swiftui` `ai` `mlx` 
 - [PomPadDo](https://github.com/amikhaylin/pompaddo): A personal task manager / planner
   - [` App Store`](https://apps.apple.com/app/id6742197499) <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/mac-today.png'>`Screenshot 1`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/mac-project.png'>`Screenshot 2`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/mac-timer.png'>`Screenshot 3`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/iphone-today.png'>`Screenshot 4`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/iphone-section.png'>`Screenshot 5`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/iphone-project.png'>`Screenshot 6`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/watch-today.png'>`Screenshot 7`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/watch-section.png'>`Screenshot 8`</a>  <a href='https://github.com/amikhaylin/pompaddo/raw/master/page-pix/watch-menu.png'>`Screenshot 9`</a> 
   -  `2026` `swift` `swiftui` `swiftdata` 
@@ -3156,7 +3184,7 @@ https://newsapi.org/ — [back to top](#readme)
 - [Dart-Realtime](https://github.com/wiroai/Dart-Realtime): Realtime voice AI example for Flutter: a live two-way voice conversation you can interrupt, live speech-to-text from the microphone and streaming text-to-speech, over the Wiro AI API (needs a Wiro AI API key)
   -  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/conversation.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/transcription.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/speech.png'>`Screenshot 3`</a> 
   - `flutter` `dart` 
-- [Distributed Model Training](https://github.com/denissimon/distributed-model-training): Distributed training of an ML model (server/device training)
+- [Distributed Model Training](https://github.com/denissimon/hybrid-collab-ml): Distributed training of an ML model (server/device training)
   -  <a href='https://raw.githubusercontent.com/denissimon/distributed-model-training/master/Images/iOS-app-screenshot.png'>`Screenshot 1`</a> 
   -  `2025` `swift` 
   -  ☆`11` 
@@ -3675,6 +3703,10 @@ https://joinmastodon.org — [back to top](#readme)
   -  <a href='https://github.com/KrauseFx/MajorKey/blob/master/screenshot.png'>`Screenshot 1`</a> 
   -  `2022` `swift` 
   -  ☆`185` 
+- [Merum](https://github.com/geragarazagh/merum): Plain-text notes synced through iCloud with a Mac app; anything pasted becomes text
+  - <a href=https://geragaraza.com/apps/merum/>`https://geragaraza.com/apps/merum/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6839201907) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/49/f3/bb/49f3bb94-0ebc-a16b-25ba-d71aaf8f9926/1-book.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/95/af/aa/95afaabd-769d-3a22-b111-bf30ff1c5a40/2-list.png/600x1300bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `ipad` 
 - [NoteGen](https://github.com/codexu/note-gen): Capture scattered information and organize it into Markdown notes with AI
   - <a href=https://notegen.top/>`https://notegen.top/`</a>
   -  <a href='https://s2.loli.net/2025/12/22/jlpEP2c6ogwHhIA.png'>`Screenshot 1`</a> 
@@ -3744,6 +3776,10 @@ https://joinmastodon.org — [back to top](#readme)
 - [Flight Search](https://github.com/MarcinusX/flutter_ui_challenge_flight_search)
   -  `2021` `flutter` `dart` 
   -  ☆`1003` 
+- [Mapsake](https://github.com/swiftyspiffy/Mapsake): Build a private travel map from Apple Photos, Immich and flight logs, track visited countries, cities and airports, and replay trips on a 3D globe
+  - <a href=https://mapsake.app>`https://mapsake.app`</a>
+  - [` App Store`](https://apps.apple.com/app/id6775122085) <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/atlas.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/passport.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/rewind.png'>`Screenshot 3`</a> 
+  - `swift` `swiftui` `swiftdata` `mapkit` `watchos` 
 - [Themoji](https://github.com/themoji/ios): Use Emojis to communicate while traveling
   -  <a href='https://github.com/Themoji/themoji.me/blob/gh-pages/ThemojiIdea.jpg?raw=true'>`Screenshot 1`</a> 
   -  `2023` `swift` 
