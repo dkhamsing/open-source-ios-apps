@@ -39204,6 +39204,27 @@
       ],
       "date_added": "Dec 29 2026",
       "suggested_by": "@madmax755"
+    },
+    {
+      "title": "Luthier",
+      "category-ids": [
+        "education"
+      ],
+      "description": "Book reader for learning a language: tap a word to look it up offline, mark how well you know it and sync through iCloud Drive",
+      "source": "https://github.com/Xiao-La/Luthier",
+      "homepage": "https://joyslog.top/luthier/en/",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://joyslog.top/images/luthier/phone.webp",
+        "https://joyslog.top/images/luthier/phone-word.webp"
+      ],
+      "date_added": "Dec 31 2026",
+      "suggested_by": "@Xiao-La"
     }
   ]
 }
