@@ -39363,6 +39363,25 @@
       ],
       "date_added": "Dec 31 2026",
       "suggested_by": "@Xiao-La"
+    },
+    {
+      "title": "Anachronano",
+      "tags": [
+        "swift",
+        "c"
+      ],
+      "description": "Run the original iPod nano 6G and 7G firmware and play music in the nano’s Music app",
+      "source": "https://github.com/surfine/Anachronano",
+      "license": "other",
+      "screenshots": [
+        "https://raw.githubusercontent.com/surfine/Anachronano/main/docs/tour/firmware-home.jpg",
+        "https://raw.githubusercontent.com/surfine/Anachronano/main/docs/tour/nano6-home.jpg"
+      ],
+      "date_added": "Dec 31 2026",
+      "suggested_by": "@surfine",
+      "category-ids": [
+        "emulator"
+      ]
     }
   ]
 }
