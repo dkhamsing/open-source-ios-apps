@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1873-green.svg) ![](https://img.shields.io/badge/Updated-December%2031,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1878-green.svg) ![](https://img.shields.io/badge/Updated-December%2031,%202026-lightgrey.svg)
 
 Jump to
 
@@ -707,6 +707,8 @@ Jump to
   - <a href=https://codenomad.neuralnomadsai.org/>`https://codenomad.neuralnomadsai.org/`</a>
   -  <a href='https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/docs/screenshots/codenomad-tour-poster.jpg'>`Screenshot 1`</a> 
   - `rust` `ai` `opencode` 
+- [codex go](https://github.com/chongyangzhang92-hub/codex-go): Open-source mobile AI workspace and native SwiftUI client for Codex CLI with multi-model BYOK support (DeepSeek, Claude, Gemini, Qwen, OpenAI API, local models).
+  - <a href=https://solnext.app>`https://solnext.app`</a>
 - [Codync](https://github.com/leepokai/Codync): Message the coding agents on your computer (Claude Code, Codex, Gemini and more) as persistent bots, with approvals, push notifications, remote screen and voice calls
   - <a href=https://www.codync.dev>`https://www.codync.dev`</a>
   - [` App Store`](https://apps.apple.com/app/codync/id6760984418) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/40/92/a2/4092a244-6d5f-52f2-f161-98f5a0c41fdd/01-hero.png/392x696bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5e/42/b6/5e42b681-fc15-2d72-a2df-2f16a9dac4fd/02-device-top.png/392x696bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/3c/d6/55/3cd655cd-aad7-e5b9-4c0b-fe8907c70b5b/03-device-bottom.png/392x696bb.jpg'>`Screenshot 3`</a> 
@@ -1045,6 +1047,10 @@ Jump to
   -  <a href='https://raw.githubusercontent.com/peterzhang0216/lexa/main/screenshots/01_home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/peterzhang0216/lexa/main/screenshots/02_study_front.png'>`Screenshot 2`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`1` 
+- [Luthier](https://github.com/Xiao-La/Luthier): Book reader for learning a language: tap a word to look it up offline, mark how well you know it and sync through iCloud Drive
+  - <a href=https://joyslog.top/luthier/en/>`https://joyslog.top/luthier/en/`</a>
+  -  <a href='https://joyslog.top/images/luthier/phone.webp'>`Screenshot 1`</a>  <a href='https://joyslog.top/images/luthier/phone-word.webp'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `ipad` 
 - [Med Herb Lens](https://github.com/trientran/oriental-herb-lens): Offline plant identification with 4,799 medicinal plants, plus training your own plant identifier on the phone; built with Kotlin Multiplatform and Compose Multiplatform
   - <a href=https://medherblens.com>`https://medherblens.com`</a>
   - [` App Store`](https://apps.apple.com/app/id6819173768) <a href='https://raw.githubusercontent.com/trientran/oriental-herb-lens/master/play-store-screenshots/phone-1-identify.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/trientran/oriental-herb-lens/master/play-store-screenshots/phone-5-train.png'>`Screenshot 2`</a> 
@@ -3074,6 +3080,10 @@ https://newsapi.org/ — [back to top](#readme)
   - <a href=https://generatortracker.yuri-val.dev>`https://generatortracker.yuri-val.dev`</a>
   - [` App Store`](https://apps.apple.com/app/id6819560707) <a href='https://raw.githubusercontent.com/yuri-val/GeneratorTracker/main/marketing/article/images/ios-en-home.jpg'>`Screenshot 1`</a> 
   -  `2026` `react-native` `expo` `typescript` `firebase` 
+- [Humming](https://github.com/muhib-karim/humming-keyboard): Offline voice typing keyboard and dictation app using Apple's on-device speech recognition with Avro Bangla support
+  - <a href=https://muhib-karim.github.io/humming-keyboard/>`https://muhib-karim.github.io/humming-keyboard/`</a>
+  -  <a href='https://raw.githubusercontent.com/muhib-karim/humming-keyboard/main/docs/screenshots/ios_dictate.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/muhib-karim/humming-keyboard/main/docs/screenshots/ios_keyboard.png'>`Screenshot 2`</a> 
+  - `swift` `ipad` 
 - [iTalk](https://github.com/Almurat123/italk): AI chat client built with SwiftUI, featuring voice and text conversations, local models, and OpenAI-compatible APIs
   -  <a href='https://raw.githubusercontent.com/Almurat123/italk/main/docs/product/images/voice.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Almurat123/italk/main/docs/product/images/chat.jpg'>`Screenshot 2`</a> 
   - `swift` `swiftui` `ai` 
@@ -3325,6 +3335,10 @@ https://newsapi.org/ — [back to top](#readme)
 - [Sleeve Price](https://github.com/andreagrandi/sleeve-price): Photograph a vinyl record's cover or barcode to see the lowest price on Discogs for each pressing
   - <a href=https://www.sleeveprice.app>`https://www.sleeveprice.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6848826272) <a href='https://raw.githubusercontent.com/andreagrandi/sleeve-price/master/screenshots/edited/01-camera-low-tide-radio.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/andreagrandi/sleeve-price/master/screenshots/05-result.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
+- [The Tin](https://github.com/the-tin-app/the_tin): Trading card collection tracker with on-device card scanning, daily market prices, and price history
+  - <a href=https://thetinapp.com>`https://thetinapp.com`</a>
+  - [` App Store`](https://apps.apple.com/app/id6788516920) <a href='https://raw.githubusercontent.com/the-tin-app/the_tin/main/site/assets/shot-scan.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/the-tin-app/the_tin/main/site/assets/shot-tin.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/the-tin-app/the_tin/main/site/assets/shot-prices.jpg'>`Screenshot 3`</a> 
   - `swift` `swiftui` 
 - [ZBar Barcode Reader](https://sourceforge.net/projects/zbar/): A comprehensive barcode reader
   - `objc` 
@@ -3773,6 +3787,10 @@ https://joinmastodon.org — [back to top](#readme)
 [back to top](#readme) 
  
 
+- [Biclou](https://github.com/poka-IT/biclou): Bike-share client for 20 JCDecaux Cyclocity networks (vélôToulouse, Vélo'v, Villo!, dublinbikes...) with dock-aware trip planning and live arrival monitoring
+  - <a href=https://biclou-city.fr>`https://biclou-city.fr`</a>
+  - [` App Store`](https://apps.apple.com/fr/app/biclou-v%C3%A9lo-en-libre-service/id6847208932)
+  - `flutter` 
 - [Flight Search](https://github.com/MarcinusX/flutter_ui_challenge_flight_search)
   -  `2021` `flutter` `dart` 
   -  ☆`1003` 

@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **421** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **423** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -1844,6 +1844,10 @@ https://newsapi.org/ — [back to top](#readme)
   - <a href=https://www.sleeveprice.app>`https://www.sleeveprice.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6848826272) <a href='https://raw.githubusercontent.com/andreagrandi/sleeve-price/master/screenshots/edited/01-camera-low-tide-radio.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/andreagrandi/sleeve-price/master/screenshots/05-result.png'>`Screenshot 2`</a> 
   - `swift` `swiftui` 
+- [The Tin](https://github.com/the-tin-app/the_tin): Trading card collection tracker with on-device card scanning, daily market prices, and price history
+  - <a href=https://thetinapp.com>`https://thetinapp.com`</a>
+  - [` App Store`](https://apps.apple.com/app/id6788516920) <a href='https://raw.githubusercontent.com/the-tin-app/the_tin/main/site/assets/shot-scan.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/the-tin-app/the_tin/main/site/assets/shot-tin.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/the-tin-app/the_tin/main/site/assets/shot-prices.jpg'>`Screenshot 3`</a> 
+  - `swift` `swiftui` 
 ## Security 
  
 [back to top](#readme) 
@@ -2201,6 +2205,10 @@ https://joinmastodon.org — [back to top](#readme)
 [back to top](#readme) 
  
 
+- [Biclou](https://github.com/poka-IT/biclou): Bike-share client for 20 JCDecaux Cyclocity networks (vélôToulouse, Vélo'v, Villo!, dublinbikes...) with dock-aware trip planning and live arrival monitoring
+  - <a href=https://biclou-city.fr>`https://biclou-city.fr`</a>
+  - [` App Store`](https://apps.apple.com/fr/app/biclou-v%C3%A9lo-en-libre-service/id6847208932)
+  - `flutter` 
 - [Mapsake](https://github.com/swiftyspiffy/Mapsake): Build a private travel map from Apple Photos, Immich and flight logs, track visited countries, cities and airports, and replay trips on a 3D globe
   - <a href=https://mapsake.app>`https://mapsake.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6775122085) <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/atlas.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/passport.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/rewind.png'>`Screenshot 3`</a> 
