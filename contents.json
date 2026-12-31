@@ -38360,6 +38360,31 @@
       "suggested_by": "@jhancock1975"
     },
     {
+      "title": "Pocket Distro",
+      "category-ids": [
+        "terminal",
+        "emulator"
+      ],
+      "description": "Runs Debian and seven other Linux distributions on the device, with apt, Python and tmux in a terminal; an optional purchase adds a desktop with windows",
+      "source": "https://github.com/pocketdistro/pocketdistro",
+      "homepage": "https://pocketdistro.com",
+      "itunes": "https://apps.apple.com/app/id6838355342",
+      "license": "gpl-3.0",
+      "tags": [
+        "c",
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/iphone-1-fetch.jpg",
+        "https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/v110-iphone-2.jpg",
+        "https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/v101-2-distros.jpg"
+      ],
+      "date_added": "Dec 30 2026",
+      "suggested_by": "@heyobi"
+    },
+    {
       "title": "Earnline",
       "category-ids": [
         "finance"
