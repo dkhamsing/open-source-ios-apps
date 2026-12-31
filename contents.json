@@ -38211,6 +38211,30 @@
       "suggested_by": "@wiltodelta"
     },
     {
+      "title": "ACPlay",
+      "category-ids": [
+        "game"
+      ],
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad",
+        "tvos",
+        "remote-play"
+      ],
+      "description": "Remote play and local PC game streaming client for PS5/PS4 consoles and Sunshine Windows hosts with controller-first tvOS navigation, network check and button remapping",
+      "source": "https://github.com/zhangwei798879/acplay",
+      "homepage": "https://zhangwei798879.github.io/acplay/",
+      "itunes": "https://apps.apple.com/app/id6842929050",
+      "license": "agpl-3.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/ee/fb/e3eefb84-8908-7014-1817-1652e51839da/iphone-1-v102.png/1286x578bb.webp",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/fa/29/b5fa299d-7d22-1023-97a9-2416bf7cef07/iphone-2-v102.png/1286x578bb.webp"
+      ],
+      "date_added": "Dec 14 2026",
+      "suggested_by": "@zhangwei798879"
+    },
+    {
       "title": "P-Pass",
       "category-ids": [
         "photo"
