@@ -569,6 +569,17 @@
       "updated": "2026-11-18 19:36:44 UTC"
     },
     {
+      "title": "codex go",
+      "category-ids": [
+        "developer"
+      ],
+      "description": "Open-source mobile AI workspace and native SwiftUI client for Codex CLI with multi-model BYOK support (DeepSeek, Claude, Gemini, Qwen, OpenAI API, local models).",
+      "source": "https://github.com/chongyangzhang92-hub/codex-go",
+      "homepage": "https://solnext.app",
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@chongyangzhang92-hub"
+    },
+    {
       "title": "Kurozora",
       "category-ids": [
         "official"
