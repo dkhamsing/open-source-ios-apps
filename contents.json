@@ -5287,6 +5287,22 @@
       "updated": "2021-02-28 15:58:30 UTC"
     },
     {
+      "title": "Biclou",
+      "category-ids": [
+        "travel"
+      ],
+      "tags": [
+        "flutter"
+      ],
+      "description": "Bike-share client for 20 JCDecaux Cyclocity networks (vélôToulouse, Vélo'v, Villo!, dublinbikes...) with dock-aware trip planning and live arrival monitoring",
+      "license": "gpl-3.0",
+      "source": "https://github.com/poka-IT/biclou",
+      "itunes": "https://apps.apple.com/fr/app/biclou-v%C3%A9lo-en-libre-service/id6847208932",
+      "homepage": "https://biclou-city.fr",
+      "date_added": "Dec 21 2026",
+      "suggested_by": "@poka-IT"
+    },
+    {
       "title": "xkcd Open Source",
       "category-ids": [
         "content"
