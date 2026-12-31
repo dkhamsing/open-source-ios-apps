@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1872-green.svg) ![](https://img.shields.io/badge/Updated-December%2030,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1873-green.svg) ![](https://img.shields.io/badge/Updated-December%2031,%202026-lightgrey.svg)
 
 Jump to
 
@@ -270,10 +270,6 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/khabit/id1533656718) <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_1.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_2.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/elkiwy/KHabit/master/Screenshots/KHabit_3.png'>`Screenshot 3`</a> 
   -  `2023` `swift` `swiftui` 
   -  ☆`67` 
-- [Mapsake](https://github.com/swiftyspiffy/Mapsake): Build a private travel map from Apple Photos, Immich and flight logs, track visited countries, cities and airports, and replay trips on a 3D globe
-  - <a href=https://mapsake.app>`https://mapsake.app`</a>
-  - [` App Store`](https://apps.apple.com/app/id6775122085) <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/atlas.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/passport.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/rewind.png'>`Screenshot 3`</a> 
-  - `swift` `swiftui` `swiftdata` `mapkit` `watchos` 
 - [Nano Buddha](https://github.com/knorthfield/nano-buddha): Meditation timer with no clock: a singing bowl rings after a slightly random time, and each completed sit quietly grows 15 seconds longer. iPhone, iPad, Watch, TV and Mac; logs Mindful Minutes to Health
   - [` App Store`](https://apps.apple.com/app/id6824602807) <a href='https://raw.githubusercontent.com/knorthfield/nano-buddha/main/AppStore/screenshots/iphone/1-home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/knorthfield/nano-buddha/main/AppStore/screenshots/iphone/2-sit.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/knorthfield/nano-buddha/main/AppStore/screenshots/watch/2-sit.png'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` 
@@ -949,6 +945,10 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/libterm/id1380911705) <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/ea79adef-7060-4696-998b-fd147b103083'>`Screenshot 1`</a> 
   -  `2024` `swift` `ipad` 
   -  ☆`689` 
+- [Pocket Distro](https://github.com/pocketdistro/pocketdistro): Runs Debian and seven other Linux distributions on the device, with apt, Python and tmux in a terminal; an optional purchase adds a desktop with windows
+  - <a href=https://pocketdistro.com>`https://pocketdistro.com`</a>
+  - [` App Store`](https://apps.apple.com/app/id6838355342) <a href='https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/iphone-1-fetch.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/v110-iphone-2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/v101-2-distros.jpg'>`Screenshot 3`</a> 
+  - `swift` `c` `swiftui` `ipad` 
 - [Pockterm](https://github.com/jhancock1975/pockterm): SSH and mosh client with tmux reconnect, SFTP, port forwarding, Secure Enclave keys, and a full-screen terminal on video glasses or an external display; no account, no tracking
   - <a href=https://pockterm.com>`https://pockterm.com`</a>
   - [` App Store`](https://apps.apple.com/app/id6789968094) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/4b/f3/53/4bf35335-7ec6-8a29-aae5-a62953e49e9c/shot-glasses-en-US.png/320x480bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/77/81/d27781d7-d22b-c85d-79a7-16112ae2b9c9/shot-en-1-live-theme-switch.png/320x480bb.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/d4/d6/6f/d4d66f0f-1171-f4d4-e894-3f7ad0efb3c7/shot-en-2-terminal-theme.png/320x480bb.jpg'>`Screenshot 3`</a> 
@@ -1137,6 +1137,10 @@ Jump to
   -  <a href='https://namedfork.net/images/minivmac4ios/keyboard.png'>`Screenshot 1`</a> 
   -  `2026` `objc` 
   -  ☆`601` 
+- [Pocket Distro](https://github.com/pocketdistro/pocketdistro): Runs Debian and seven other Linux distributions on the device, with apt, Python and tmux in a terminal; an optional purchase adds a desktop with windows
+  - <a href=https://pocketdistro.com>`https://pocketdistro.com`</a>
+  - [` App Store`](https://apps.apple.com/app/id6838355342) <a href='https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/iphone-1-fetch.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/v110-iphone-2.jpg'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/v101-2-distros.jpg'>`Screenshot 3`</a> 
+  - `swift` `c` `swiftui` `ipad` 
 - [Pomelo](https://gitlab.com/pomelo-emu/Pomelo): Nintendo Switch emulator
   -  <a href='https://gitlab.com/pomelo-emu/Pomelo/-/raw/main/images/IMG_1807.png'>`Screenshot 1`</a> 
   -  `2024` 
@@ -2168,10 +2172,6 @@ https://www.apple.com/researchkit/ — [back to top](#readme)
 - [Landmarks](https://developer.apple.com/tutorials/swiftui/creating-and-combining-views): Discover and share places you love
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/b86fb1dd-b11d-4254-bed7-cd6a81545710'>`Screenshot 1`</a> 
   - `swift` `swiftui` `mapkit` 
-- [Mapsake](https://github.com/swiftyspiffy/Mapsake): Build a private travel map from Apple Photos, Immich and flight logs, track visited countries, cities and airports, and replay trips on a 3D globe
-  - <a href=https://mapsake.app>`https://mapsake.app`</a>
-  - [` App Store`](https://apps.apple.com/app/id6775122085) <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/atlas.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/passport.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/swiftyspiffy/Mapsake/main/screenshots/rewind.png'>`Screenshot 3`</a> 
-  - `swift` `swiftui` `swiftdata` `mapkit` `watchos` 
 - [Miataru](https://github.com/miataru/miataru-ios-client): Location tracking where data can be shared over public or private servers
   - <a href=https://miataru.com/ios/>`https://miataru.com/ios/`</a>
   - [` App Store`](https://apps.apple.com/app/id717539389) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple118/v4/6a/b0/f6/6ab0f684-a286-16d9-199d-89b4307590ac/pr_source.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple128/v4/64/49/47/64494743-7090-202f-344d-4d1750755ac4/pr_source.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple118/v4/1d/31/e6/1d31e607-ebbc-8dda-7b48-d4361667e152/pr_source.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple128/v4/85/f6/a1/85f6a122-2962-a4be-126e-f2c97804caaf/pr_source.png/460x0w.jpg'>`Screenshot 4`</a> 
@@ -3185,7 +3185,7 @@ https://newsapi.org/ — [back to top](#readme)
   -  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/conversation.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/transcription.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/speech.png'>`Screenshot 3`</a> 
   - `flutter` `dart` 
 - [Distributed Model Training](https://github.com/denissimon/hybrid-collab-ml): Distributed training of an ML model (server/device training)
-  -  <a href='https://raw.githubusercontent.com/denissimon/distributed-model-training/master/Images/iOS-app-screenshot.png'>`Screenshot 1`</a> 
+  -  <a href='https://raw.githubusercontent.com/denissimon/hybrid-collab-ml/master/assets/prototype-screens.png'>`Screenshot 1`</a> 
   -  `2025` `swift` 
   -  ☆`11` 
 - [Dynamic Islands](https://github.com/jordibruin/Dynamic-Islands)

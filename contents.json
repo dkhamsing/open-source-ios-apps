@@ -10354,9 +10354,7 @@
     {
       "title": "Mapsake",
       "category-ids": [
-        "travel",
-        "location",
-        "apple-watch"
+        "travel"
       ],
       "description": "Build a private travel map from Apple Photos, Immich and flight logs, track visited countries, cities and airports, and replay trips on a 3D globe",
       "source": "https://github.com/swiftyspiffy/Mapsake",
@@ -32900,7 +32898,7 @@
         "swift"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/denissimon/distributed-model-training/master/Images/iOS-app-screenshot.png"
+        "https://raw.githubusercontent.com/denissimon/hybrid-collab-ml/master/assets/prototype-screens.png"
       ],
       "date_added": "Sep 10 2024",
       "suggested_by": "@denissimon",
@@ -38360,6 +38358,31 @@
       "suggested_by": "@jhancock1975"
     },
     {
+      "title": "Pocket Distro",
+      "category-ids": [
+        "terminal",
+        "emulator"
+      ],
+      "description": "Runs Debian and seven other Linux distributions on the device, with apt, Python and tmux in a terminal; an optional purchase adds a desktop with windows",
+      "source": "https://github.com/pocketdistro/pocketdistro",
+      "homepage": "https://pocketdistro.com",
+      "itunes": "https://apps.apple.com/app/id6838355342",
+      "license": "gpl-3.0",
+      "tags": [
+        "c",
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/iphone-1-fetch.jpg",
+        "https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/v110-iphone-2.jpg",
+        "https://raw.githubusercontent.com/pocketdistro/pocketdistro/main/docs/screens/v101-2-distros.jpg"
+      ],
+      "date_added": "Dec 30 2026",
+      "suggested_by": "@heyobi"
+    },
+    {
       "title": "Earnline",
       "category-ids": [
         "finance"
@@ -39203,6 +39226,27 @@
       ],
       "date_added": "Dec 30 2026",
       "suggested_by": "@treyes133"
+    },
+    {
+      "title": "Luthier",
+      "category-ids": [
+        "education"
+      ],
+      "description": "Book reader for learning a language: tap a word to look it up offline, mark how well you know it and sync through iCloud Drive",
+      "source": "https://github.com/Xiao-La/Luthier",
+      "homepage": "https://joyslog.top/luthier/en/",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui",
+        "ipad"
+      ],
+      "screenshots": [
+        "https://joyslog.top/images/luthier/phone.webp",
+        "https://joyslog.top/images/luthier/phone-word.webp"
+      ],
+      "date_added": "Dec 31 2026",
+      "suggested_by": "@Xiao-La"
     }
   ]
 }
