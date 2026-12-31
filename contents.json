@@ -39363,6 +39363,26 @@
       ],
       "date_added": "Dec 31 2026",
       "suggested_by": "@Xiao-La"
+    },
+    {
+      "title": "Cadence",
+      "category-ids": [
+        "productivity"
+      ],
+      "description": "Local-first rhythm tracker for the things you mean to keep up with: haircuts, family calls, car maintenance, the people you mean to see. Add an item once with a cadence in days and a last-done date; the list shows the whole-day gap to the next due date or, with Neglect sort, how far through each rhythm you are, and every completion is kept with an optional note. Everything stays on the device, with no account, no analytics and no network requests.",
+      "source": "https://github.com/Changeling-Labs/cadence",
+      "homepage": "https://changelinglabs.com/cadence/",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://changelinglabs.com/cadence/screenshot.png",
+        "https://changelinglabs.com/cadence/edit.png"
+      ],
+      "date_added": "Dec 31 2026",
+      "suggested_by": "@EdmundAshdown"
     }
   ]
 }
