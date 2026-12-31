@@ -10354,9 +10354,7 @@
     {
       "title": "Mapsake",
       "category-ids": [
-        "travel",
-        "location",
-        "apple-watch"
+        "travel"
       ],
       "description": "Build a private travel map from Apple Photos, Immich and flight logs, track visited countries, cities and airports, and replay trips on a 3D globe",
       "source": "https://github.com/swiftyspiffy/Mapsake",
