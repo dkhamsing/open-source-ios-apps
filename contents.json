@@ -116,7 +116,7 @@
       "id": "cryptocurrency",
       "parent": "finance"
     },
-     {
+    {
       "title": "Food",
       "id": "food"
     },
@@ -1698,9 +1698,6 @@
       "license": "mit",
       "date_added": "Fri Jul 31 10:48:33 2015 -0400",
       "suggested_by": "@Jay Hickey",
-      "screenshots": [
-
-      ],
       "updated": "2017-02-07 15:11:31 UTC"
     },
     {
@@ -2344,9 +2341,6 @@
       "stars": 52,
       "date_added": "Sat May 7 21:01:14 2016 -0500",
       "suggested_by": "@Kevin Bautista",
-      "screenshots": [
-
-      ],
       "updated": "2016-09-19 00:08:20 UTC"
     },
     {
@@ -2492,9 +2486,6 @@
       "license": "other",
       "date_added": "Tue May 3 06:36:59 2016 -0700",
       "suggested_by": "@dkhamsing",
-      "screenshots": [
-
-      ],
       "updated": "2025-02-12 00:36:46 UTC"
     },
     {
@@ -2677,9 +2668,6 @@
       "license": "other",
       "date_added": "Mon Nov 16 22:20:44 2015 -0800",
       "suggested_by": "@ReadmeCritic",
-      "screenshots": [
-
-      ],
       "updated": "2016-05-07 18:49:24 UTC"
     },
     {
@@ -3051,9 +3039,6 @@
       "license": "apache-2.0",
       "date_added": "Fri May 15 12:23:53 2015 -0400",
       "suggested_by": "@Sanket",
-      "screenshots": [
-
-      ],
       "updated": "2023-11-22 20:24:52 UTC"
     },
     {
@@ -3138,9 +3123,6 @@
       "tags": [
         "objc",
         "archive"
-      ],
-      "screenshots": [
-
       ],
       "description": "Multiplayer programming game for learning how to code",
       "license": "mit",
@@ -3808,9 +3790,6 @@
       "stars": 74,
       "date_added": "Wed, 15 Apr 2015 06:59:02 -0700",
       "suggested_by": "@dkhamsing",
-      "screenshots": [
-
-      ],
       "updated": "2016-01-08 23:05:53 UTC"
     },
     {
@@ -3827,9 +3806,6 @@
       "license": "mit",
       "date_added": "Mon Apr 6 11:49:54 2015 -0700",
       "suggested_by": "@dkhamsing",
-      "screenshots": [
-
-      ],
       "updated": "2016-03-09 13:07:50 UTC"
     },
     {
@@ -5561,9 +5537,6 @@
       ],
       "date_added": "Wed Mar 18 11:12:08 2015 -0700",
       "suggested_by": "@dkhamsing",
-      "screenshots": [
-
-      ],
       "updated": "2016-04-29 23:18:57 UTC"
     },
     {
@@ -5687,9 +5660,6 @@
       "license": "mit",
       "date_added": "Wed Jan 13 08:29:59 2016 -0800",
       "suggested_by": "@dkhamsing",
-      "screenshots": [
-
-      ],
       "updated": "2015-04-08 03:56:21 UTC"
     },
     {
@@ -5730,9 +5700,6 @@
       "stars": 1111,
       "date_added": "Thu Mar 19 07:22:04 2015 -0700",
       "suggested_by": "@dkhamsing",
-      "screenshots": [
-
-      ],
       "updated": "2016-09-29 07:31:26 UTC"
     },
     {
@@ -6259,9 +6226,6 @@
       "category-ids": [
         "sample"
       ],
-      "screenshots": [
-
-      ],
       "description": "Demo of how to auto-login users using Safari cookies",
       "source": "https://github.com/mackuba/SafariAutoLoginTest",
       "homepage": "https://vimeo.com/136968596",
@@ -6509,9 +6473,6 @@
       "license": "mit",
       "date_added": "Mon Feb 8 06:15:08 2016 -0800",
       "suggested_by": "@dkhamsing",
-      "screenshots": [
-
-      ],
       "updated": "2016-02-06 22:00:56 UTC"
     },
     {
@@ -6554,9 +6515,6 @@
       "license": "other",
       "date_added": "Tue Mar 17 07:22:10 2015 -0700",
       "suggested_by": "@dkhamsing",
-      "screenshots": [
-
-      ],
       "updated": "2015-11-26 17:55:58 UTC"
     },
     {
@@ -6808,9 +6766,6 @@
       "stars": 32,
       "date_added": "Tue Jan 26 17:23:50 2016 +0200",
       "suggested_by": "@Spiros Gerokostas",
-      "screenshots": [
-
-      ],
       "updated": "2016-03-22 15:51:47 UTC"
     },
     {
@@ -7790,9 +7745,6 @@
       "stars": 47,
       "date_added": "Mon Oct 12 09:06:52 2015 -0700",
       "suggested_by": "@dkhamsing",
-      "screenshots": [
-
-      ],
       "updated": "2015-05-15 15:34:31 UTC"
     },
     {
@@ -8204,10 +8156,7 @@
       "source": "https://github.com/lijuncode/SimpleMemo",
       "stars": 264,
       "date_added": "Thu Aug 27 07:22:13 2015 -0700",
-      "suggested_by": "@dkhamsing",
-      "screenshots": [
-
-      ]
+      "suggested_by": "@dkhamsing"
     },
     {
       "title": "SwiftNote",
@@ -8472,9 +8421,6 @@
       "license": "cc0-1.0",
       "date_added": "Tue, 17 Mar 2015 14:51:44 -0400",
       "suggested_by": "@jeffreyjackson",
-      "screenshots": [
-
-      ],
       "stars": 0,
       "updated": "2016-01-05 07:07:44 UTC"
     },
@@ -8538,9 +8484,6 @@
       "license": "cc0-1.0",
       "date_added": "Tue, 17 Mar 2015 14:51:44 -0400",
       "suggested_by": "@jeffreyjackson",
-      "screenshots": [
-
-      ],
       "stars": 0,
       "updated": "2015-12-16 01:35:10 UTC"
     },
@@ -9214,9 +9157,6 @@
       "stars": 2038,
       "date_added": "Mon Jan 26 15:48:19 2015 -0800",
       "suggested_by": "@dkhamsing",
-      "screenshots": [
-
-      ],
       "updated": "2021-04-27 02:03:11 UTC"
     },
     {
@@ -10364,9 +10304,6 @@
         "swift",
         "archive"
       ],
-      "screenshots": [
-
-      ],
       "description": "An experimental prototype calculator",
       "source": "https://github.com/bridger/NumberPad",
       "homepage": "https://bridgermaxwell.com/blog/numberpad-notation/",
@@ -10487,9 +10424,6 @@
       "stars": 115,
       "date_added": "Tue May 31 23:42:32 2016 -0600",
       "suggested_by": "@scribblemaniac",
-      "screenshots": [
-
-      ],
       "updated": "2015-09-01 04:22:31 UTC"
     },
     {
@@ -10712,10 +10646,7 @@
         "iphone"
       ],
       "date_added": "Wed Jun 1 22:18:46 2016 -0600",
-      "suggested_by": "@scribblemaniac",
-      "screenshots": [
-
-      ]
+      "suggested_by": "@scribblemaniac"
     },
     {
       "title": "AppSlate",
@@ -10809,9 +10740,6 @@
       "stars": 19,
       "date_added": "Wed Jun 1 22:36:19 2016 -0600",
       "suggested_by": "@scribblemaniac",
-      "screenshots": [
-
-      ],
       "updated": "2023-01-26 13:02:57 UTC"
     },
     {
@@ -10902,10 +10830,7 @@
       "source": "https://sourceforge.net/projects/zbar/",
       "license": "lgpl-2.1",
       "date_added": "Wed Jun 1 22:58:57 2016 -0600",
-      "suggested_by": "@scribblemaniac",
-      "screenshots": [
-
-      ]
+      "suggested_by": "@scribblemaniac"
     },
     {
       "title": "Prey",
@@ -12656,7 +12581,9 @@
       ],
       "description": "Compare coverage of the same event across languages and switch between translated stories and the originals",
       "source": "https://github.com/hulutu1987/News-on-Air",
-      "screenshots": ["https://raw.githubusercontent.com/hulutu1987/News-on-Air/v1.3.2/docs/screenshots/iphone-reader-132.png"],
+      "screenshots": [
+        "https://raw.githubusercontent.com/hulutu1987/News-on-Air/v1.3.2/docs/screenshots/iphone-reader-132.png"
+      ],
       "license": "mit",
       "date_added": "Dec 28 2026",
       "suggested_by": "@hulutu1987"
@@ -12769,9 +12696,6 @@
       "date_added": "Fri May 15 12:15:50 2015 -0400",
       "suggested_by": "@Sanket",
       "stars": 419,
-      "screenshots": [
-
-      ],
       "updated": "2016-08-26 17:07:19 UTC"
     },
     {
@@ -13490,9 +13414,6 @@
       "tags": [
         "react-native",
         "archive"
-      ],
-      "screenshots": [
-
       ],
       "license": "mit",
       "date_added": "Sep 14 2016",
@@ -18211,9 +18132,6 @@
       "license": "mit",
       "stars": 51,
       "itunes": "https://apps.apple.com/app/conjugar/id1236500467",
-      "screenshots": [
-
-      ],
       "date_added": "Mar 31 2018",
       "suggested_by": "@vermont42",
       "updated": "2026-11-30 01:56:48 UTC"
@@ -19199,9 +19117,6 @@
       "tags": [
         "swift",
         "archive"
-      ],
-      "screenshots": [
-
       ],
       "date_added": "Sep 2 2018",
       "suggested_by": "@vpeschenkov",
@@ -21102,7 +21017,8 @@
       "tags": [
         "swift",
         "swiftui",
-        "combine", "archive"
+        "combine",
+        "archive"
       ],
       "date_added": "Apr 11 2020",
       "suggested_by": "@sloria",
@@ -21112,14 +21028,13 @@
     {
       "title": "FreeTimePicker",
       "category-ids": [
-        "calendar",
-        "swiftui"
+        "calendar"
       ],
       "description": "Find free time in your calendar",
       "license": "mit",
       "source": "https://github.com/fromkk/FreeTimePicker",
       "screenshots": [
-        "https://github.com/fromkk/FreeTimePicker/raw/master/images/search.png"
+        "https://raw.githubusercontent.com/fromkk/FreeTimePicker/master/images/search.png"
       ],
       "tags": [
         "swift",
@@ -22561,7 +22476,8 @@
         "swift",
         "firebase",
         "alamofire",
-        "swiftyjson", "archive"
+        "swiftyjson",
+        "archive"
       ],
       "date_added": "May 17 2020",
       "suggested_by": "@dkhamsing",
@@ -23859,7 +23775,8 @@
       "tags": [
         "swift",
         "rxswift",
-        "kingfisher", "archive"
+        "kingfisher",
+        "archive"
       ],
       "stars": 96,
       "date_added": "Jun 17 2020",
@@ -26314,7 +26231,8 @@
       "source": "https://github.com/fimuxd/BringMyOwnBeer-Combine",
       "tags": [
         "swift",
-        "combine", "archive"
+        "combine",
+        "archive"
       ],
       "stars": 66,
       "date_added": "Oct 25 2020",
@@ -30429,9 +30347,6 @@
       "category-ids": [
         "photo"
       ],
-      "screenshots": [
-
-      ],
       "source": "https://github.com/256Arts/Sprite-Cutter",
       "homepage": "https://www.256arts.com/spritecutter/",
       "itunes": "https://apps.apple.com/app/sprite-cutter/id1562779425",
@@ -30451,9 +30366,6 @@
       "category-ids": [
         "photo"
       ],
-      "screenshots": [
-
-      ],
       "license": "other",
       "source": "https://github.com/256Arts/Sprite-Pencil",
       "homepage": "https://www.256arts.com/spritepencil/",
@@ -30471,9 +30383,6 @@
       "description": "A large collection of pixel art sprites and resources",
       "category-ids": [
         "photo"
-      ],
-      "screenshots": [
-
       ],
       "source": "https://github.com/256Arts/Sprite-Catalog",
       "homepage": "https://www.256arts.com/spritecatalog/",
@@ -30493,9 +30402,6 @@
       "description": "Install a variety of pixel perfect fonts for use in other apps",
       "category-ids": [
         "text"
-      ],
-      "screenshots": [
-
       ],
       "source": "https://github.com/256Arts/Sprite-Fonts",
       "homepage": "https://www.256arts.com/",
@@ -30517,9 +30423,6 @@
       "category-ids": [
         "finance"
       ],
-      "screenshots": [
-
-      ],
       "source": "https://github.com/256Arts/My-Assets",
       "homepage": "https://www.256arts.com/myassets/",
       "itunes": "https://apps.apple.com/app/my-assets/id1592367070",
@@ -30538,9 +30441,6 @@
       "description": "Programs execute visually by moving variables around the symbol grid",
       "category-ids": [
         "misc"
-      ],
-      "screenshots": [
-
       ],
       "source": "https://github.com/256Arts/Symbol-Code",
       "homepage": "https://www.256arts.com/",
@@ -32963,14 +32863,14 @@
         "sample"
       ],
       "description": "Distributed training of an ML model (server/device training)",
-      "source": "https://github.com/denissimon/hybrid-collab-ml",
+      "source": "https://github.com/denissimon/distributed-model-training",
       "license": "mit",
       "stars": 11,
       "tags": [
         "swift"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/denissimon/hybrid-collab-ml/master/assets/prototype-screens.png"
+        "https://raw.githubusercontent.com/denissimon/distributed-model-training/master/Images/iOS-app-screenshot.png"
       ],
       "date_added": "Sep 10 2024",
       "suggested_by": "@denissimon",
@@ -33182,7 +33082,8 @@
       ],
       "tags": [
         "react-native",
-        "expo", "archive"
+        "expo",
+        "archive"
       ],
       "screenshots": [
         "https://github.com/saulsharma/netflix-ui/raw/main/assets/gifs/demo.gif"
@@ -34294,9 +34195,6 @@
         "flutter",
         "ipad"
       ],
-      "screenshots": [
-
-      ],
       "source": "https://github.com/krille-chan/fluffychat",
       "itunes": "https://apps.apple.com/app/fluffychat/id1551469600",
       "license": "agpl-3.0",
@@ -34801,7 +34699,8 @@
       "itunes": "https://apps.apple.com/app/hutch-for-sourcehut/id6760742299",
       "tags": [
         "swift",
-        "swiftui", "archive"
+        "swiftui",
+        "archive"
       ],
       "license": "gpl-3.0",
       "date_added": "Apr 19 2026",
@@ -34819,7 +34718,8 @@
       "itunes": "https://apps.apple.com/app/domaindig/id6760368004",
       "tags": [
         "swift",
-        "swiftui", "archive"
+        "swiftui",
+        "archive"
       ],
       "license": "gpl-3.0",
       "date_added": "Apr 20 2026",
@@ -34835,9 +34735,6 @@
       "description": "Privacy-first cross-platform expense tracker with self-hostable cloud sync (BeeCount Cloud, iCloud, Supabase, WebDAV, S3)",
       "source": "https://github.com/TNT-Likely/BeeCount",
       "itunes": "https://apps.apple.com/app/id6754611670",
-      "screenshots": [
-
-      ],
       "tags": [
         "flutter",
         "dart"
@@ -35087,9 +34984,6 @@
       "source": "https://github.com/Loriage/Minidisc",
       "homepage": "https://minidisc.dev",
       "license": "mpl-2.0",
-      "screenshots": [
-
-      ],
       "date_added": "Aug 7 2026",
       "suggested_by": "@Loriage",
       "stars": 56,
@@ -35431,7 +35325,8 @@
       "tags": [
         "swift",
         "swiftui",
-        "cloudkit", "archive"
+        "cloudkit",
+        "archive"
       ],
       "description": "Workout player for structured strength, cardio and mobility programmes with set recording, rest timing and target comparisons",
       "source": "https://github.com/sarthakagrawal927/setline",
@@ -35452,7 +35347,8 @@
       "tags": [
         "swift",
         "swiftui",
-        "cloudkit", "archive"
+        "cloudkit",
+        "archive"
       ],
       "description": "Private relationship journal with a closeness-weighted constellation, standing notes and a chronological memory log for each person",
       "source": "https://github.com/sarthakagrawal927/kith",
@@ -36095,9 +35991,6 @@
         "carplay",
         "app-intents"
       ],
-      "screenshots": [
-
-      ],
       "source": "https://github.com/noluyorAbi/lyricar",
       "homepage": "https://lyricar.adatepe.dev",
       "license": "apache-2.0",
@@ -36175,9 +36068,6 @@
       "homepage": "https://fud-ai.app",
       "itunes": "https://apps.apple.com/app/id6758935726",
       "license": "mit",
-      "screenshots": [
-
-      ],
       "date_added": "Oct 25 2026",
       "suggested_by": "@apoorvdarshan",
       "stars": 568,
@@ -36221,7 +36111,8 @@
       "itunes": "https://apps.apple.com/us/app/yihu/id6819057500",
       "license": "apache-2.0",
       "tags": [
-        "swift", "archive"
+        "swift",
+        "archive"
       ],
       "screenshots": [
         "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/7c/a6/d7/7ca6d774-feda-c798-4c55-d95ad98e9786/iphone-connect.png/320x480bb.jpg"
@@ -36744,9 +36635,6 @@
         "typescript",
         "react-native",
         "expo"
-      ],
-      "screenshots": [
-
       ],
       "date_added": "Nov 7 2026",
       "suggested_by": "@iziuqo",
@@ -37470,7 +37358,8 @@
         "swift",
         "swiftui",
         "ai",
-        "claude-code", "archive"
+        "claude-code",
+        "archive"
       ],
       "description": "Client for Claude Code and pi running in a Mac's tmux session, showing each tmux window as a chat with approval and question cards or as the real terminal, connected directly to a bridge on the Mac with no relay server",
       "source": "https://github.com/munggo/antenna",
@@ -37530,10 +37419,10 @@
       "date_added": "Dec 1 2026",
       "suggested_by": "@ZsomborRajki"
     },
-     {
+    {
       "title": "Trina AX",
       "category-ids": [
-        "productivity" 
+        "productivity"
       ],
       "tags": [
         "typescript",
@@ -37825,7 +37714,7 @@
       "date_added": "Dec 4 2026",
       "suggested_by": "@1orgar"
     },
-     {
+    {
       "title": "Inferno",
       "category-ids": [
         "emulator"
@@ -37930,8 +37819,7 @@
       ],
       "date_added": "Dec 9 2026",
       "suggested_by": "@JinghaoZhao"
-    }
-,
+    },
     {
       "title": "ZFeed (知新)",
       "category-ids": [
@@ -38134,24 +38022,24 @@
       "suggested_by": "@meoyawn"
     },
     {
-  "title": "Dubu AI",
-  "category-ids": [
-    "productivity"
-  ],
-  "tags": [
-    "swift",
-    "swiftui"
-  ],
-  "lang": "kor",
-  "description": "Draft polite Korean replies on device, extract key sentences from notices and compare unit prices",
-  "source": "https://github.com/dudqks0319-cpu/Kanana-Local-Assistant",
-  "screenshots": [
-    "https://raw.githubusercontent.com/dudqks0319-cpu/Kanana-Local-Assistant/main/media/preview.jpg"
-  ],
-  "license": "mit",
-  "date_added": "Dec 17 2026",
-  "suggested_by": "@dudqks0319-cpu"
-},
+      "title": "Dubu AI",
+      "category-ids": [
+        "productivity"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "lang": "kor",
+      "description": "Draft polite Korean replies on device, extract key sentences from notices and compare unit prices",
+      "source": "https://github.com/dudqks0319-cpu/Kanana-Local-Assistant",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dudqks0319-cpu/Kanana-Local-Assistant/main/media/preview.jpg"
+      ],
+      "license": "mit",
+      "date_added": "Dec 17 2026",
+      "suggested_by": "@dudqks0319-cpu"
+    },
     {
       "title": "OwnTalk",
       "category-ids": [
@@ -38223,16 +38111,25 @@
       "suggested_by": "@kaishi00"
     },
     {
-  "title": "OpenHoop",
-  "category-ids": ["fitness"],
-  "description": "For WHOOP 5.0 and MG bands that reads the band over Bluetooth and works out sleep, readiness, training load and stress on the phone, with no account or server",
-  "source": "https://github.com/DarioDML/OpenHoop",
-  "license": "gpl-3.0",
-  "tags": ["react-native", "expo", "typescript", "bluetooth"],
-  "screenshots": ["https://raw.githubusercontent.com/DarioDML/OpenHoop/master/assets/screenshots/today.png"],
-  "date_added": "Dec 16 2026",
-  "suggested_by": "@DarioDML"
-},
+      "title": "OpenHoop",
+      "category-ids": [
+        "fitness"
+      ],
+      "description": "For WHOOP 5.0 and MG bands that reads the band over Bluetooth and works out sleep, readiness, training load and stress on the phone, with no account or server",
+      "source": "https://github.com/DarioDML/OpenHoop",
+      "license": "gpl-3.0",
+      "tags": [
+        "react-native",
+        "expo",
+        "typescript",
+        "bluetooth"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/DarioDML/OpenHoop/master/assets/screenshots/today.png"
+      ],
+      "date_added": "Dec 16 2026",
+      "suggested_by": "@DarioDML"
+    },
     {
       "title": "Foldertone",
       "category-ids": [
@@ -38704,7 +38601,7 @@
       ],
       "date_added": "Dec 22 2026",
       "suggested_by": "@dhyabi2"
-    }, 
+    },
     {
       "title": "Gubernos",
       "category-ids": [
@@ -38859,7 +38756,7 @@
       "source": "https://github.com/haplollc/ios-eras",
       "license": "mit",
       "tags": [
-        "swift", 
+        "swift",
         "swiftui"
       ],
       "screenshots": [
@@ -38870,7 +38767,7 @@
     },
     {
       "title": "TidyByte",
-       "category-ids": [
+      "category-ids": [
         "photo"
       ],
       "tags": [
@@ -39054,13 +38951,21 @@
     },
     {
       "title": "CodeNomad",
-      "category-ids": ["developer"],
+      "category-ids": [
+        "developer"
+      ],
       "description": "Native Rust workspace client for OpenCode V2 with multi-project sessions, live Missions graphs, encrypted phone pairing, and voice input",
       "source": "https://github.com/NeuralNomadsAI/CodeNomad",
       "homepage": "https://codenomad.neuralnomadsai.org/",
       "license": "mit",
-      "tags": ["rust", "ai", "opencode"],
-      "screenshots": ["https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/docs/screenshots/codenomad-tour-poster.jpg"],
+      "tags": [
+        "rust",
+        "ai",
+        "opencode"
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/main/docs/screenshots/codenomad-tour-poster.jpg"
+      ],
       "date_added": "Dec 25 2026",
       "suggested_by": "@pascalandr"
     },
@@ -39070,9 +38975,9 @@
         "audio"
       ],
       "tags": [
-        "swift", 
-        "swiftui", 
-        "ipad", 
+        "swift",
+        "swiftui",
+        "ipad",
         "carplay"
       ],
       "description": "Podcast player that sorts Up Next for you from what you finish and skip and the topics you keep coming back to, all on your device, with CarPlay and optional iCloud sync",
@@ -39099,7 +39004,7 @@
       "itunes": "https://apps.apple.com/app/id1560822163",
       "license": "gpl-3.0",
       "tags": [
-        "swift", 
+        "swift",
         "swiftui"
       ],
       "date_added": "Dec 26 2026",
@@ -39365,11 +39270,30 @@
       "suggested_by": "@Xiao-La"
     },
     {
+      "title": "Anachronano",
+      "tags": [
+        "swift",
+        "c"
+      ],
+      "description": "Run the original iPod nano 6G and 7G firmware and play music in the nano’s Music app",
+      "source": "https://github.com/surfine/Anachronano",
+      "license": "other",
+      "screenshots": [
+        "https://raw.githubusercontent.com/surfine/Anachronano/main/docs/tour/firmware-home.jpg",
+        "https://raw.githubusercontent.com/surfine/Anachronano/main/docs/tour/nano6-home.jpg"
+      ],
+      "date_added": "Dec 31 2026",
+      "suggested_by": "@surfine",
+      "category-ids": [
+        "emulator"
+      ]
+    },
+    {
       "title": "Cadence",
       "category-ids": [
-        "productivity"
+        "tasks"
       ],
-      "description": "Local-first rhythm tracker for the things you mean to keep up with: haircuts, family calls, car maintenance, the people you mean to see. Add an item once with a cadence in days and a last-done date; the list shows the whole-day gap to the next due date or, with Neglect sort, how far through each rhythm you are, and every completion is kept with an optional note. Everything stays on the device, with no account, no analytics and no network requests.",
+      "description": "A local-first rhythm tracker for everyday life. Track recurring tasks like haircuts, maintenance, and family calls with customizable cadences, see what's due or overdue, and log completions with optional notes",
       "source": "https://github.com/Changeling-Labs/cadence",
       "homepage": "https://changelinglabs.com/cadence/",
       "license": "mit",
