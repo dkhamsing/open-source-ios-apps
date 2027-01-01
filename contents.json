@@ -381,6 +381,23 @@
   ],
   "projects": [
     {
+      "title": "Alook",
+      "category-ids": [
+        "communication"
+      ],
+      "tags": [
+        "typescript",
+        "open-source"
+      ],
+      "description": "Open-source multiplayer AI team chat for teams, clients & local coding agents (Claude Code, Codex, OpenCode) with zero per-seat pricing",
+      "source": "https://github.com/alookai/alook",
+      "homepage": "https://alook.ai/slack-alternative",
+      "itunes": "https://apps.apple.com/app/alook-ai/id6808140039",
+      "license": "apache-2.0",
+      "date_added": "Dec 31 2026",
+      "suggested_by": "@gusye1234"
+    },
+    {
       "title": "Ambo",
       "category-ids": [
         "developer"
