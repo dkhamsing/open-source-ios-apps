@@ -4954,6 +4954,21 @@
       "updated": "2016-06-10 08:02:09 UTC"
     },
     {
+      "title": "Pudd1e",
+      "category-ids": [
+        "misc",
+        "swiftui"
+      ],
+      "description": "No-jailbreak MobileGestalt customization for iPhone and iPad: presets, key editing, backup and restore on-device",
+      "source": "https://github.com/uirusu1234sub-dev/Pudd1e",
+      "screenshots": [
+        "https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e/main/docs/icon-light.png"
+      ],
+      "license": "gpl-3.0",
+      "date_added": "Jan 1 2027",
+      "suggested_by": "@uirusu1234sub-dev"
+    },
+    {
       "title": "Pugs",
       "category-ids": [
         "content"
