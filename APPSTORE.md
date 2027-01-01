@@ -4,7 +4,7 @@
 ⚠️ This README is generated, please do not update. To contribute, make changes to contents.json ⚠️ 
  https://github.com/dkhamsing/open-source-ios-apps -->
 
-List of **427** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
+List of **429** open-source apps published on the App Store (complete list [here](https://github.com/dkhamsing/open-source-ios-apps)).
 
 
 
@@ -264,6 +264,10 @@ Jump to
 [back to top](#readme) 
  
 
+- [Alook](https://github.com/alookai/alook): Open-source multiplayer AI team chat for teams, clients & local coding agents (Claude Code, Codex, OpenCode) with zero per-seat pricing
+  - <a href=https://alook.ai/slack-alternative>`https://alook.ai/slack-alternative`</a>
+  - [` App Store`](https://apps.apple.com/app/alook-ai/id6808140039)
+  - `typescript` `open-source` 
 - [ChatSecure](https://github.com/ChatSecure/ChatSecure-iOS): Send messages with OTR encryption
   - [` App Store`](https://apps.apple.com/app/chatsecure-encrypted-messenger/id464200063) <a href='https://is2-ssl.mzstatic.com/image/thumb/Purple113/v4/c8/50/45/c85045d1-e4c3-b45c-b807-88895baabea7/mzl.ifcxuteh.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/b2/76/4a/b2764a43-7234-d208-f390-2d7efd07b13d/mzl.efigjugg.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/b6/f1/8d/b6f18d6a-c361-bfda-9992-6bb0ddc7d9e3/mzl.yplvxiqv.png/460x0w.jpg'>`Screenshot 3`</a>  <a href='https://is3-ssl.mzstatic.com/image/thumb/Purple123/v4/49/af/7a/49af7a2a-6ed2-9f47-5511-92c8734a9c77/mzl.bdnewqrd.png/460x0w.jpg'>`Screenshot 4`</a> 
   -  `2024` `objc` `xmpp` 
@@ -380,6 +384,10 @@ Jump to
 - [Agent Sign](https://github.com/evanmroche/agent-sign): Approve SSH logins and Git signatures of coding agents with Face ID, through a relay that you host
   - [` App Store`](https://apps.apple.com/app/id6853362989) <a href='https://raw.githubusercontent.com/evanmroche/agent-sign/main/docs/images/home-iphone.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/evanmroche/agent-sign/main/docs/images/unknown-host-iphone.png'>`Screenshot 2`</a> 
   - `swift` `swiftui` 
+- [Ambo](https://github.com/geragarazagh/ambo): Start, read and continue chats with Claude Code, Codex and Antigravity running on your Mac, over the local network
+  - <a href=https://geragaraza.com/apps/ambo/>`https://geragaraza.com/apps/ambo/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6849865431) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/7a/ef/907aef9c-80a4-15ec-3ea6-6ae1b6ed3899/en-1-list.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/83/58/698358e2-6b98-30a8-2215-ca308e52e9cc/en-2-note-g.png/600x1300bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `ipad` 
 - [Bark](https://github.com/Finb/Bark): Send custom push notifications by calling an HTTP API
   - <a href=https://bark.day.app/>`https://bark.day.app/`</a>
   - [` App Store`](https://apps.apple.com/app/bark-custom-notifications/id1403753865) <a href='https://github.com/user-attachments/assets/0425d8ed-0c2a-49ea-92f8-b5062c91e411'>`Screenshot 1`</a> 

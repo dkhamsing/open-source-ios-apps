@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1885-green.svg) ![](https://img.shields.io/badge/Updated-January%20%201,%202027-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1889-green.svg) ![](https://img.shields.io/badge/Updated-January%20%201,%202027-lightgrey.svg)
 
 Jump to
 
@@ -524,6 +524,10 @@ Jump to
 [back to top](#readme) 
  
 
+- [Alook](https://github.com/alookai/alook): Open-source multiplayer AI team chat for teams, clients & local coding agents (Claude Code, Codex, OpenCode) with zero per-seat pricing
+  - <a href=https://alook.ai/slack-alternative>`https://alook.ai/slack-alternative`</a>
+  - [` App Store`](https://apps.apple.com/app/alook-ai/id6808140039)
+  - `typescript` `open-source` 
 - [Apple Intelligence Chat](https://github.com/PallavAg/Apple-Intelligence-Chat): Chat with Apple Intelligence using the new Foundation Models Framework and Liquid Glass UI
   -  <a href='https://github.com/user-attachments/assets/6305de96-2c6a-4eaa-99ff-a923ad6be368'>`Screenshot 1`</a> 
   -  `2025` `swiftui` `ios26` 
@@ -687,6 +691,10 @@ Jump to
 - [Agent Sign](https://github.com/evanmroche/agent-sign): Approve SSH logins and Git signatures of coding agents with Face ID, through a relay that you host
   - [` App Store`](https://apps.apple.com/app/id6853362989) <a href='https://raw.githubusercontent.com/evanmroche/agent-sign/main/docs/images/home-iphone.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/evanmroche/agent-sign/main/docs/images/unknown-host-iphone.png'>`Screenshot 2`</a> 
   - `swift` `swiftui` 
+- [Ambo](https://github.com/geragarazagh/ambo): Start, read and continue chats with Claude Code, Codex and Antigravity running on your Mac, over the local network
+  - <a href=https://geragaraza.com/apps/ambo/>`https://geragaraza.com/apps/ambo/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6849865431) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/90/7a/ef/907aef9c-80a4-15ec-3ea6-6ae1b6ed3899/en-1-list.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/69/83/58/698358e2-6b98-30a8-2215-ca308e52e9cc/en-2-note-g.png/600x1300bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `ipad` 
 - [Bark](https://github.com/Finb/Bark): Send custom push notifications by calling an HTTP API
   - <a href=https://bark.day.app/>`https://bark.day.app/`</a>
   - [` App Store`](https://apps.apple.com/app/bark-custom-notifications/id1403753865) <a href='https://github.com/user-attachments/assets/0425d8ed-0c2a-49ea-92f8-b5062c91e411'>`Screenshot 1`</a> 
@@ -2083,6 +2091,10 @@ https://developer.apple.com/reference/spritekit — [back to top](#readme)
   - <a href=https://falllineapp.co.uk>`https://falllineapp.co.uk`</a>
   - [` App Store`](https://apps.apple.com/app/id6847429282) <a href='https://raw.githubusercontent.com/madmax755/fall-line/main/site/assets/img/track-360.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/madmax755/fall-line/main/site/assets/img/map-360.webp'>`Screenshot 2`</a> 
   - `flutter` 
+- [Framekeep](https://github.com/allen-hsu/framekeep): Bowling scorebook for league players: score by tapping the pins that still stand, with splits, averages per season and .xlsx export
+  - <a href=https://appopportunity.com/app-templates/framekeep>`https://appopportunity.com/app-templates/framekeep`</a>
+  -  <a href='https://raw.githubusercontent.com/allen-hsu/framekeep/main/.github/images/home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/allen-hsu/framekeep/main/.github/images/pins.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
 - [Gym Routine Tracker](https://github.com/open-trackers/Gym-Routine-Tracker-Watch-App): Minimalist workout tracker
   - [` App Store`](https://apps.apple.com/app/gym-routine-tracker/id6444747204) <a href='https://raw.githubusercontent.com/gym-routine-tracker/gym-routine-tracker.github.io/gh-pages/assets/images/exercise-run-display.png'>`Screenshot 1`</a> 
   -  `2023` `swift` `swiftui` 
@@ -4042,6 +4054,8 @@ https://joinmastodon.org — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/us/app/pocket-for-mealie/id6758108960) <a href='https://raw.githubusercontent.com/Loriage/Mealie-Swift-App/main/screenshots/Home.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Loriage/Mealie-Swift-App/main/screenshots/Recipes.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Loriage/Mealie-Swift-App/main/screenshots/Planner.png'>`Screenshot 3`</a> 
   -  `2026` `swift` 
   -  ☆`20` 
+- [Pudd1e](https://github.com/uirusu1234sub-dev/Pudd1e): No-jailbreak MobileGestalt customization for iPhone and iPad: presets, key editing, backup and restore on-device
+  -  <a href='https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e/main/docs/icon-light.png'>`Screenshot 1`</a> 
 - [Recipes](https://github.com/onmyway133/Recipes)
   -  <a href='https://github.com/onmyway133/Recipes/raw/master/Screenshots/Home.png'>`Screenshot 1`</a> 
   -  `2020` `swift` 
@@ -5008,6 +5022,8 @@ https://github.com/ReactiveX/RxSwift — [back to top](#readme)
   -  <a href='https://raw.githubusercontent.com/movingparts-io/Pow-Examples/main/Screenshots/screenshot0.png'>`Screenshot 1`</a> 
   -  `2023` `swift` `swiftui` 
   -  ☆`80` 
+- [Pudd1e](https://github.com/uirusu1234sub-dev/Pudd1e): No-jailbreak MobileGestalt customization for iPhone and iPad: presets, key editing, backup and restore on-device
+  -  <a href='https://raw.githubusercontent.com/uirusu1234sub-dev/Pudd1e/main/docs/icon-light.png'>`Screenshot 1`</a> 
 - [Purposeful Animations](https://github.com/GetStream/purposeful-ios-animations)
   -  `2023` `swift` `swiftui` 
   -  ☆`945` 
