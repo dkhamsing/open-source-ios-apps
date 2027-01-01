@@ -35599,6 +35599,28 @@
       "updated": "2026-11-10 04:44:39 UTC"
     },
     {
+      "title": "Caprock",
+      "category-ids": [
+        "developer"
+      ],
+      "tags": [
+        "react",
+        "typescript",
+        "capacitor"
+      ],
+      "description": "Remote for the Caprock app on your computer: see which coding agent (Claude Code, Codex and others) is waiting, approve or deny a command, answer a question or start a session",
+      "source": "https://github.com/dspv/caprock",
+      "homepage": "https://caprock.dev",
+      "itunes": "https://apps.apple.com/app/caprock/id6827747312",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://raw.githubusercontent.com/dspv/caprock/master/docs/readme/phone.webp",
+        "https://raw.githubusercontent.com/dspv/caprock/master/docs/readme/phone-light.webp"
+      ],
+      "date_added": "Jan 1 2027",
+      "suggested_by": "@dspv"
+    },
+    {
       "title": "Codync",
       "category-ids": [
         "developer"
@@ -39365,26 +39387,23 @@
       "suggested_by": "@Xiao-La"
     },
     {
-      "title": "Caprock",
-      "category-ids": [
-        "developer"
-      ],
+      "title": "Anachronano",
       "tags": [
-        "react",
-        "typescript",
-        "capacitor"
+        "swift",
+        "c"
       ],
-      "description": "Remote for the Caprock app on your computer: see which coding agent (Claude Code, Codex and others) is waiting, approve or deny a command, answer a question or start a session",
-      "source": "https://github.com/dspv/caprock",
-      "homepage": "https://caprock.dev",
-      "itunes": "https://apps.apple.com/app/caprock/id6827747312",
-      "license": "apache-2.0",
+      "description": "Run the original iPod nano 6G and 7G firmware and play music in the nano’s Music app",
+      "source": "https://github.com/surfine/Anachronano",
+      "license": "other",
       "screenshots": [
-        "https://raw.githubusercontent.com/dspv/caprock/master/docs/readme/phone.webp",
-        "https://raw.githubusercontent.com/dspv/caprock/master/docs/readme/phone-light.webp"
+        "https://raw.githubusercontent.com/surfine/Anachronano/main/docs/tour/firmware-home.jpg",
+        "https://raw.githubusercontent.com/surfine/Anachronano/main/docs/tour/nano6-home.jpg"
       ],
-      "date_added": "Jan 1 2027",
-      "suggested_by": "@dspv"
+      "date_added": "Dec 31 2026",
+      "suggested_by": "@surfine",
+      "category-ids": [
+        "emulator"
+      ]
     }
   ]
 }
