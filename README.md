@@ -6,7 +6,7 @@
 
 A collaborative list of open-source `iOS`, `iPadOS`, `watchOS`, `tvOS` and `visionOS` apps, your [contribution](https://github.com/dkhamsing/open-source-ios-apps/blob/master/.github/CONTRIBUTING.md) is welcome :smile:
 
-![](https://img.shields.io/badge/Projects-1878-green.svg) ![](https://img.shields.io/badge/Updated-December%2031,%202026-lightgrey.svg)
+![](https://img.shields.io/badge/Projects-1885-green.svg) ![](https://img.shields.io/badge/Updated-January%20%201,%202027-lightgrey.svg)
 
 Jump to
 
@@ -310,6 +310,10 @@ Jump to
   - [` App Store`](https://apps.apple.com/app/id6795404742) <a href='https://raw.githubusercontent.com/jakublipinski/Silent-Bell/main/docs/screenshots/stopped.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/jakublipinski/Silent-Bell/main/docs/screenshots/active.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/jakublipinski/Silent-Bell/main/docs/screenshots/tap-type.png'>`Screenshot 3`</a> 
   -  `2026` `swift` `swiftui` 
   -  ☆`4` 
+- [SpeedRead](https://github.com/legitimate-apps/SpeedRead): E-reader that plays EPUB and PDF books one word at a time (RSVP) at 100 to 1,500 words per minute, starting from any word you tap, with an Apple Watch app and OPDS library browsing
+  - <a href=https://legitimateapps.com/speedread>`https://legitimateapps.com/speedread`</a>
+  - [` App Store`](https://apps.apple.com/app/id6771221242) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/22/8d/a8228d77-1c34-27e4-d9f1-3dc01e31e6d3/01.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/63/92/13639289-ff5d-67ec-b23e-fc53f6165110/02.png/600x1300bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `ipad` `watchos` 
 - [TermiWatch](https://github.com/kuglee/TermiWatch): A terminal face for Apple Watch
   -  <a href='https://raw.githubusercontent.com/kuglee/TermiWatch/master/Screenshots/44mm.png'>`Screenshot 1`</a> 
   -  `2022` `swift` 
@@ -420,7 +424,7 @@ Jump to
   -  `2026` `swift` `swiftui` `iphone` `ipad` 
   -  ☆`747` 
 - [FreeTimePicker](https://github.com/fromkk/FreeTimePicker): Find free time in your calendar
-  -  <a href='https://github.com/fromkk/FreeTimePicker/raw/master/images/search.png'>`Screenshot 1`</a> 
+  -  <a href='https://raw.githubusercontent.com/fromkk/FreeTimePicker/master/images/search.png'>`Screenshot 1`</a> 
   -  `2021` `swift` `swiftui` `combine` 
   -  ☆`50` 
 - [HorizonCalendar](https://github.com/airbnb/HorizonCalendar): Example app for declarative, performant, calendar UI component
@@ -680,6 +684,9 @@ Jump to
 [back to top](#readme) 
  
 
+- [Agent Sign](https://github.com/evanmroche/agent-sign): Approve SSH logins and Git signatures of coding agents with Face ID, through a relay that you host
+  - [` App Store`](https://apps.apple.com/app/id6853362989) <a href='https://raw.githubusercontent.com/evanmroche/agent-sign/main/docs/images/home-iphone.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/evanmroche/agent-sign/main/docs/images/unknown-host-iphone.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
 - [Bark](https://github.com/Finb/Bark): Send custom push notifications by calling an HTTP API
   - <a href=https://bark.day.app/>`https://bark.day.app/`</a>
   - [` App Store`](https://apps.apple.com/app/bark-custom-notifications/id1403753865) <a href='https://github.com/user-attachments/assets/0425d8ed-0c2a-49ea-92f8-b5062c91e411'>`Screenshot 1`</a> 
@@ -694,6 +701,10 @@ Jump to
   -  <a href='https://github.com/dkhamsing/open-source-ios-apps/assets/4723115/d9e38638-c758-4240-ac12-f9c56e96f5bd'>`Screenshot 1`</a> 
   -  `2023` `objc` 
   -  ☆`509` 
+- [Caprock](https://github.com/dspv/caprock): Remote for the Caprock app on your computer: see which coding agent (Claude Code, Codex and others) is waiting, approve or deny a command, answer a question or start a session
+  - <a href=https://caprock.dev>`https://caprock.dev`</a>
+  - [` App Store`](https://apps.apple.com/app/caprock/id6827747312) <a href='https://raw.githubusercontent.com/dspv/caprock/master/docs/readme/phone.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/dspv/caprock/master/docs/readme/phone-light.webp'>`Screenshot 2`</a> 
+  - `react` `typescript` `capacitor` 
 - [CI2Go](https://github.com/ngs/ci2go): For https://circleci.com/
   - [` App Store`](https://apps.apple.com/app/ci2go-the-circleci-client/id940028427) <a href='https://is5-ssl.mzstatic.com/image/thumb/Purple113/v4/8f/a8/7b/8fa87bff-369c-f556-19be-04f9d64aafe5/mzl.cbjemxao.png/460x0w.jpg'>`Screenshot 1`</a>  <a href='https://is4-ssl.mzstatic.com/image/thumb/Purple113/v4/32/ba/3e/32ba3e1c-2ca3-9acb-6edb-837d9813d42f/mzl.fnosaifu.png/460x0w.jpg'>`Screenshot 2`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/Purple123/v4/75/b1/c3/75b1c366-26f2-3468-88cb-a5576b72ee38/mzl.fdapyomc.png/460x0w.jpg'>`Screenshot 3`</a> 
   -  `2022` `swift` 
@@ -878,6 +889,9 @@ Jump to
 [back to top](#readme) 
  
 
+- [BGM](https://github.com/Kuucheen/BGM): Unofficial GitHub client with pull request reviews, Actions, repository settings, insights and widgets
+  -  <a href='https://raw.githubusercontent.com/Kuucheen/BGM/main/docs/screenshots/repository.webp'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/Kuucheen/BGM/main/docs/screenshots/review.webp'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/Kuucheen/BGM/main/docs/screenshots/actions.webp'>`Screenshot 3`</a> 
+  - `swift` `kotlin` `kmp` 
 - [Contribution Graphs for GitHub](https://github.com/latelunchapps/github-contributions-ios): Check your GitHub contributions using Home Screen Widgets
   - [` App Store`](https://apps.apple.com/app/id1537192731) <a href='https://raw.githubusercontent.com/latelunchapps/github-contributions-ios/master/.assets/app-screenshot-1.jpg'>`Screenshot 1`</a> 
   -  `2026` `swift` 
@@ -1108,6 +1122,9 @@ Jump to
   -  <a href='https://raw.githubusercontent.com/ogoguel/activegs-ios/master/README.images/screen5.png'>`Screenshot 1`</a> 
   -  `2024` `objc` 
   -  ☆`97` 
+- [Anachronano](https://github.com/surfine/Anachronano): Run the original iPod nano 6G and 7G firmware and play music in the nano’s Music app
+  -  <a href='https://raw.githubusercontent.com/surfine/Anachronano/main/docs/tour/firmware-home.jpg'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/surfine/Anachronano/main/docs/tour/nano6-home.jpg'>`Screenshot 2`</a> 
+  - `swift` `c` 
 - [CraftOS-PC](https://github.com/MCJack123/craftos2): Modern ComputerCraft emulator
   - [` App Store`](https://apps.apple.com/app/craftos-pc/id1565893014) <a href='https://github.com/user-attachments/assets/28474b01-a9c3-4479-8cb5-09db3938fd5a'>`Screenshot 1`</a> 
   -  `2025` `cpp` `java` 
@@ -1548,6 +1565,10 @@ File Management — [back to top](#readme)
   -  <a href='https://github.com/unixzii/SwiftUI-2048/blob/master/Screenshot.png?raw=true'>`Screenshot 1`</a> 
   -  `2020` `swift` `swiftui` 
   -  ☆`734` 
+- [ACPlay](https://github.com/zhangwei798879/acplay): Remote play and local PC game streaming client for PS5/PS4 consoles and Sunshine Windows hosts with controller-first tvOS navigation, network check and button remapping
+  - <a href=https://zhangwei798879.github.io/acplay/>`https://zhangwei798879.github.io/acplay/`</a>
+  - [` App Store`](https://apps.apple.com/app/id6842929050) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/e3/ee/fb/e3eefb84-8908-7014-1817-1652e51839da/iphone-1-v102.png/1286x578bb.webp'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/b5/fa/29/b5fa299d-7d22-1023-97a9-2416bf7cef07/iphone-2-v102.png/1286x578bb.webp'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `ipad` `tvos` `remote-play` 
 - [AR MultiPendulum](https://github.com/philipturner/ar-multipendulum): AR headset experience
   - [` App Store`](https://apps.apple.com/app/ar-multipendulum/id1583322801) <a href='https://is3-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/0c/37/91/0c3791f3-97cc-6229-0535-d2482c1bbb45/0e4dc155-6721-4be7-91f7-4a6426dfcfe4_Move_Pendulums__U0028iPhone_U002c_full-screen_U0029.png/600x0w.webp'>`Screenshot 1`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/ad/86/cd/ad86cd62-077d-3675-8b31-bddded73ea69/253528ba-4df8-445b-95a7-e182aecffb08_Interact_With_Simulation__U0028iPhone_U002c_full-screen_U0029.png/600x0w.webp'>`Screenshot 2`</a>  <a href='https://is5-ssl.mzstatic.com/image/thumb/PurpleSource125/v4/ff/88/5d/ff885da7-b568-8c29-cbd9-9f7213c1624f/75815eef-0ecb-4f9d-8379-2e58d7718a44_LiDAR_Comparison__U0028iPhone_U0029.png/600x0w.webp'>`Screenshot 3`</a>  <a href='https://is2-ssl.mzstatic.com/image/thumb/PurpleSource115/v4/ba/cf/0b/bacf0bb4-47c0-2f82-41f3-5ac658398a8d/8536dad0-5183-45ac-b308-466194fde85a_AR_Headset_Experience__U0028full-screen_U0029.png/600x0w.webp'>`Screenshot 4`</a> 
   -  `2021` `swift` `swiftui` `metal` `arkit` `vision` 
@@ -2297,6 +2318,10 @@ Image, video, audio, reading — [back to top](#readme)
   - [` App Store`](https://apps.apple.com/app/readest-ebook-reader/id6738622779) <a href='https://github.com/user-attachments/assets/c6de1b0e-8a49-4ad8-a72e-b04e7e7b9917'>`Screenshot 1`</a> 
   -  `2026` `react-native` 
   -  ☆`26809` 
+- [SpeedRead](https://github.com/legitimate-apps/SpeedRead): E-reader that plays EPUB and PDF books one word at a time (RSVP) at 100 to 1,500 words per minute, starting from any word you tap, with an Apple Watch app and OPDS library browsing
+  - <a href=https://legitimateapps.com/speedread>`https://legitimateapps.com/speedread`</a>
+  - [` App Store`](https://apps.apple.com/app/id6771221242) <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a8/22/8d/a8228d77-1c34-27e4-d9f1-3dc01e31e6d3/01.png/600x1300bb.jpg'>`Screenshot 1`</a>  <a href='https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/13/63/92/13639289-ff5d-67ec-b23e-fc53f6165110/02.png/600x1300bb.jpg'>`Screenshot 2`</a> 
+  - `swift` `swiftui` `ipad` `watchos` 
 - [Strobe](https://github.com/abdeen-labs/rapid-serial-visual-presentation): RSVP speed reader for PDFs, EPUBs, Markdown and web articles: shows one word at a time at 100 to 1,000 words per minute, with an on-device voice that can read along
   - <a href=https://strobefast.app>`https://strobefast.app`</a>
   - [` App Store`](https://apps.apple.com/app/id6759187873) <a href='https://raw.githubusercontent.com/abdeen-labs/rapid-serial-visual-presentation/main/AppStore/Screenshots/iPhone%206.9-inch/01-one-word.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/abdeen-labs/rapid-serial-visual-presentation/main/AppStore/Screenshots/iPhone%206.9-inch/03-hold-to-read.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/abdeen-labs/rapid-serial-visual-presentation/main/AppStore/Screenshots/iPhone%206.9-inch/08-full-text.png'>`Screenshot 3`</a> 
@@ -3194,8 +3219,8 @@ https://newsapi.org/ — [back to top](#readme)
 - [Dart-Realtime](https://github.com/wiroai/Dart-Realtime): Realtime voice AI example for Flutter: a live two-way voice conversation you can interrupt, live speech-to-text from the microphone and streaming text-to-speech, over the Wiro AI API (needs a Wiro AI API key)
   -  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/conversation.png'>`Screenshot 1`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/transcription.png'>`Screenshot 2`</a>  <a href='https://raw.githubusercontent.com/wiroai/Dart-Realtime/main/docs/images/speech.png'>`Screenshot 3`</a> 
   - `flutter` `dart` 
-- [Distributed Model Training](https://github.com/denissimon/hybrid-collab-ml): Distributed training of an ML model (server/device training)
-  -  <a href='https://raw.githubusercontent.com/denissimon/hybrid-collab-ml/master/assets/prototype-screens.png'>`Screenshot 1`</a> 
+- [Distributed Model Training](https://github.com/denissimon/distributed-model-training): Distributed training of an ML model (server/device training)
+  -  <a href='https://raw.githubusercontent.com/denissimon/distributed-model-training/master/Images/iOS-app-screenshot.png'>`Screenshot 1`</a> 
   -  `2025` `swift` 
   -  ☆`11` 
 - [Dynamic Islands](https://github.com/jordibruin/Dynamic-Islands)
@@ -3603,6 +3628,10 @@ https://joinmastodon.org — [back to top](#readme)
 [back to top](#readme) 
  
 
+- [Cadence](https://github.com/Changeling-Labs/cadence): A local-first rhythm tracker for everyday life. Track recurring tasks like haircuts, maintenance, and family calls with customizable cadences, see what's due or overdue, and log completions with optional notes
+  - <a href=https://changelinglabs.com/cadence/>`https://changelinglabs.com/cadence/`</a>
+  -  <a href='https://changelinglabs.com/cadence/screenshot.png'>`Screenshot 1`</a>  <a href='https://changelinglabs.com/cadence/edit.png'>`Screenshot 2`</a> 
+  - `swift` `swiftui` 
 - [Gubernos](https://github.com/old-bozman/gubernos-ios): Personal operating system: today's plan with one #1, habits, tasks, projects and goals, a daily reflection and a weekly review, kept as plain Markdown files in your iCloud Drive. Apple Watch app, optional AI
   - <a href=https://gubernos.app>`https://gubernos.app`</a>
   - [` App Store`](https://apps.apple.com/app/gubernos/id6825759260) <a href='https://gubernos.app/shots/iphone-today.png'>`Screenshot 1`</a>  <a href='https://gubernos.app/shots/iphone-protocol.png'>`Screenshot 2`</a>  <a href='https://gubernos.app/shots/iphone-inbox.png'>`Screenshot 3`</a>  <a href='https://gubernos.app/shots/watch-protocol.png'>`Screenshot 4`</a> 
@@ -4790,10 +4819,6 @@ https://github.com/ReactiveX/RxSwift — [back to top](#readme)
 - [Food Truck](https://github.com/apple/sample-food-truck): Create a single codebase and app target for Mac, iPad, and iPhone. Sample code by Apple
   -  `2023` `swift` `macos` `swiftui` 
   -  ☆`1852` 
-- [FreeTimePicker](https://github.com/fromkk/FreeTimePicker): Find free time in your calendar
-  -  <a href='https://github.com/fromkk/FreeTimePicker/raw/master/images/search.png'>`Screenshot 1`</a> 
-  -  `2021` `swift` `swiftui` `combine` 
-  -  ☆`50` 
 - [Fruta](https://developer.apple.com/documentation/appclip/fruta-building-a-feature-rich-app-with-swiftui): Create a shared codebase to build a multiplatform app that offers widgets and an App Clip - WWDC 2020 and WWDC 2021 sample code by Apple
   - `swift` `ios14` `ios15` `widgetkit` `macos` `app-clip` 
 - [FTC Scorer - Skystone](https://github.com/Pondorasti/StonkScorer): Score practice matches
