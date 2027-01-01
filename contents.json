@@ -39209,6 +39209,26 @@
       "suggested_by": "@madmax755"
     },
     {
+      "title": "Framekeep",
+      "category-ids": [
+        "fitness"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Bowling scorebook for league players: score by tapping the pins that still stand, with splits, averages per season and .xlsx export",
+      "source": "https://github.com/allen-hsu/framekeep",
+      "homepage": "https://appopportunity.com/app-templates/framekeep",
+      "license": "mit",
+      "screenshots": [
+        "https://raw.githubusercontent.com/allen-hsu/framekeep/main/.github/images/home.png",
+        "https://raw.githubusercontent.com/allen-hsu/framekeep/main/.github/images/pins.png"
+      ],
+      "date_added": "Jan 1 2027",
+      "suggested_by": "@allen-hsu"
+    },
+    {
       "title": "Simmer: Cooking Timer",
       "category-ids": [
         "food"
