@@ -39287,6 +39287,26 @@
       "category-ids": [
         "emulator"
       ]
+    },
+    {
+      "title": "Cadence",
+      "category-ids": [
+        "tasks"
+      ],
+      "description": "A local-first rhythm tracker for everyday life. Track recurring tasks like haircuts, maintenance, and family calls with customizable cadences, see what's due or overdue, and log completions with optional notes",
+      "source": "https://github.com/Changeling-Labs/cadence",
+      "homepage": "https://changelinglabs.com/cadence/",
+      "license": "mit",
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "screenshots": [
+        "https://changelinglabs.com/cadence/screenshot.png",
+        "https://changelinglabs.com/cadence/edit.png"
+      ],
+      "date_added": "Dec 31 2026",
+      "suggested_by": "@EdmundAshdown"
     }
   ]
 }
