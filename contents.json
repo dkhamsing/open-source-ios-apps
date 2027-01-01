@@ -32864,14 +32864,14 @@
         "sample"
       ],
       "description": "Distributed training of an ML model (server/device training)",
-      "source": "https://github.com/denissimon/hybrid-collab-ml",
+      "source": "https://github.com/denissimon/distributed-model-training",
       "license": "mit",
       "stars": 11,
       "tags": [
         "swift"
       ],
       "screenshots": [
-        "https://raw.githubusercontent.com/denissimon/hybrid-collab-ml/master/assets/prototype-screens.png"
+        "https://raw.githubusercontent.com/denissimon/distributed-model-training/master/Images/iOS-app-screenshot.png"
       ],
       "date_added": "Sep 10 2024",
       "suggested_by": "@denissimon",
