@@ -21028,14 +21028,13 @@
     {
       "title": "FreeTimePicker",
       "category-ids": [
-        "calendar",
-        "swiftui"
+        "calendar"
       ],
       "description": "Find free time in your calendar",
       "license": "mit",
       "source": "https://github.com/fromkk/FreeTimePicker",
       "screenshots": [
-        "https://github.com/fromkk/FreeTimePicker/raw/master/images/search.png"
+        "https://raw.githubusercontent.com/fromkk/FreeTimePicker/master/images/search.png"
       ],
       "tags": [
         "swift",
