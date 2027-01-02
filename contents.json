@@ -4951,6 +4951,19 @@
       "updated": "2016-02-23 15:02:54 UTC"
     },
     {
+      "title": "Polaris",
+      "category-ids": [
+        "misc",
+        "github"
+      ],
+      "description": "Open-source iOS sideload app discovery and release update radar",
+      "source": "https://github.com/capbeard/polaris",
+      "homepage": "https://polarishub.app/",
+      "license": "agpl-3.0",
+      "date_added": "Jan 2 2027",
+      "suggested_by": "@capbeard"
+    },
+    {
       "title": "PopcornTime",
       "category-ids": [
         "content"
