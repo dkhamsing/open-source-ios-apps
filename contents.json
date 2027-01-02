@@ -420,6 +420,27 @@
       "suggested_by": "@geragarazagh"
     },
     {
+      "title": "Autark",
+      "category-ids": [
+        "productivity"
+      ],
+      "tags": [
+        "swift",
+        "swiftui"
+      ],
+      "description": "Chat with a team of AI agents (Claude Code, Codex) running on your own computer and follow their tasks over an end-to-end encrypted connection; needs the Autark desktop app",
+      "source": "https://github.com/teydra/OpenAutark",
+      "homepage": "https://openautark.com",
+      "itunes": "https://apps.apple.com/app/id6842164989",
+      "license": "apache-2.0",
+      "screenshots": [
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/d2/fa/d9/d2fad9ed-e3dd-8146-ae65-884370f108df/autark-0376-en-1.png/600x1300bb.jpg",
+        "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8c/cf/47/8ccf4767-d1c1-8ff9-af52-089af737c479/autark-0376-en-2.png/600x1300bb.jpg"
+      ],
+      "date_added": "Jan 2 2027",
+      "suggested_by": "@teydra"
+    },
+    {
       "title": "SpeedRead",
       "category-ids": [
         "media",
