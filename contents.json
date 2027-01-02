@@ -36309,7 +36309,7 @@
         "llm",
         "ai"
       ],
-      "description": "Chat with cloud-hosted open models through Ollama Cloud, with streamed replies, image and PDF input, and chat history stored on-device",
+      "description": "Private AI with Ollama: small models run on the device, offline and with no account, or use Ollama Cloud for bigger ones, with chat history stored on-device",
       "source": "https://github.com/matteocelani/quock",
       "itunes": "https://apps.apple.com/app/id6785608333",
       "license": "mit",
