@@ -17,24 +17,9 @@ SHOW_TWITTER = false
 # Helpers
 
 def app_store_total(j)
-  apps = j['projects']
-  s = apps.reject { |x| x['itunes'].nil? }
-
-  count = 1
-  s.each do |x|
-    tags = x['tags']
-    if tags.nil?
-      t = "#{count} "
-      count = count + 1
-    else
-      unless tags.include?(ARCHIVE_TAG)
-        t = "#{count} #{tags}"
-        count = count + 1
-      end
-    end
+  j['projects'].count do |app|
+    !app['itunes'].nil? && !app['tags']&.include?(ARCHIVE_TAG)
   end
-
-  count
 end
 
 def apps_archived(apps)
