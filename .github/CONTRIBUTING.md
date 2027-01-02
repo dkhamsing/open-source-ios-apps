@@ -1,8 +1,7 @@
-To contribute to`open-source-ios-apps`, update the **contents.json** file (this will generate the README).
+To contribute to `open-source-ios-apps`, update the **contents.json** file (this will generate the README).
 
-A new entry should update **contents.json** with this format:
-
-```js
+New entries must be added to **contents.json** in alphabetical order by app title, using the following format:
+```json
 {
             "title": "Name of the app",
             "category-ids": ["Category id"],
@@ -14,6 +13,8 @@ A new entry should update **contents.json** with this format:
             "suggested_by": "@github_username"
 }
 ```
+
+**Note:** Please enable "Allow edits from maintainers" when creating your pull request. This allows maintainers to make necessary changes without requesting additional commits.
 
 :tada:
 
